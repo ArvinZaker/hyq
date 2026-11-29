@@ -29,8 +29,19 @@ function readState() {
     const defaults = initialState();
     const restored = { ...defaults, ...saved, counts: { ...defaults.counts, ...saved?.counts } };
     if (!saved?.poolDefault && restored.pool === 'all') restored.pool = defaults.pool;
-    restored.progress = Object.fromEntries(Object.entries(restored.progress).filter(([id]) => questions[id]));
-    if (restored.session?.ids.some(id => !questions[id])) restored.session = null;
+    for (const field of ['progress', 'flags', 'needsReview']) {
+      restored[field] = Object.fromEntries(Object.entries(restored[field]).filter(([id]) => Object.hasOwn(questions, id)));
+    }
+    for (const [week, title] of Object.entries(restored.lectures)) {
+      if (!questionBank[week]?.lectures.includes(title)) delete restored.lectures[week];
+    }
+    if (restored.session) {
+      const session = restored.session;
+      session.ids = session.ids.filter(id => Object.hasOwn(questions, id));
+      if (!session.ids.length) restored.session = null;
+      else session.answers = Object.fromEntries(Object.entries(session.answers)
+        .filter(([id]) => session.ids.includes(id)));
+    }
     return restored;
   } catch {
     byId('storage-note').hidden = false;
@@ -520,6 +531,7 @@ function parseHistory(text) {
   }
   const entries = Object.entries(backup.progress);
   for (const [id, record] of entries) {
+    if (retiredQuestionIds.has(id)) continue;
     const item = Object.hasOwn(questions, id) ? questions[id] : undefined;
     if (!item || !record || typeof record.correct !== 'boolean' ||
         (record.answer !== undefined && (!Number.isInteger(record.answer) ||
@@ -532,17 +544,25 @@ function parseHistory(text) {
   const flags = backup.flags ?? [];
   const needsReview = backup.needsReview ?? [];
   for (const marks of [flags, needsReview]) {
-    if (!Array.isArray(marks) || marks.some(id => typeof id !== 'string' || !Object.hasOwn(questions, id))) {
+    if (!Array.isArray(marks) || marks.some(id =>
+      typeof id !== 'string' || (!Object.hasOwn(questions, id) && !retiredQuestionIds.has(id)))) {
       throw new Error('Invalid question marks');
     }
   }
-  return { entries, flags, needsReview };
+  const activeEntries = entries.filter(([id]) => !retiredQuestionIds.has(id));
+  return {
+    entries: activeEntries,
+    flags: flags.filter(id => !retiredQuestionIds.has(id)),
+    needsReview: needsReview.filter(id => !retiredQuestionIds.has(id)),
+    skipped: entries.length - activeEntries.length +
+      [...flags, ...needsReview].filter(id => retiredQuestionIds.has(id)).length
+  };
 }
 
 async function importHistory(file) {
   const status = byId('history-transfer-status');
   try {
-    const { entries, flags, needsReview } = parseHistory(await file.text());
+    const { entries, flags, needsReview, skipped } = parseHistory(await file.text());
     let imported = 0;
     for (const [id, record] of entries) {
       const existing = state.progress[id];
@@ -562,6 +582,7 @@ async function importHistory(file) {
     if (kept) status.textContent += ` Kept ${kept} existing ${kept === 1 ? 'result' : 'results'}.`;
     if (newFlags.length) status.textContent += ` Added ${newFlags.length} ${newFlags.length === 1 ? 'flag' : 'flags'}.`;
     if (newReviews.length) status.textContent += ` Marked ${newReviews.length} for rewriting.`;
+    if (skipped) status.textContent += ' Skipped entries for removed questions.';
   } catch {
     status.textContent = 'Could not import this file. Choose a JSON backup exported by this quiz.';
   }

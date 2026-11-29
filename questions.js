@@ -14,66 +14,6 @@ const questionBank = {
     ],
     "items": [
       {
-        "stem": "For adults, which weekly pattern matches the 24-hour movement guidance shown?",
-        "choices": [
-          "150 min vigorous activity daily, with no strength work",
-          "Strength work once monthly and avoid light activity",
-          "Only balance activity is recommended after age 65",
-          "At least 150 min moderate-to-vigorous aerobic activity, strength work twice weekly, several hours light activity, and balance work for adults 65+",
-          "Replace aerobic activity with stretching"
-        ],
-        "correct": 3,
-        "rationale": "The slide recommends at least 150 minutes of moderate-to-vigorous activity weekly, major-muscle strengthening at least twice weekly, light activity, and balance work for older adults.",
-        "source": "Physical activity in adults, PDF p. 6.",
-        "id": "46.01.01",
-        "lecture": "Physical activity in adults"
-      },
-      {
-        "stem": "Which activity-history questions quantify weekly MVPA in the lecture framework?",
-        "choices": [
-          "Only perceived exertion at the last workout",
-          "Number of injuries and years of participation",
-          "Days per week and minutes per session, multiplied for weekly total",
-          "Daily step count alone",
-          "Minutes of strength training only"
-        ],
-        "correct": 2,
-        "rationale": "The lecture calculates weekly MVPA as frequency (days) multiplied by minutes per session.",
-        "source": "Physical activity in adults, PDF p. 7.",
-        "id": "46.01.02",
-        "lecture": "Physical activity in adults"
-      },
-      {
-        "stem": "Which condition is listed as a contraindication to exercise pending appropriate assessment?",
-        "choices": [
-          "Stable osteoarthritis",
-          "Acute coronary syndrome",
-          "Well-controlled hypertension",
-          "Remote healed wrist fracture",
-          "Mild seasonal allergies"
-        ],
-        "correct": 1,
-        "rationale": "Acute coronary syndrome is listed among contraindications, along with decompensated heart failure, severe aortic stenosis, uncontrolled arrhythmia, and untreated symptoms such as syncope.",
-        "source": "Physical activity in adults, PDF p. 8.",
-        "id": "46.01.03",
-        "lecture": "Physical activity in adults"
-      },
-      {
-        "stem": "A patient is unsure how much activity they can manage. Which counseling approach follows the slide?",
-        "choices": [
-          "Prescribe maximal intensity immediately",
-          "Set goals without asking the patient",
-          "Wait until the patient has no chronic disease",
-          "Start low and go slow; agree on FITT and SMART goals",
-          "Focus only on total weekly volume"
-        ],
-        "correct": 3,
-        "rationale": "The slide emphasizes starting low, progressing gradually, asking what the patient thinks they can do, applying FITT, and setting SMART goals.",
-        "source": "Physical activity in adults, PDF p. 9.",
-        "id": "46.01.04",
-        "lecture": "Physical activity in adults"
-      },
-      {
         "stem": "Which strategy is matched to the barrier of fear of injury?",
         "choices": [
           "Recommend expensive equipment",
@@ -86,36 +26,6 @@ const questionBank = {
         "rationale": "The barriers slide links fear of injury with learning warm-up/cool-down and gradually increasing intensity as comfort allows.",
         "source": "Physical activity in adults, PDF p. 10.",
         "id": "46.01.05",
-        "lecture": "Physical activity in adults"
-      },
-      {
-        "stem": "Which statement describes a benefit of physical activity in coronary artery disease primary prevention?",
-        "choices": [
-          "Inactivity is an independent risk factor, and activity can mitigate genetic predisposition",
-          "Activity only helps after a myocardial infarction",
-          "Sedentary behaviour has no independent health relevance",
-          "The lecture attributes benefit only to weight loss",
-          "Exercise eliminates all inherited cardiovascular risk"
-        ],
-        "correct": 0,
-        "rationale": "The slide identifies inactivity as an independent CHD risk factor and says physical activity mitigates genetic predisposition; it also highlights sedentary behaviour.",
-        "source": "Physical activity in adults, PDF p. 13.",
-        "id": "46.01.06",
-        "lecture": "Physical activity in adults"
-      },
-      {
-        "stem": "What does the lecture say about exercise in stable heart failure?",
-        "choices": [
-          "High-intensity exercise is required during decompensation",
-          "Exercise has no role in heart failure",
-          "Moderate aerobic training can improve function and symptoms; acute decompensation has little evidence due to risk",
-          "Only resistance exercise is discussed",
-          "Exercise is recommended only after transplantation"
-        ],
-        "correct": 2,
-        "rationale": "The slide describes benefits of cardiac rehabilitation and moderate aerobic training, while noting very little evidence in acute decompensated heart failure because of risks.",
-        "source": "Physical activity in adults, PDF p. 15.",
-        "id": "46.01.07",
         "lecture": "Physical activity in adults"
       },
       {
@@ -134,51 +44,6 @@ const questionBank = {
         "lecture": "Physical activity in adults"
       },
       {
-        "stem": "What exercise recommendation is highlighted for osteoporosis?",
-        "choices": [
-          "Avoid balance work because it increases falls",
-          "Aerobic activity, strength twice weekly, and daily balance/posture awareness",
-          "Only high-impact jumping is recommended",
-          "Stretching alone prevents bone loss",
-          "Exercise is deferred until BMD normalizes"
-        ],
-        "correct": 1,
-        "rationale": "The slide recommends 150 minutes weekly of aerobic activity, strength twice weekly to slow bone loss, and daily balance/posture awareness to prevent falls.",
-        "source": "Physical activity in adults, PDF p. 22.",
-        "id": "46.01.09",
-        "lecture": "Physical activity in adults"
-      },
-      {
-        "stem": "Which statement about knee osteoarthritis matches the lecture?",
-        "choices": [
-          "Exercise is useful only before symptoms begin",
-          "Exercise consistently worsens joint damage",
-          "Only flexibility exercise is beneficial",
-          "Exercise is contraindicated in all knee OA",
-          "Exercise can help pain control and physical function at any disease stage"
-        ],
-        "correct": 4,
-        "rationale": "The lecture states that exercise benefits pain control and physical function in knee OA at any stage.",
-        "source": "Physical activity in adults, PDF p. 21.",
-        "id": "46.01.10",
-        "lecture": "Physical activity in adults"
-      },
-      {
-        "stem": "Which description best distinguishes cortical from trabecular bone in the slides?",
-        "choices": [
-          "Cortical bone is the porous interior and 20%; trabecular bone is the dense shell and 80%",
-          "Both are equally distributed and structurally identical",
-          "Trabecular bone is found only in long-bone shafts",
-          "Cortical bone is the dense outer shell and about 80% of skeletal mass; trabecular bone is a porous network and about 20%",
-          "Cortical bone contains no collagen matrix"
-        ],
-        "correct": 3,
-        "rationale": "The lecture describes cortical bone as the dense outer shell and roughly 80% of skeletal mass, with trabecular bone as a sponge-like network making up about 20%.",
-        "source": "Osteoporosis overview and diagnosis, PDF p. 6.",
-        "id": "46.02.01",
-        "lecture": "Osteoporosis overview and diagnosis"
-      },
-      {
         "stem": "What is peak bone mass?",
         "choices": [
           "The lowest BMD reached after menopause",
@@ -191,21 +56,6 @@ const questionBank = {
         "rationale": "The slide defines peak bone mass as the maximum bone mass or density achieved over a lifetime.",
         "source": "Osteoporosis overview and diagnosis, PDF p. 12.",
         "id": "46.02.02",
-        "lecture": "Osteoporosis overview and diagnosis"
-      },
-      {
-        "stem": "What change in bone loss is shown around menopause?",
-        "choices": [
-          "Bone loss stops completely",
-          "Loss accelerates from age-related roughly 0.5–1% yearly to roughly 1–2% yearly",
-          "Bone mass rises 1–2% yearly",
-          "Loss is identical at every life stage",
-          "Only cortical bone is lost before menopause"
-        ],
-        "correct": 1,
-        "rationale": "The age-related graph gives about 0.5–1% yearly loss, accelerating with menopause to about 1–2% yearly.",
-        "source": "Osteoporosis overview and diagnosis, PDF p. 14.",
-        "id": "46.02.03",
         "lecture": "Osteoporosis overview and diagnosis"
       },
       {
@@ -224,66 +74,6 @@ const questionBank = {
         "lecture": "Osteoporosis overview and diagnosis"
       },
       {
-        "stem": "According to the slide cutoffs, which TBS indicates degraded trabecular microarchitecture?",
-        "choices": [
-          "At least 1.35",
-          "Exactly 1.50",
-          "Below 1.20",
-          "Between 1.35 and 1.50 only",
-          "Any score above 1.20"
-        ],
-        "correct": 2,
-        "rationale": "The slides classify TBS ≥1.35 as normal, 1.20–1.35 as partially degraded, and <1.20 as degraded.",
-        "source": "Osteoporosis overview and diagnosis, PDF p. 23.",
-        "id": "46.02.05",
-        "lecture": "Osteoporosis overview and diagnosis"
-      },
-      {
-        "stem": "Two patients have similar femoral-neck bone density, but one has disrupted trabecular connectivity. Which pair of findings is incorporated in the lecture’s definition of osteoporosis?",
-        "choices": [
-          "Low bone mass and defective mineralization of osteoid",
-          "High bone turnover and increased cortical bone mass",
-          "Trabecular thinning and excess unmineralized osteoid",
-          "Cortical expansion and increased bone material density",
-          "Low bone mass and deterioration of bone microarchitecture"
-        ],
-        "correct": 4,
-        "rationale": "The slide gives the systemic skeletal disease definition based on low bone mass and microarchitectural deterioration.",
-        "source": "Osteoporosis overview and diagnosis, PDF p. 26.",
-        "id": "46.02.06",
-        "lecture": "Osteoporosis overview and diagnosis"
-      },
-      {
-        "stem": "Which DXA T-score threshold is shown for osteoporosis classification in postmenopausal women and men over 50?",
-        "choices": [
-          "−1.0 or higher",
-          "−2.5 or lower",
-          "Between −1.0 and +1.0 only",
-          "Above +2.5",
-          "Any T-score below 0"
-        ],
-        "correct": 1,
-        "rationale": "The WHO classification slide lists osteoporosis at T-score −2.5 or less for the specified population.",
-        "source": "Osteoporosis overview and diagnosis, PDF p. 34.",
-        "id": "46.02.07",
-        "lecture": "Osteoporosis overview and diagnosis"
-      },
-      {
-        "stem": "Which finding is listed as a widely accepted treatment threshold regardless of a low BMD reading?",
-        "choices": [
-          "Fragility fracture of the hip or spine",
-          "Any ankle sprain",
-          "A normal DXA scan",
-          "A T-score above −1.0 with no other risks",
-          "Family history alone in a young adult"
-        ],
-        "correct": 0,
-        "rationale": "The treatment threshold slide includes fragility fractures of the hip or spine, T-score ≤−2.5, and osteopenia with high 10-year risk.",
-        "source": "Osteoporosis overview and diagnosis, PDF p. 36.",
-        "id": "46.02.08",
-        "lecture": "Osteoporosis overview and diagnosis"
-      },
-      {
         "stem": "Which method is identified as the standard central assessment for bone mass?",
         "choices": [
           "Serum alkaline phosphatase alone",
@@ -299,51 +89,6 @@ const questionBank = {
         "lecture": "Osteoporosis overview and diagnosis"
       },
       {
-        "stem": "A 78-year-old man has a recent hip fracture and BMD in the osteopenic range. What is the teaching point on the case slide?",
-        "choices": [
-          "Treat based on the fragility hip fracture; the slide states “Just treat”",
-          "Do not treat unless the T-score is below −3.5",
-          "Repeat DXA in ten years before deciding",
-          "Use only calcium and recheck symptoms",
-          "A hip fracture does not change risk assessment"
-        ],
-        "correct": 0,
-        "rationale": "The case slide highlights that a recent hip fragility fracture warrants treatment even with osteopenic BMD.",
-        "source": "Osteoporosis overview and diagnosis, PDF p. 48.",
-        "id": "46.02.10",
-        "lecture": "Osteoporosis overview and diagnosis"
-      },
-      {
-        "stem": "What sex-specific life-cycle pattern is summarized in the lecture?",
-        "choices": [
-          "Men have rapid perimenopausal loss and women lose only after age 80",
-          "Women and men reach peak bone mass at the same late age and then gain bone",
-          "Men do not lose femoral bone with age",
-          "Women have rapid perimenopausal bone loss; men generally have slower loss after an earlier peak",
-          "Women lose bone only during pregnancy"
-        ],
-        "correct": 3,
-        "rationale": "The summary describes rapid perimenopausal loss in women and slower loss in men from a younger peak.",
-        "source": "Bone physiology and pathophysiology, PDF p. 50.",
-        "id": "46.03.01",
-        "lecture": "Bone physiology and pathophysiology"
-      },
-      {
-        "stem": "How long does cancellous bone resorption take compared with formation, according to the remodeling slide?",
-        "choices": [
-          "Resorption about 3–4 months; formation about 3 weeks",
-          "Both take less than one day",
-          "Both take about one year",
-          "Formation is faster than resorption by several weeks",
-          "Resorption about 3 weeks; formation about 3–4 months"
-        ],
-        "correct": 4,
-        "rationale": "The lecture emphasizes that osteoclast resorption is rapid (about three weeks) whereas formation takes roughly three to four months.",
-        "source": "Bone physiology and pathophysiology, PDF p. 15.",
-        "id": "46.03.02",
-        "lecture": "Bone physiology and pathophysiology"
-      },
-      {
         "stem": "Which cell is primarily responsible for bone resorption?",
         "choices": [
           "Osteoblast",
@@ -356,51 +101,6 @@ const questionBank = {
         "rationale": "The remodeling slides identify osteoclasts as the bone-resorbing cells.",
         "source": "Bone physiology and pathophysiology, PDF p. 18.",
         "id": "46.03.03",
-        "lecture": "Bone physiology and pathophysiology"
-      },
-      {
-        "stem": "Which statement about osteocytes matches the lecture?",
-        "choices": [
-          "They are osteoblast-derived cells embedded in bone and act as mechanical transducers",
-          "They are circulating precursors that dissolve bone matrix",
-          "They form cartilage at growth plates only",
-          "They are thyroid cells that secrete calcitonin",
-          "They are the main source of collagen in skin"
-        ],
-        "correct": 0,
-        "rationale": "The slide describes osteocytes as bone-buried osteoblasts and mechanical transducers.",
-        "source": "Bone physiology and pathophysiology, PDF p. 27.",
-        "id": "46.03.04",
-        "lecture": "Bone physiology and pathophysiology"
-      },
-      {
-        "stem": "What remodeling effect is associated with estrogen in the lecture?",
-        "choices": [
-          "It increases resorption and suppresses formation",
-          "It has no relation to bone cells",
-          "It dissolves mineral directly in the kidney",
-          "It decreases resorption and supports formation",
-          "It acts only through calcitonin"
-        ],
-        "correct": 3,
-        "rationale": "The hormone slide lists estrogen among positive influences that decrease resorption and increase formation.",
-        "source": "Bone physiology and pathophysiology, PDF p. 34.",
-        "id": "46.03.05",
-        "lecture": "Bone physiology and pathophysiology"
-      },
-      {
-        "stem": "Which hormone is listed as increasing resorption and decreasing formation?",
-        "choices": [
-          "Cortisol",
-          "Estrogen",
-          "Progesterone",
-          "Testosterone",
-          "Calcitonin"
-        ],
-        "correct": 0,
-        "rationale": "The slide lists cortisol among negative influences on remodeling, increasing resorption and reducing formation.",
-        "source": "Bone physiology and pathophysiology, PDF p. 36.",
-        "id": "46.03.06",
         "lecture": "Bone physiology and pathophysiology"
       },
       {
@@ -419,21 +119,6 @@ const questionBank = {
         "lecture": "Bone physiology and pathophysiology"
       },
       {
-        "stem": "What does the lecture identify as one reason a cough-related rib fracture in a young man deserves attention?",
-        "choices": [
-          "Rib fractures are never related to bone health",
-          "Only men over 90 can have osteoporosis",
-          "It may signal fragility and be accompanied by femoral-neck BMD loss",
-          "Cough fractures establish Paget disease",
-          "It proves a need for antiresorptive treatment without evaluation"
-        ],
-        "correct": 2,
-        "rationale": "The case presents a 29-year-old with rib fracture and femoral-neck BMD loss as a prompt to consider abnormal bone loss.",
-        "source": "Bone physiology and pathophysiology, PDF p. 42.",
-        "id": "46.03.08",
-        "lecture": "Bone physiology and pathophysiology"
-      },
-      {
         "stem": "What is the remodeling consequence of prolonged antiresorptive-only therapy raised in a case?",
         "choices": [
           "It causes only increased cortical thickness",
@@ -449,36 +134,6 @@ const questionBank = {
         "lecture": "Bone physiology and pathophysiology"
       },
       {
-        "stem": "What does the lecture identify as an important fracture-risk partner to low BMD?",
-        "choices": [
-          "High serum sodium",
-          "Falls",
-          "Short-term mild headache",
-          "Seasonal allergy",
-          "Handedness"
-        ],
-        "correct": 1,
-        "rationale": "The slide explicitly states that both low BMD and falls matter in fracture prevention.",
-        "source": "Bone physiology and pathophysiology, PDF p. 47.",
-        "id": "46.03.10",
-        "lecture": "Bone physiology and pathophysiology"
-      },
-      {
-        "stem": "Where is nearly all body calcium stored, according to the lecture?",
-        "choices": [
-          "In plasma albumin",
-          "In the thyroid gland",
-          "In skeletal muscle only",
-          "In the kidneys as a permanent store",
-          "In bone, which serves as the principal calcium reservoir"
-        ],
-        "correct": 4,
-        "rationale": "The slide states that 99.9% of body calcium is in bone, which undergoes continuous remodeling.",
-        "source": "Calcium, vitamin D and bone health, PDF p. 5.",
-        "id": "46.04.01",
-        "lecture": "Calcium, vitamin D and bone health"
-      },
-      {
         "stem": "PTH rises in response to a fall in serum ionized calcium. Which combination of renal responses would you expect?",
         "choices": [
           "Increased calcium excretion, increased phosphate excretion and increased calcitriol production",
@@ -491,36 +146,6 @@ const questionBank = {
         "rationale": "PTH increases renal calcium reabsorption, promotes phosphate excretion, and stimulates conversion of 25-OH vitamin D to calcitriol.",
         "source": "Calcium, vitamin D and bone health, PDF p. 9.",
         "id": "46.04.02",
-        "lecture": "Calcium, vitamin D and bone health"
-      },
-      {
-        "stem": "What effect does sustained high PTH have on bone in the lecture?",
-        "choices": [
-          "It permanently shuts down osteoclasts",
-          "It favors resorption through osteoblast RANKL signaling and osteoclast activity",
-          "It increases bone formation without affecting resorption",
-          "It acts only on intestinal calcium absorption",
-          "It lowers RANKL and prevents osteoclast formation"
-        ],
-        "correct": 1,
-        "rationale": "The slide says sustained high PTH favors resorption by stimulating osteoblasts to produce RANKL, increasing osteoclast formation and activity.",
-        "source": "Calcium, vitamin D and bone health, PDF p. 10.",
-        "id": "46.04.03",
-        "lecture": "Calcium, vitamin D and bone health"
-      },
-      {
-        "stem": "Most hypercalcemia cases in the slide are attributed to which two causes?",
-        "choices": [
-          "Vitamin D deficiency or hypoparathyroidism",
-          "Osteoarthritis or anemia",
-          "Chronic diarrhea or magnesium deficiency",
-          "Paget disease or fracture healing",
-          "Primary hyperparathyroidism or malignancy"
-        ],
-        "correct": 4,
-        "rationale": "The lecture states that about 90% of hypercalcemia causes are primary hyperparathyroidism or malignancy.",
-        "source": "Calcium, vitamin D and bone health, PDF p. 11.",
-        "id": "46.04.04",
         "lecture": "Calcium, vitamin D and bone health"
       },
       {
@@ -554,36 +179,6 @@ const questionBank = {
         "lecture": "Calcium, vitamin D and bone health"
       },
       {
-        "stem": "Which 25(OH)D concentration is categorized as deficient in the slide?",
-        "choices": [
-          ">75 nmol/L",
-          "50–75 nmol/L",
-          "≤25 nmol/L",
-          "Exactly 100 nmol/L",
-          "Any value below 150 nmol/L"
-        ],
-        "correct": 2,
-        "rationale": "The lecture labels 25(OH)D ≤25 nmol/L as deficiency; 25–75 is insufficiency and above 75 is sufficient.",
-        "source": "Calcium, vitamin D and bone health, PDF p. 26.",
-        "id": "46.04.07",
-        "lecture": "Calcium, vitamin D and bone health"
-      },
-      {
-        "stem": "Who should generally not be tested for 25(OH)D according to the lecture?",
-        "choices": [
-          "The general “worried well” population as routine screening",
-          "A patient with suspected deficiency-related illness",
-          "A person with a relevant metabolic bone disorder",
-          "A patient being evaluated for a clinical indication",
-          "A person with a specific risk requiring assessment"
-        ],
-        "correct": 0,
-        "rationale": "The slide says 25(OH)D testing is not for general screening of the “worried well” or routine monitoring of supplementation.",
-        "source": "Calcium, vitamin D and bone health, PDF p. 29.",
-        "id": "46.04.08",
-        "lecture": "Calcium, vitamin D and bone health"
-      },
-      {
         "stem": "Which factor is identified as reducing skin vitamin D production from sunlight?",
         "choices": [
           "Darker skin pigmentation",
@@ -596,21 +191,6 @@ const questionBank = {
         "rationale": "The sunlight slide shows darker skin colour as reducing vitamin D photoproduction, alongside sunscreen, season, and latitude effects.",
         "source": "Calcium, vitamin D and bone health, PDF p. 22.",
         "id": "46.04.09",
-        "lecture": "Calcium, vitamin D and bone health"
-      },
-      {
-        "stem": "What is the appropriate general principle for hypocalcemia management in the lecture?",
-        "choices": [
-          "Give intravenous calcium to every asymptomatic patient",
-          "Ignore magnesium status",
-          "Use calcitonin as universal first-line therapy",
-          "Treat the underlying cause; oral calcium and vitamin D can be used for mild or chronic cases",
-          "Restrict all calcium intake"
-        ],
-        "correct": 3,
-        "rationale": "The slide recommends treating the cause and using oral calcium and vitamin D for mild or chronic hypocalcemia; rapid IV correction is reserved for severe situations.",
-        "source": "Calcium, vitamin D and bone health, PDF p. 17.",
-        "id": "46.04.10",
         "lecture": "Calcium, vitamin D and bone health"
       },
       {
@@ -629,51 +209,6 @@ const questionBank = {
         "lecture": "Osteoporosis pharmacotherapy: common cases"
       },
       {
-        "stem": "Which finding is a clinical risk factor for fracture assessment shown in the slides?",
-        "choices": [
-          "Height loss or kyphosis suggesting possible vertebral fracture",
-          "Blue eye colour",
-          "Left-handedness",
-          "Remote tonsillectomy",
-          "Seasonal rhinitis"
-        ],
-        "correct": 0,
-        "rationale": "The screening slide includes height loss and physical signs such as kyphosis/occiput-to-wall distance as clues to vertebral fracture.",
-        "source": "Osteoporosis pharmacotherapy: common cases, PDF p. 12.",
-        "id": "46.05.02",
-        "lecture": "Osteoporosis pharmacotherapy: common cases"
-      },
-      {
-        "stem": "What is the usual role of FRAX/CAROC in the lecture?",
-        "choices": [
-          "Diagnose a current vertebral fracture from symptoms alone",
-          "Estimate 10-year fracture risk using clinical risk factors, with BMD incorporated where appropriate",
-          "Measure bone turnover directly",
-          "Replace history and physical examination",
-          "Calculate lifetime risk of all trauma"
-        ],
-        "correct": 1,
-        "rationale": "The slides introduce FRAX and CAROC as tools for estimating 10-year absolute fracture risk using clinical information and BMD where available.",
-        "source": "Osteoporosis pharmacotherapy: common cases, PDF p. 14.",
-        "id": "46.05.03",
-        "lecture": "Osteoporosis pharmacotherapy: common cases"
-      },
-      {
-        "stem": "Which result is a widely accepted pharmacotherapy threshold shown in the common-cases lecture?",
-        "choices": [
-          "Any single fall without injury",
-          "T-score above −1.0 with no risk factors",
-          "Normal DXA at all sites",
-          "Hip or spine fragility fracture",
-          "Family history without other assessment"
-        ],
-        "correct": 3,
-        "rationale": "The slides include fragility fracture of hip or spine, T-score ≤−2.5, and osteopenia with high 10-year risk as treatment thresholds.",
-        "source": "Osteoporosis pharmacotherapy: common cases, PDF p. 22.",
-        "id": "46.05.04",
-        "lecture": "Osteoporosis pharmacotherapy: common cases"
-      },
-      {
         "stem": "Which statement about DXA and fracture risk is emphasized?",
         "choices": [
           "BMD is important, but relying on it alone can miss treatment opportunities",
@@ -686,51 +221,6 @@ const questionBank = {
         "rationale": "The slide explicitly warns that over-reliance on BMD can lead to missed opportunities, since fracture risk includes more than BMD.",
         "source": "Osteoporosis pharmacotherapy: common cases, PDF p. 7.",
         "id": "46.05.05",
-        "lecture": "Osteoporosis pharmacotherapy: common cases"
-      },
-      {
-        "stem": "A patient reports progressive height loss. What assessment issue is raised in the lecture?",
-        "choices": [
-          "Height loss rules out osteoporosis",
-          "Only wrist films are indicated",
-          "Consider vertebral fracture assessment as part of osteoporosis evaluation",
-          "No further assessment is relevant if the patient is asymptomatic",
-          "Measure serum vitamin C only"
-        ],
-        "correct": 2,
-        "rationale": "The screening/exam slides identify height loss and signs of vertebral deformity as relevant to osteoporosis assessment.",
-        "source": "Osteoporosis pharmacotherapy: common cases, PDF p. 12.",
-        "id": "46.05.06",
-        "lecture": "Osteoporosis pharmacotherapy: common cases"
-      },
-      {
-        "stem": "Which factor appears in the presented fracture risk factor list?",
-        "choices": [
-          "Previous appendectomy",
-          "Hair colour",
-          "Remote ear infection",
-          "Daily coffee alone",
-          "Glucocorticoid exposure"
-        ],
-        "correct": 4,
-        "rationale": "The risk-factor slides include prolonged glucocorticoid use among secondary osteoporosis/fracture risks.",
-        "source": "Osteoporosis pharmacotherapy: common cases, PDF p. 11.",
-        "id": "46.05.07",
-        "lecture": "Osteoporosis pharmacotherapy: common cases"
-      },
-      {
-        "stem": "Why is a fragility fracture treated as a sentinel event in the lecture?",
-        "choices": [
-          "It proves all future fractures will occur",
-          "It indicates that bone density will normalize without treatment",
-          "It removes the need for fall assessment",
-          "It is unrelated to future risk once healed",
-          "It markedly raises the chance of another fracture, especially soon after the first"
-        ],
-        "correct": 4,
-        "rationale": "The lecture describes a high near-term risk of another fracture after a fragility fracture and stresses the opportunity for prevention.",
-        "source": "Osteoporosis pharmacotherapy: common cases, PDF p. 9.",
-        "id": "46.05.08",
         "lecture": "Osteoporosis pharmacotherapy: common cases"
       },
       {
@@ -779,36 +269,6 @@ const questionBank = {
         "lecture": "Alendronate maintenance-dose handout"
       },
       {
-        "stem": "What is the principal target action of alendronate described in the handout?",
-        "choices": [
-          "It directly stimulates intestinal calcium absorption",
-          "It neutralizes RANK ligand in circulation",
-          "It activates sclerostin",
-          "It binds bone mineral and inhibits osteoclast-mediated resorption",
-          "It replaces PTH in the kidney"
-        ],
-        "correct": 3,
-        "rationale": "As a bisphosphonate, alendronate localizes to bone and suppresses osteoclast activity/resorption.",
-        "source": "Alendronate maintenance-dose handout, PDF p. 1.",
-        "id": "46.06.02",
-        "lecture": "Alendronate maintenance-dose handout"
-      },
-      {
-        "stem": "How is absorbed alendronate eliminated according to the handout?",
-        "choices": [
-          "Metabolized completely by the liver into active metabolites",
-          "Taken up by bone or excreted unchanged in urine",
-          "Excreted only in feces after biliary metabolism",
-          "Stored permanently in muscle",
-          "Converted to calcitriol in the kidney"
-        ],
-        "correct": 1,
-        "rationale": "The handout says uptake is time-dependent and the drug is taken up by bone or excreted unchanged in urine.",
-        "source": "Alendronate maintenance-dose handout, PDF p. 1.",
-        "id": "46.06.03",
-        "lecture": "Alendronate maintenance-dose handout"
-      },
-      {
         "stem": "Which administration instruction is emphasized to reduce upper gastrointestinal irritation and support absorption?",
         "choices": [
           "Take with milk while lying down",
@@ -854,36 +314,6 @@ const questionBank = {
         "lecture": "Alendronate maintenance-dose handout"
       },
       {
-        "stem": "Which rare adverse event is associated with bisphosphonate therapy in the handout?",
-        "choices": [
-          "Retinal detachment",
-          "Acute pancreatitis in nearly all users",
-          "Adrenal crisis",
-          "Osteonecrosis of the jaw",
-          "Pulmonary fibrosis as a universal effect"
-        ],
-        "correct": 3,
-        "rationale": "The handout specifically discusses osteonecrosis of the jaw as a rare risk.",
-        "source": "Alendronate maintenance-dose handout, PDF p. 1.",
-        "id": "46.06.07",
-        "lecture": "Alendronate maintenance-dose handout"
-      },
-      {
-        "stem": "Which clinical state is a contraindication to alendronate in the handout?",
-        "choices": [
-          "Esophageal emptying disorder or inability to remain upright",
-          "Stable treated hypertension",
-          "Remote uncomplicated cataract surgery",
-          "Mild seasonal allergy",
-          "A history of exercise"
-        ],
-        "correct": 0,
-        "rationale": "The handout lists esophageal disorders that delay emptying and inability to sit or stand upright as contraindications.",
-        "source": "Alendronate maintenance-dose handout, PDF p. 1.",
-        "id": "46.06.08",
-        "lecture": "Alendronate maintenance-dose handout"
-      },
-      {
         "stem": "Why should renal function be considered before alendronate use?",
         "choices": [
           "It is cleared only through exhalation",
@@ -914,36 +344,6 @@ const questionBank = {
         "lecture": "Alendronate maintenance-dose handout"
       },
       {
-        "stem": "Which risk factors are included in the case-based fracture assessment slides?",
-        "choices": [
-          "Handedness, eye colour, and remote tonsillitis",
-          "Only age and height",
-          "Falls, current smoking, alcohol over three drinks daily, and prolonged glucocorticoid exposure",
-          "Dietary calcium alone",
-          "A single episode of uncomplicated back pain"
-        ],
-        "correct": 2,
-        "rationale": "The risk assessment slides list recurrent falls, smoking, higher alcohol intake, and glucocorticoid exposure among relevant factors.",
-        "source": "Osteoporosis in primary care, PDF p. 19.",
-        "id": "46.07.01",
-        "lecture": "Osteoporosis in primary care"
-      },
-      {
-        "stem": "What does the slide recommend when estimating fracture risk in a patient with clinical risk factors?",
-        "choices": [
-          "Use serum calcium as the only measure",
-          "Skip risk assessment if the patient has no symptoms",
-          "Use a fracture-risk tool and obtain DXA when indicated by the pathway",
-          "Order bone biopsy for every patient",
-          "Use a chest radiograph to calculate risk"
-        ],
-        "correct": 2,
-        "rationale": "The lecture places clinical risk assessment and BMD (DXA) within the fracture-risk pathway.",
-        "source": "Osteoporosis in primary care, PDF p. 25.",
-        "id": "46.07.02",
-        "lecture": "Osteoporosis in primary care"
-      },
-      {
         "stem": "Which physical finding is included as a clue to possible vertebral fracture?",
         "choices": [
           "Normal gait speed",
@@ -971,21 +371,6 @@ const questionBank = {
         "rationale": "The case identifies family history and aromatase inhibitor therapy as risk factors and proceeds to FRAX and BMD assessment.",
         "source": "Osteoporosis in primary care, PDF p. 55.",
         "id": "46.07.04",
-        "lecture": "Osteoporosis in primary care"
-      },
-      {
-        "stem": "Which nutrition sources are paired with calcium and vitamin D in the slides?",
-        "choices": [
-          "Calcium: dairy/fortified foods; vitamin D: fatty fish and fortified milk/cereal",
-          "Calcium: fruit juice only; vitamin D: leafy greens only",
-          "Calcium: meat only; vitamin D: unfortified rice",
-          "Both nutrients only come from sunlight",
-          "Neither nutrient has dietary sources"
-        ],
-        "correct": 0,
-        "rationale": "The food table lists dairy and calcium-fortified foods for calcium, and fish/fortified foods for vitamin D.",
-        "source": "Osteoporosis in primary care, PDF p. 32.",
-        "id": "46.07.05",
         "lecture": "Osteoporosis in primary care"
       },
       {
@@ -1034,21 +419,6 @@ const questionBank = {
         "lecture": "Osteoporosis in primary care"
       },
       {
-        "stem": "Which statement matches the guideline risk bands shown in the case slides?",
-        "choices": [
-          "Low risk begins at 30%; high risk is under 10%",
-          "Risk categories are based only on serum calcium",
-          "Any T-score above −2.5 is automatically very high risk",
-          "Low risk is under 15% 10-year fracture risk, while high risk includes 20% or greater",
-          "Risk bands are not used in the pathway"
-        ],
-        "correct": 3,
-        "rationale": "The slides show low risk below 15% and high risk at 20% or greater, with additional criteria including hip risk and T-score.",
-        "source": "Osteoporosis in primary care, PDF p. 29.",
-        "id": "46.07.09",
-        "lecture": "Osteoporosis in primary care"
-      },
-      {
         "stem": "What is the central primary-care approach to an asymptomatic patient with fracture risk factors?",
         "choices": [
           "Wait for pain before assessing bone health",
@@ -1062,21 +432,6 @@ const questionBank = {
         "source": "Osteoporosis in primary care, PDF p. 13.",
         "id": "46.07.10",
         "lecture": "Osteoporosis in primary care"
-      },
-      {
-        "stem": "Which general distinction does the lecture make between antiresorptive and anabolic therapies?",
-        "choices": [
-          "Both only increase calcium absorption",
-          "Anabolics target osteoclasts to reduce resorption; antiresorptives build bone",
-          "Neither affects bone cells",
-          "Antiresorptives reduce bone turnover; anabolics build bone by targeting formation",
-          "Antiresorptives are exercise therapies"
-        ],
-        "correct": 3,
-        "rationale": "The therapeutic-choice slide contrasts antiresorptives that target osteoclasts and reduce turnover with anabolic agents that target osteoblast activity/build bone.",
-        "source": "Osteoporosis pharmacotherapy: special cases, PDF p. 9.",
-        "id": "46.08.01",
-        "lecture": "Osteoporosis pharmacotherapy: special cases"
       },
       {
         "stem": "Which warning is emphasized for romosozumab?",
@@ -1094,21 +449,6 @@ const questionBank = {
         "lecture": "Osteoporosis pharmacotherapy: special cases"
       },
       {
-        "stem": "How is teriparatide administered in the lecture’s product information?",
-        "choices": [
-          "Once yearly by intravenous infusion",
-          "Orally once weekly",
-          "20 micrograms subcutaneously daily, with a stated two-year course",
-          "Monthly intramuscularly for life",
-          "Topically each morning"
-        ],
-        "correct": 2,
-        "rationale": "The slide gives teriparatide 20 μg subcutaneously daily for two years.",
-        "source": "Osteoporosis pharmacotherapy: special cases, PDF p. 10.",
-        "id": "46.08.03",
-        "lecture": "Osteoporosis pharmacotherapy: special cases"
-      },
-      {
         "stem": "Why may an anabolic agent be considered before antiresorptive therapy in very-high-risk osteoporosis?",
         "choices": [
           "It avoids all medication adverse effects",
@@ -1121,36 +461,6 @@ const questionBank = {
         "rationale": "The lecture lists building more bone and earlier fracture prevention as potential advantages of anabolic-first sequencing in selected very-high-risk patients.",
         "source": "Osteoporosis pharmacotherapy: special cases, PDF p. 21.",
         "id": "46.08.04",
-        "lecture": "Osteoporosis pharmacotherapy: special cases"
-      },
-      {
-        "stem": "What issue is highlighted when teriparatide follows denosumab?",
-        "choices": [
-          "There is always immediate fracture elimination",
-          "No transition issue exists",
-          "Denosumab becomes permanently active",
-          "The sequence causes Paget disease",
-          "BMD can fall at the spine and femoral neck, with increased fracture risk in the first 6–12 months"
-        ],
-        "correct": 4,
-        "rationale": "The lecture specifically notes BMD decline and increased fracture risk in the first 6–12 months when teriparatide follows denosumab.",
-        "source": "Osteoporosis pharmacotherapy: special cases, PDF p. 27.",
-        "id": "46.08.05",
-        "lecture": "Osteoporosis pharmacotherapy: special cases"
-      },
-      {
-        "stem": "Which population is described as underdiagnosed and undertreated for osteoporosis?",
-        "choices": [
-          "Men",
-          "Adolescents with sports injuries",
-          "All patients under 30",
-          "Only postmenopausal women",
-          "Patients with osteoarthritis only"
-        ],
-        "correct": 0,
-        "rationale": "The male osteoporosis slides emphasize that men are remarkably under-evaluated and undertreated.",
-        "source": "Osteoporosis pharmacotherapy: special cases, PDF p. 34.",
-        "id": "46.08.06",
         "lecture": "Osteoporosis pharmacotherapy: special cases"
       },
       {
@@ -1181,21 +491,6 @@ const questionBank = {
         "rationale": "The slides discuss glucocorticoid-induced osteoporosis and show vertebral and nonvertebral fracture risk by glucocorticoid dose and duration.",
         "source": "Osteoporosis pharmacotherapy: special cases, PDF p. 52.",
         "id": "46.08.08",
-        "lecture": "Osteoporosis pharmacotherapy: special cases"
-      },
-      {
-        "stem": "Which pathologic pattern characterizes Paget disease in the lecture?",
-        "choices": [
-          "Increased number and size of osteoclasts with overactive osteoblasts and disorganized remodeling",
-          "Complete absence of osteoclasts",
-          "Isolated low serum calcium with normal bone",
-          "Only cartilage loss without bone change",
-          "Uniform suppression of all remodeling"
-        ],
-        "correct": 0,
-        "rationale": "The Paget pathology slide describes increased osteoclast number and size and overactive osteoblasts.",
-        "source": "Osteoporosis pharmacotherapy: special cases, PDF p. 66.",
-        "id": "46.08.09",
         "lecture": "Osteoporosis pharmacotherapy: special cases"
       },
       {
@@ -1259,21 +554,6 @@ const questionBank = {
         "lecture": "Falls assessment"
       },
       {
-        "stem": "What is included in the lecture’s post-fall history?",
-        "choices": [
-          "Only the exact clock time",
-          "Dietary preference",
-          "Family history of asthma only",
-          "Time on the ground, need for help getting up, and fear-related activity restriction",
-          "Whether the patient drove that week"
-        ],
-        "correct": 3,
-        "rationale": "The falls checklist includes long-lie time, assistance needed to rise, and psychological effects such as fear of falling and activity restriction.",
-        "source": "Falls assessment, PDF p. 9.",
-        "id": "46.09.04",
-        "lecture": "Falls assessment"
-      },
-      {
         "stem": "Which examination pair is particularly relevant to possible orthostatic or cardiac contribution?",
         "choices": [
           "Visual acuity and hearing screen only",
@@ -1331,21 +611,6 @@ const questionBank = {
         "rationale": "The revised case representation includes a major orthostatic drop, deconditioning, vibration loss, polypharmacy, and chronic disease.",
         "source": "Falls assessment, PDF p. 20.",
         "id": "46.09.08",
-        "lecture": "Falls assessment"
-      },
-      {
-        "stem": "What is frailty, as defined in the lecture?",
-        "choices": [
-          "A synonym for older age",
-          "Loss of physiologic reserve that makes a person more susceptible to disability from minor stressors",
-          "A diagnosis defined by one chronic disease",
-          "A normal consequence that requires no assessment",
-          "A measure of bone density only"
-        ],
-        "correct": 1,
-        "rationale": "The slide defines frailty as loss of physiologic reserve and increased susceptibility to disability from minor stressors.",
-        "source": "Falls assessment, PDF p. 24.",
-        "id": "46.09.09",
         "lecture": "Falls assessment"
       },
       {
@@ -1772,21 +1037,6 @@ const questionBank = {
         "lecture": "Pharmacology of Anticoagulation and Antiplatelet Therapy Part 1"
       },
       {
-        "stem": "Which factors are vitamin K dependent, using the lecture mnemonic?",
-        "choices": [
-          "I, V, VIII, and XIII",
-          "X, IX, VII, and II",
-          "XI, XII, XIII, and fibrinogen",
-          "II, V, VIII, and X",
-          "VII, VIII, IX, and XI"
-        ],
-        "correct": 1,
-        "rationale": "The mnemonic “1972” represents factors X, IX, VII, and II.",
-        "source": "Pharmacology of Anticoagulation and Antiplatelet Therapy Part 1, PDF p. 18.",
-        "id": "47.03.07",
-        "lecture": "Pharmacology of Anticoagulation and Antiplatelet Therapy Part 1"
-      },
-      {
         "stem": "Which description best fits dabigatran?",
         "choices": [
           "A vitamin K antagonist with delayed onset",
@@ -1814,21 +1064,6 @@ const questionBank = {
         "rationale": "These oral “xabans” directly inhibit factor Xa.",
         "source": "Pharmacology of Anticoagulation and Antiplatelet Therapy Part 1, PDF p. 22.",
         "id": "47.03.09",
-        "lecture": "Pharmacology of Anticoagulation and Antiplatelet Therapy Part 1"
-      },
-      {
-        "stem": "Which is a general limitation of DOACs highlighted in the lecture?",
-        "choices": [
-          "They require daily INR titration in all patients",
-          "They have a delayed onset of about one week",
-          "They are inexpensive compared with generic warfarin",
-          "They are not well studied in every patient population",
-          "They are easily measured with routine PT/INR"
-        ],
-        "correct": 3,
-        "rationale": "DOACs have limited evidence in some populations, can be costly, and specialized measurement/reversal can be complex.",
-        "source": "Pharmacology of Anticoagulation and Antiplatelet Therapy Part 1, PDF p. 23.",
-        "id": "47.03.10",
         "lecture": "Pharmacology of Anticoagulation and Antiplatelet Therapy Part 1"
       },
       {
@@ -1907,21 +1142,6 @@ const questionBank = {
         "lecture": "Anticoagulation for VTE Part 2"
       },
       {
-        "stem": "For cancer-associated thrombosis, which broad treatment choice is presented?",
-        "choices": [
-          "Antiplatelet monotherapy is always preferred",
-          "Warfarin is mandatory for every patient",
-          "LMWH or selected DOACs may be considered based on patient-specific factors",
-          "No anticoagulation is appropriate",
-          "UFH is the only outpatient choice"
-        ],
-        "correct": 2,
-        "rationale": "The lecture covers LMWH, warfarin, and DOAC options in cancer-associated VTE, with choice tailored to the patient.",
-        "source": "Anticoagulation for VTE Part 2, PDF p. 41.",
-        "id": "47.04.06",
-        "lecture": "Anticoagulation for VTE Part 2"
-      },
-      {
         "stem": "What is a primary goal of treating symptomatic DVT beyond preventing PE?",
         "choices": [
           "Preventing all future cancer diagnoses",
@@ -1949,21 +1169,6 @@ const questionBank = {
         "rationale": "Duration decisions balance recurrence and bleeding risks and consider whether VTE was provoked or recurrent.",
         "source": "Anticoagulation for VTE Part 2, PDF p. 20.",
         "id": "47.04.08",
-        "lecture": "Anticoagulation for VTE Part 2"
-      },
-      {
-        "stem": "Which statement about DOACs and cancer-associated VTE is supported in the slides?",
-        "choices": [
-          "DOACs are contraindicated in every cancer patient",
-          "DOACs are proven superior for every cancer type",
-          "DOACs eliminate the need to review interactions",
-          "DOACs are effective alternatives, though individual bleeding and clinical factors matter",
-          "DOACs have no role in secondary prevention"
-        ],
-        "correct": 3,
-        "rationale": "The materials describe DOAC efficacy and the need to individualize selection, including bleeding considerations.",
-        "source": "Anticoagulation for VTE Part 2, PDF p. 39.",
-        "id": "47.04.09",
         "lecture": "Anticoagulation for VTE Part 2"
       },
       {
@@ -2039,21 +1244,6 @@ const questionBank = {
         "rationale": "The handout gives an approximate half-life of 12 hours.",
         "source": "Apixaban for VTE Maintenance Dose Resources, PDF p. 1.",
         "id": "47.05.04",
-        "lecture": "Apixaban for VTE Maintenance Dose Resources"
-      },
-      {
-        "stem": "How does food affect apixaban bioavailability according to the handout?",
-        "choices": [
-          "It must be taken only with a high-fat meal",
-          "It has no clinically meaningful impact",
-          "It reduces bioavailability by half",
-          "It doubles drug concentration",
-          "It prevents absorption completely"
-        ],
-        "correct": 1,
-        "rationale": "The provided resource states that food does not meaningfully affect bioavailability.",
-        "source": "Apixaban for VTE Maintenance Dose Resources, PDF p. 1.",
-        "id": "47.05.05",
         "lecture": "Apixaban for VTE Maintenance Dose Resources"
       },
       {
@@ -2462,21 +1652,6 @@ const questionBank = {
         "lecture": "Clinical Pathological Correlation: Pulmonary Pathology Workshop"
       },
       {
-        "stem": "What are the two broad mechanisms of atelectasis discussed in the case?",
-        "choices": [
-          "Infarction and vasculitis",
-          "Fibrosis and emphysema",
-          "Obstruction and compression",
-          "Pleural infection and edema",
-          "Hyperplasia and metaplasia"
-        ],
-        "correct": 2,
-        "rationale": "Atelectasis may result from blocked airways or external compression.",
-        "source": "Clinical Pathological Correlation: Pulmonary Pathology Workshop, PDF p. 2.",
-        "id": "47.08.03",
-        "lecture": "Clinical Pathological Correlation: Pulmonary Pathology Workshop"
-      },
-      {
         "stem": "A central bronchial mass with distal mucus-filled dilated bronchi can cause which process?",
         "choices": [
           "Diffuse alveolar hemorrhage",
@@ -2522,21 +1697,6 @@ const questionBank = {
         "lecture": "Clinical Pathological Correlation: Pulmonary Pathology Workshop"
       },
       {
-        "stem": "Which sample is described as a fine needle aspirate?",
-        "choices": [
-          "Cells obtained by needle aspiration for cytologic assessment",
-          "A complete surgical resection specimen",
-          "A pleural fluid culture only",
-          "A bronchial wash collected by suction",
-          "A blood smear"
-        ],
-        "correct": 0,
-        "rationale": "The workshop contrasts sputum, fine needle aspirate, and tissue in evaluating a lung lesion.",
-        "source": "Clinical Pathological Correlation: Pulmonary Pathology Workshop, PDF p. 2.",
-        "id": "47.08.07",
-        "lecture": "Clinical Pathological Correlation: Pulmonary Pathology Workshop"
-      },
-      {
         "stem": "What is the central space within a cavitating tumour called?",
         "choices": [
           "Atelectasis",
@@ -2549,21 +1709,6 @@ const questionBank = {
         "rationale": "The workshop’s lung cancer case asks learners to identify the central cavity in a lesion.",
         "source": "Clinical Pathological Correlation: Pulmonary Pathology Workshop, PDF p. 3.",
         "id": "47.08.08",
-        "lecture": "Clinical Pathological Correlation: Pulmonary Pathology Workshop"
-      },
-      {
-        "stem": "Which exposure was central to the workshop’s hypersensitivity pneumonitis case?",
-        "choices": [
-          "Asbestos removal",
-          "Silica mining",
-          "Bird ownership only",
-          "Coal mining",
-          "Mushroom growing exposure"
-        ],
-        "correct": 4,
-        "rationale": "The case asks about proving mushroom growing as the source of disease.",
-        "source": "Clinical Pathological Correlation: Pulmonary Pathology Workshop, PDF p. 5.",
-        "id": "47.08.09",
         "lecture": "Clinical Pathological Correlation: Pulmonary Pathology Workshop"
       },
       {
@@ -2597,21 +1742,6 @@ const questionBank = {
         "lecture": "Clinical Decision Making: Approach to Shortness of Breath"
       },
       {
-        "stem": "Which elements are included in the lecture’s problem representation structure?",
-        "choices": [
-          "Family history, billing codes, and discharge plan only",
-          "Test results without symptoms or time course",
-          "Treatment orders and consultant names",
-          "Demographics only",
-          "Patient identifiers and risks, key findings, temporal course, and semantic modifiers"
-        ],
-        "correct": 4,
-        "rationale": "The slide lists these four components for a problem representation.",
-        "source": "Clinical Decision Making: Approach to Shortness of Breath, PDF p. 15.",
-        "id": "47.09.02",
-        "lecture": "Clinical Decision Making: Approach to Shortness of Breath"
-      },
-      {
         "stem": "Why should history and examination be hypothesis driven?",
         "choices": [
           "Questions and maneuvers should discriminate among plausible diagnoses",
@@ -2624,51 +1754,6 @@ const questionBank = {
         "rationale": "The CDM process uses the differential to guide targeted history and examination.",
         "source": "Clinical Decision Making: Approach to Shortness of Breath, PDF p. 8.",
         "id": "47.09.03",
-        "lecture": "Clinical Decision Making: Approach to Shortness of Breath"
-      },
-      {
-        "stem": "How does the lecture organize causes of dyspnea?",
-        "choices": [
-          "Only by symptom severity",
-          "By major physiologic/organ-system categories, including cardiac, pulmonary, and other causes",
-          "Only by infectious versus noninfectious disease",
-          "Only by age group",
-          "By medication class alone"
-        ],
-        "correct": 1,
-        "rationale": "The initial approach groups potential causes into categories to avoid premature narrowing.",
-        "source": "Clinical Decision Making: Approach to Shortness of Breath, PDF p. 8.",
-        "id": "47.09.04",
-        "lecture": "Clinical Decision Making: Approach to Shortness of Breath"
-      },
-      {
-        "stem": "A symptom developing over hours to days is categorized as:",
-        "choices": [
-          "Chronic",
-          "Congenital",
-          "Fulminant by definition",
-          "Subacute in the lecture’s temporal framework",
-          "Asymptomatic"
-        ],
-        "correct": 3,
-        "rationale": "The slides use acute (minutes-hours), subacute (hours-days), and chronic (weeks-months) examples.",
-        "source": "Clinical Decision Making: Approach to Shortness of Breath, PDF p. 11.",
-        "id": "47.09.05",
-        "lecture": "Clinical Decision Making: Approach to Shortness of Breath"
-      },
-      {
-        "stem": "Which time course is described as chronic?",
-        "choices": [
-          "Seconds to minutes",
-          "Weeks to months",
-          "Minutes to hours only",
-          "Hours to days only",
-          "Only symptoms lasting more than ten years"
-        ],
-        "correct": 1,
-        "rationale": "The lecture gives COPD, CHF, and ILD as examples with a weeks-to-months course.",
-        "source": "Clinical Decision Making: Approach to Shortness of Breath, PDF p. 11.",
-        "id": "47.09.06",
         "lecture": "Clinical Decision Making: Approach to Shortness of Breath"
       },
       {
@@ -2732,21 +1817,6 @@ const questionBank = {
         "lecture": "Clinical Decision Making: Approach to Shortness of Breath"
       },
       {
-        "stem": "How does the lecture define pulmonary hypertension?",
-        "choices": [
-          "Systolic systemic pressure greater than 120 mmHg",
-          "Mean pulmonary artery pressure below 10 mmHg",
-          "Pulmonary capillary wedge pressure greater than 20 mmHg alone",
-          "Any increase in bronchial artery pressure",
-          "Mean pulmonary artery pressure greater than 20 mmHg"
-        ],
-        "correct": 4,
-        "rationale": "The presentation defines PH using mean pulmonary pressure above 20 mmHg.",
-        "source": "Pulmonary Hypertension, PDF p. 8.",
-        "id": "47.10.01",
-        "lecture": "Pulmonary Hypertension"
-      },
-      {
         "stem": "What is the normal pulmonary circulation generally characterized as?",
         "choices": [
           "A high-pressure system equivalent to the systemic arteries",
@@ -2774,21 +1844,6 @@ const questionBank = {
         "rationale": "TPG is the driving pressure fall across pulmonary circulation, often expressed as mPAP minus PCWP.",
         "source": "Pulmonary Hypertension, PDF p. 11.",
         "id": "47.10.03",
-        "lecture": "Pulmonary Hypertension"
-      },
-      {
-        "stem": "How is pulmonary vascular resistance calculated in the lecture?",
-        "choices": [
-          "(PCWP − mPAP) × cardiac output",
-          "(mPAP − PCWP) / cardiac output",
-          "mPAP + PCWP / heart rate",
-          "Cardiac output / mPAP",
-          "Systemic pressure − central venous pressure"
-        ],
-        "correct": 1,
-        "rationale": "PVR is the transpulmonary gradient divided by cardiac output.",
-        "source": "Pulmonary Hypertension, PDF p. 12.",
-        "id": "47.10.04",
         "lecture": "Pulmonary Hypertension"
       },
       {
@@ -3074,36 +2129,6 @@ const questionBank = {
         "lecture": "Conduction system and ECG"
       },
       {
-        "stem": "Which structure has the slowest intrinsic pacemaker rate in the hierarchy shown?",
-        "choices": [
-          "Purkinje system, 20–40 bpm",
-          "SA node, 60–100 bpm",
-          "AV node, 40–60 bpm",
-          "Atrial myocardium, 80–120 bpm",
-          "His bundle, 100–140 bpm"
-        ],
-        "correct": 0,
-        "rationale": "The slide gives intrinsic rates of 60–100 bpm for the SA node, 40–60 for the AV node, and 20–40 for the Purkinje system.",
-        "source": "Introduction to the Conduction System and the ECG, PDF p. 10.",
-        "id": "48.01.03",
-        "lecture": "Conduction system and ECG"
-      },
-      {
-        "stem": "A depolarizing wave moves away from a surface electrode. What deflection does the lecture predict?",
-        "choices": [
-          "Negative",
-          "Positive",
-          "Always biphasic",
-          "No signal is produced",
-          "A positive deflection only during repolarization"
-        ],
-        "correct": 0,
-        "rationale": "A wave moving toward an electrode gives a positive deflection; moving away gives a negative deflection.",
-        "source": "Introduction to the Conduction System and the ECG, PDF p. 11.",
-        "id": "48.01.04",
-        "lecture": "Conduction system and ECG"
-      },
-      {
         "stem": "A patient has new T-wave inversions on an ECG. Which electrical process does the T wave represent?",
         "choices": [
           "P wave",
@@ -3131,36 +2156,6 @@ const questionBank = {
         "rationale": "The PR interval reflects conduction through the atrium, AV node, and His bundle, as specified on the ECG components slide.",
         "source": "Introduction to the Conduction System and the ECG, PDF p. 13.",
         "id": "48.01.06",
-        "lecture": "Conduction system and ECG"
-      },
-      {
-        "stem": "How many frontal-plane leads are included in a standard 12-lead ECG, according to the lecture?",
-        "choices": [
-          "Three",
-          "Four",
-          "Eight",
-          "Six",
-          "Twelve"
-        ],
-        "correct": 3,
-        "rationale": "The standard ECG comprises six frontal leads and six precordial leads.",
-        "source": "Introduction to the Conduction System and the ECG, PDF p. 20.",
-        "id": "48.01.07",
-        "lecture": "Conduction system and ECG"
-      },
-      {
-        "stem": "Which lead is shown at 0° on the frontal axis diagram?",
-        "choices": [
-          "Lead II",
-          "Lead I",
-          "Lead III",
-          "aVF",
-          "aVR"
-        ],
-        "correct": 1,
-        "rationale": "The frontal axis slide places lead I at 0°, lead II at 60°, and aVF at 90°.",
-        "source": "Introduction to the Conduction System and the ECG, PDF p. 16.",
-        "id": "48.01.08",
         "lecture": "Conduction system and ECG"
       },
       {
@@ -3209,21 +2204,6 @@ const questionBank = {
         "lecture": "Adenosine for SVT"
       },
       {
-        "stem": "Which receptor and signaling pathway are described for adenosine at the AV node?",
-        "choices": [
-          "A2A receptor, Gs-coupled activation of adenylyl cyclase",
-          "Beta-1 receptor, Gs-coupled activation of cAMP",
-          "M2 receptor, direct sodium-channel blockade",
-          "A1 receptor, Gi-coupled inhibition of adenylyl cyclase",
-          "A1 receptor, Gq-coupled activation of phospholipase C"
-        ],
-        "correct": 3,
-        "rationale": "The handout identifies the AV nodal A1 receptor as Gi coupled; it inhibits adenylyl cyclase and lowers intracellular cAMP.",
-        "source": "Adenosine for Acute Termination of AV Node-Dependent Paroxysmal SVT, PDF p. 1.",
-        "id": "48.02.02",
-        "lecture": "Adenosine for SVT"
-      },
-      {
         "stem": "How is adenosine primarily cleared?",
         "choices": [
           "Cellular uptake",
@@ -3236,21 +2216,6 @@ const questionBank = {
         "rationale": "The handout says adenosine is cleared primarily through cellular uptake rather than renal or hepatic elimination, giving it a very short half-life.",
         "source": "Adenosine for Acute Termination of AV Node-Dependent Paroxysmal SVT, PDF p. 1.",
         "id": "48.02.03",
-        "lecture": "Adenosine for SVT"
-      },
-      {
-        "stem": "Which symptom is listed as the most common adverse effect of adenosine?",
-        "choices": [
-          "Bronchospasm",
-          "Seizure",
-          "Persistent hypotension",
-          "Nausea",
-          "Flushing"
-        ],
-        "correct": 4,
-        "rationale": "Flushing is identified as the most common adverse effect. Other listed effects include chest tightness, dyspnea, transient block or arrhythmias, nausea, and lightheadedness.",
-        "source": "Adenosine for Acute Termination of AV Node-Dependent Paroxysmal SVT, PDF p. 1.",
-        "id": "48.02.04",
         "lecture": "Adenosine for SVT"
       },
       {
@@ -3269,21 +2234,6 @@ const questionBank = {
         "lecture": "Adenosine for SVT"
       },
       {
-        "stem": "A patient with known Wolff–Parkinson–White syndrome presents with an irregular, wide-complex tachycardia. Which diagnosis in the handout is a contraindication to adenosine?",
-        "choices": [
-          "Typical atrial flutter without pre-excitation",
-          "Sinus tachycardia",
-          "Atrial fibrillation with pre-excitation (WPW)",
-          "AVNRT",
-          "Orthodromic AVRT without pre-excitation"
-        ],
-        "correct": 2,
-        "rationale": "The handout specifically lists AF with pre-excitation as a contraindication.",
-        "source": "Adenosine for Acute Termination of AV Node-Dependent Paroxysmal SVT, PDF p. 2.",
-        "id": "48.02.06",
-        "lecture": "Adenosine for SVT"
-      },
-      {
         "stem": "What interaction should be expected when a patient has consumed caffeine before planned adenosine use?",
         "choices": [
           "Caffeine markedly prolongs adenosine half-life by blocking cellular uptake",
@@ -3296,21 +2246,6 @@ const questionBank = {
         "rationale": "The patient advice states caffeine antagonizes adenosine, so caffeine-containing foods and drinks should be avoided before planned use.",
         "source": "Adenosine for Acute Termination of AV Node-Dependent Paroxysmal SVT, PDF p. 2.",
         "id": "48.02.07",
-        "lecture": "Adenosine for SVT"
-      },
-      {
-        "stem": "Which drug listed in the handout can potentiate adenosine's effects through an interaction?",
-        "choices": [
-          "Theophylline",
-          "Caffeine",
-          "Dipyridamole",
-          "Carbamazepine",
-          "All listed drugs reduce adenosine effect"
-        ],
-        "correct": 2,
-        "rationale": "Dipyridamole is included among the interacting medications; methyl-xanthines such as theophylline and caffeine antagonize adenosine, while other listed drugs also warrant interaction review.",
-        "source": "Adenosine for Acute Termination of AV Node-Dependent Paroxysmal SVT, PDF pp. 1–2.",
-        "id": "48.02.08",
         "lecture": "Adenosine for SVT"
       },
       {
@@ -3359,36 +2294,6 @@ const questionBank = {
         "lecture": "Atrial fibrillation and flutter, part 1"
       },
       {
-        "stem": "Which definition of paroxysmal AF is used in the lecture?",
-        "choices": [
-          "AF continuously present for more than 12 months",
-          "Episodes last more than 7 days",
-          "Episodes self-terminate in less than 7 days",
-          "AF that requires cardioversion",
-          "AF occurring only during sleep"
-        ],
-        "correct": 2,
-        "rationale": "The lecture defines paroxysmal episodes as self-terminating within less than 7 days; persistent lasts more than 7 days and long-standing persistent is continuous beyond 12 months.",
-        "source": "Atrial Fibrillation / Atrial Flutter Part 1, PDF p. 16.",
-        "id": "48.03.02",
-        "lecture": "Atrial fibrillation and flutter, part 1"
-      },
-      {
-        "stem": "Typical atrial flutter is described as having what underlying mechanism?",
-        "choices": [
-          "Multiple disorganized atrial wavelets without a stable circuit",
-          "A large re-entrant loop in the atria",
-          "An AV nodal focal automaticity mechanism",
-          "A ventricular re-entry circuit",
-          "A single triggered focus in the Purkinje system"
-        ],
-        "correct": 1,
-        "rationale": "The lecture describes atrial flutter as an organized atrial rhythm caused by a large re-entrant loop.",
-        "source": "Atrial Fibrillation / Atrial Flutter Part 1, PDF pp. 18–19.",
-        "id": "48.03.03",
-        "lecture": "Atrial fibrillation and flutter, part 1"
-      },
-      {
         "stem": "A patient with palpitations has typical atrial flutter with fixed 2:1 AV conduction. Which ventricular rate would you expect?",
         "choices": [
           "About 60 bpm",
@@ -3404,36 +2309,6 @@ const questionBank = {
         "lecture": "Atrial fibrillation and flutter, part 1"
       },
       {
-        "stem": "Which description is characteristic of typical flutter on the ECG slide?",
-        "choices": [
-          "Negative deflections in II, III, and aVF with a small positive deflection in V1",
-          "Positive deflections in II, III, and aVF with a negative V1 deflection",
-          "No atrial activity and consistently irregular QRS intervals",
-          "A single P wave before every QRS with a long PR interval",
-          "A delta wave in all limb leads"
-        ],
-        "correct": 0,
-        "rationale": "Typical flutter is shown with negative atrial deflections in II, III, and aVF and a small positive deflection in V1; ventricular regularity may vary.",
-        "source": "Atrial Fibrillation / Atrial Flutter Part 1, PDF p. 21.",
-        "id": "48.03.05",
-        "lecture": "Atrial fibrillation and flutter, part 1"
-      },
-      {
-        "stem": "Which listed factor is grouped with increased atrial strain as an AF predisposition?",
-        "choices": [
-          "Thyrotoxicosis",
-          "Hypertension",
-          "Alcohol use",
-          "Pneumonia",
-          "Stimulant use"
-        ],
-        "correct": 1,
-        "rationale": "Hypertension is grouped with valvular disease, heart failure, and pulmonary emboli under increased atrial strain. Thyrotoxicosis, alcohol, and stimulants are listed under irritability.",
-        "source": "Atrial Fibrillation / Atrial Flutter Part 1, PDF p. 25.",
-        "id": "48.03.06",
-        "lecture": "Atrial fibrillation and flutter, part 1"
-      },
-      {
         "stem": "Which consequence of AF is linked to loss of coordinated atrial contraction?",
         "choices": [
           "Increased ventricular pre-excitation",
@@ -3446,36 +2321,6 @@ const questionBank = {
         "rationale": "The lecture identifies loss of coordinated atrial contraction and loss of the atrial kick as a clinical impact of AF.",
         "source": "Atrial Fibrillation / Atrial Flutter Part 1, PDF p. 31.",
         "id": "48.03.07",
-        "lecture": "Atrial fibrillation and flutter, part 1"
-      },
-      {
-        "stem": "What is the usual resting heart-rate target for rate control stated in this lecture?",
-        "choices": [
-          "Less than 60 bpm",
-          "Less than 120 bpm in every patient",
-          "Exactly 150 bpm",
-          "Less than 100 bpm",
-          "Greater than 100 bpm"
-        ],
-        "correct": 3,
-        "rationale": "The lecture gives a typical resting target below 100 bpm, with adjustment for individual patients.",
-        "source": "Atrial Fibrillation / Atrial Flutter Part 1, PDF p. 49.",
-        "id": "48.03.08",
-        "lecture": "Atrial fibrillation and flutter, part 1"
-      },
-      {
-        "stem": "Which medication class is listed as a rate-control option that blocks AV nodal conduction?",
-        "choices": [
-          "Dihydropyridine calcium channel blockers",
-          "Nitrates",
-          "Thiazide diuretics",
-          "Class II sodium channel blockers",
-          "Non-dihydropyridine calcium channel blockers"
-        ],
-        "correct": 4,
-        "rationale": "Diltiazem and verapamil are identified as non-dihydropyridine AV nodal blockers. Dihydropyridines such as amlodipine are listed as having no rate-control effect.",
-        "source": "Atrial Fibrillation / Atrial Flutter Part 1, PDF p. 52.",
-        "id": "48.03.09",
         "lecture": "Atrial fibrillation and flutter, part 1"
       },
       {
@@ -3584,21 +2429,6 @@ const questionBank = {
         "lecture": "Approach to syncope"
       },
       {
-        "stem": "Which historical pattern best fits orthostatic syncope in the comparison table?",
-        "choices": [
-          "Standing quickly, dehydration, or medications with symptoms developing over minutes",
-          "Emotional stress and sudden collapse without warning",
-          "Exertion with known structural heart disease",
-          "Needle exposure with nausea and sweating",
-          "Palpitations followed by prolonged post-ictal confusion"
-        ],
-        "correct": 0,
-        "rationale": "Orthostatic syncope is linked to standing, dehydration, and medications, with gradual symptoms often within minutes of standing.",
-        "source": "CDM MEDD 421 Syncope, PDF p. 42.",
-        "id": "48.04.07",
-        "lecture": "Approach to syncope"
-      },
-      {
         "stem": "A student faints in a warm procedure room after developing nausea and sweating. Which set of triggers fits the same reflex mechanism?",
         "choices": [
           "Sudden standing in a patient taking a diuretic only",
@@ -3642,111 +2472,6 @@ const questionBank = {
         "source": "CDM MEDD 421 Syncope, PDF p. 25.",
         "id": "48.04.10",
         "lecture": "Approach to syncope"
-      },
-      {
-        "stem": "A 70-year-old with newly diagnosed non-valvular AF has no history of hypertension, heart failure, diabetes or stroke. Which finding still triggers consideration of oral anticoagulation under the lecture’s CCS CHADS-65 algorithm?",
-        "choices": [
-          "Age 55 years or older alone",
-          "Isolated palpitations",
-          "A single episode of sinus tachycardia",
-          "Age 65 years or older",
-          "Atrial flutter with no other details"
-        ],
-        "correct": 3,
-        "rationale": "The algorithm shown uses age 65 or older, prior stroke/TIA, or CHADS2 risk factors to guide oral anticoagulation in non-valvular AF.",
-        "source": "Atrial Fibrillation and Flutter, Part 2, PDF p. 3.",
-        "id": "48.05.01",
-        "lecture": "Atrial fibrillation and flutter, part 2"
-      },
-      {
-        "stem": "Which oral anticoagulant preference is stated in the algorithm slide?",
-        "choices": [
-          "Warfarin is preferred over all DOACs",
-          "Aspirin is preferred to anticoagulation in every patient",
-          "No anticoagulant is preferred",
-          "Heparin is preferred for long-term outpatient use",
-          "A DOAC is preferred over warfarin"
-        ],
-        "correct": 4,
-        "rationale": "The slide explicitly notes that a DOAC is preferred over warfarin in the depicted non-valvular AF algorithm.",
-        "source": "Atrial Fibrillation and Flutter, Part 2, PDF p. 3.",
-        "id": "48.05.02",
-        "lecture": "Atrial fibrillation and flutter, part 2"
-      },
-      {
-        "stem": "What is the lecture's first-line agent for ventricular rate control in AF?",
-        "choices": [
-          "Class Ic antiarrhythmic",
-          "Adenosine",
-          "Beta-blocker",
-          "Aspirin",
-          "Digoxin as the universal first step"
-        ],
-        "correct": 2,
-        "rationale": "The rate-control slides identify a beta-blocker as first line and give a resting heart-rate target below 100 bpm.",
-        "source": "Atrial Fibrillation and Flutter, Part 2, PDF p. 5.",
-        "id": "48.05.03",
-        "lecture": "Atrial fibrillation and flutter, part 2"
-      },
-      {
-        "stem": "A patient’s resting ventricular rate remains above the case pathway’s target despite beta-blockade. Which add-on drug is shown in the lecture?",
-        "choices": [
-          "Add aspirin",
-          "Stop all rate-control therapy",
-          "Add a class Ic drug in every patient",
-          "Add digoxin",
-          "Add a dihydropyridine calcium channel blocker"
-        ],
-        "correct": 3,
-        "rationale": "The case pathway shows adding digoxin when the rate target is not achieved, with AV node ablation also considered.",
-        "source": "Atrial Fibrillation and Flutter, Part 2, PDF p. 5.",
-        "id": "48.05.04",
-        "lecture": "Atrial fibrillation and flutter, part 2"
-      },
-      {
-        "stem": "Which clinical benefit is listed as a potential advantage of rhythm control?",
-        "choices": [
-          "Improved symptoms and quality of life",
-          "Guaranteed elimination of stroke risk",
-          "No need to assess comorbidities",
-          "Prevention of all AF recurrence",
-          "Universal reduction in mortality regardless of patient profile"
-        ],
-        "correct": 0,
-        "rationale": "The lecture lists improved symptoms and quality of life as a potential benefit; other proposed benefits are discussed with trial-specific evidence and uncertainty.",
-        "source": "Atrial Fibrillation and Flutter, Part 2, PDF p. 6.",
-        "id": "48.05.05",
-        "lecture": "Atrial fibrillation and flutter, part 2"
-      },
-      {
-        "stem": "What did the EAST-AFNET study population description specify about AF duration?",
-        "choices": [
-          "Recent-onset AF of one year or less, with median duration 36 days",
-          "AF continuously present for more than 12 years",
-          "Only paroxysmal AF lasting less than one day",
-          "AF beginning more than five years earlier",
-          "No limit on AF duration was specified"
-        ],
-        "correct": 0,
-        "rationale": "The slide describes recent-onset AF of one year or less and a median duration of 36 days, alongside specified cardiovascular risk factors.",
-        "source": "Atrial Fibrillation and Flutter, Part 2, PDF p. 6.",
-        "id": "48.05.06",
-        "lecture": "Atrial fibrillation and flutter, part 2"
-      },
-      {
-        "stem": "Which antiarrhythmic agents are listed as Class Ic options for rhythm control?",
-        "choices": [
-          "Amiodarone and sotalol",
-          "Dofetilide and dronedarone",
-          "Flecainide and propafenone",
-          "Digoxin and verapamil",
-          "Adenosine and procainamide"
-        ],
-        "correct": 2,
-        "rationale": "The options slide lists flecainide and propafenone as Class Ic drugs; amiodarone, dofetilide, dronedarone, and sotalol are listed as Class III.",
-        "source": "Atrial Fibrillation and Flutter, Part 2, PDF p. 7.",
-        "id": "48.05.07",
-        "lecture": "Atrial fibrillation and flutter, part 2"
       },
       {
         "stem": "An electrophysiologist isolates the pulmonary veins to reduce recurrent episodes of paroxysmal AF. What is the immediate electrophysiologic goal of this procedure?",
@@ -3820,20 +2545,6 @@ const questionBank = {
         "correct": 1,
         "rationale": "B (normal strength, but repetitive taps become slower and smaller) is bradykinesia with decremental amplitude. Strength is preserved but modulation is impaired, which is the lecture's definition of a movement disorder. A is a classic UMN (pyramidal) lesion (weakness with hyperreflexia, impaired generation). C is an LMN lesion (flaccid weakness, absent reflexes, fasciculations). D is paralysis, so generation is lost. Pattern: weak means pyramidal; strong but moving abnormally means movement disorder.",
         "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Introduction to Movement Disorders"
-      },
-      {
-        "id": "49.source.01.02",
-        "stem": "Why does the lecture make \"What is the phenomenology?\" the first step for movement disorders?",
-        "choices": [
-          "Movement disorders rarely have identifiable causes",
-          "Phenomenology is easier to assess than strength or reflexes",
-          "Most localize to the basal ganglia, so localization narrows little, while phenomenology points toward etiology",
-          "The pyramidal system is responsible for most movement disorders"
-        ],
-        "correct": 2,
-        "rationale": "Most movement disorders localize to the basal ganglia, so \"where?\" narrows little. Phenomenology is what points toward etiology.",
-        "source": "Final Exam MCQ Compilation · Question 2",
         "lecture": "Introduction to Movement Disorders"
       },
       {
@@ -3949,20 +2660,6 @@ const questionBank = {
         "lecture": "Introduction to Movement Disorders"
       },
       {
-        "id": "49.source.02.01",
-        "stem": "Under the MDS criteria presented in this lecture, parkinsonism requires:",
-        "choices": [
-          "Rest tremor plus rigidity, with bradykinesia optional",
-          "Bradykinesia plus postural instability",
-          "Rest tremor alone, as the most specific feature",
-          "Bradykinesia plus rest tremor and/or rigidity"
-        ],
-        "correct": 3,
-        "rationale": "The MDS criteria require bradykinesia plus rest tremor and/or rigidity. Tremor alone is not enough, and the lecture notes that 20–30% of people with PD never have rest tremor. Postural instability is not part of this definition.",
-        "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Parkinson Disease Overview"
-      },
-      {
         "id": "49.source.02.02",
         "stem": "A 64-year-old man's wife reports he shouts and punches while asleep, apparently acting out dreams. He is diagnosed with idiopathic REM sleep behavior disorder. Which statement is most accurate?",
         "choices": [
@@ -3974,20 +2671,6 @@ const questionBank = {
         "correct": 1,
         "rationale": "Idiopathic RBD carries a risk of over 80% for PD, MSA or DLB within 12–15 years, so it is a premotor stage of an α-synucleinopathy.",
         "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Parkinson Disease Overview"
-      },
-      {
-        "id": "49.source.02.03",
-        "stem": "Which statement about PD epidemiology is consistent with the lecture?",
-        "choices": [
-          "Age is the most important risk factor",
-          "Women outnumber men roughly 60:40",
-          "Most cases are monogenic",
-          "It is the most common neurodegenerative disorder, ahead of Alzheimer's disease"
-        ],
-        "correct": 0,
-        "rationale": "Age is the most important risk factor. Males outnumber females 60:40, only about 10–15% of cases are monogenic, and PD is second to Alzheimer's disease.",
-        "source": "Final Exam MCQ Compilation · Question 3",
         "lecture": "Parkinson Disease Overview"
       },
       {
@@ -4145,20 +2828,6 @@ const questionBank = {
         "lecture": "Hyperkinetic Movement Disorders Part 1: Tremor, Myoclonus and Tics"
       },
       {
-        "id": "49.source.03.05",
-        "stem": "Which statement about essential tremor is correct per the lecture?",
-        "choices": [
-          "About half of patients have a family history, and the tremor is postural and kinetic in both upper limbs",
-          "Most patients present with isolated head tremor, which confirms the diagnosis",
-          "The tremor occurs only at rest",
-          "It starts slow and coarse and later becomes fast and fine"
-        ],
-        "correct": 0,
-        "rationale": "About 50% have a family history, and it is a bilateral postural and kinetic tremor of the upper limbs. Isolated head tremor is likely cervical dystonia, not ET. It is not a rest tremor, and it starts fast and fine, then becomes slow and coarse (D reverses this).",
-        "source": "Final Exam MCQ Compilation · Question 5",
-        "lecture": "Hyperkinetic Movement Disorders Part 1: Tremor, Myoclonus and Tics"
-      },
-      {
         "id": "49.source.03.06",
         "stem": "A 58-year-old with essential tremor has poorly controlled asthma and a resting heart rate of 48. Which is the most appropriate first-line agent among these?",
         "choices": [
@@ -4187,20 +2856,6 @@ const questionBank = {
         "lecture": "Hyperkinetic Movement Disorders Part 1: Tremor, Myoclonus and Tics"
       },
       {
-        "id": "49.source.03.08",
-        "stem": "A 70-year-old inpatient develops new generalized, multifocal myoclonus. Per the lecture, which is the most appropriate initial evaluation?",
-        "choices": [
-          "Botulinum toxin injections to the affected muscles",
-          "A trial of propranolol",
-          "Genetic testing for hereditary myoclonus",
-          "Review the full medication list including PRNs and check liver enzymes and function, renal function and urea"
-        ],
-        "correct": 3,
-        "rationale": "For generalized or multifocal myoclonus, review the full medication list (including PRNs) and check liver enzymes and function, renal function and urea. Botulinum toxin is for hemifacial spasm.",
-        "source": "Final Exam MCQ Compilation · Question 8",
-        "lecture": "Hyperkinetic Movement Disorders Part 1: Tremor, Myoclonus and Tics"
-      },
-      {
         "id": "49.source.03.09",
         "stem": "A man in the ICU, two days after a cardiac arrest, has generalized, synchronous, unrelenting myoclonus occurring spontaneously and triggered by touch and sound. Which statement is correct?",
         "choices": [
@@ -4212,20 +2867,6 @@ const questionBank = {
         "correct": 1,
         "rationale": "Generalized, synchronous, unrelenting myoclonus within days of anoxic injury is acute post-anoxic myoclonus, thought to be brainstem in origin, and a poor prognostic marker. Lance-Adams is delayed (days to weeks) and action-induced.",
         "source": "Final Exam MCQ Compilation · Question 9",
-        "lecture": "Hyperkinetic Movement Disorders Part 1: Tremor, Myoclonus and Tics"
-      },
-      {
-        "id": "49.source.03.10",
-        "stem": "Which patient meets the lecture's criteria for Tourette syndrome?",
-        "choices": [
-          "A 25-year-old with two motor tics and one vocal tic for 6 months, onset at age 24",
-          "A 9-year-old with several motor tics and a throat-clearing vocal tic for 2 years since age 7, with no drug or medical cause",
-          "A 7-year-old with multiple motor tics but no vocal tics for 3 years",
-          "A 30-year-old who developed multiple motor and vocal tics after starting a stimulant"
-        ],
-        "correct": 1,
-        "rationale": "Tourette requires 2 or more motor tics plus at least one vocal tic, for at least 1 year, with onset before age 18 and no drug or medical cause. A fails on duration and onset age, C has no vocal tic, and D is drug-induced.",
-        "source": "Final Exam MCQ Compilation · Question 10",
         "lecture": "Hyperkinetic Movement Disorders Part 1: Tremor, Myoclonus and Tics"
       },
       {
@@ -4254,20 +2895,6 @@ const questionBank = {
         "correct": 0,
         "rationale": "An impulse control disorder from a dopamine agonist, which is dose-dependent and occurs in about 10%. Ask about it at every visit.",
         "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Management of Parkinson Disease Part 1: Pharmacology"
-      },
-      {
-        "id": "49.source.04.03",
-        "stem": "A patient's first morning levodopa dose takes about 60 minutes to work. He takes it with a protein-rich breakfast and has a bowel movement every 3–4 days. Which initial approach best fits the lecture?",
-        "choices": [
-          "Switch to a CR levodopa formulation",
-          "Stop levodopa and use entacapone alone",
-          "Refer immediately for DBS",
-          "Treat the constipation, separate levodopa from protein by at least 30 minutes, and consider chewing the IR tablet"
-        ],
-        "correct": 3,
-        "rationale": "Treat constipation, space levodopa at least 30 minutes from protein, and chew the IR tablet. CR would act even more slowly.",
-        "source": "Final Exam MCQ Compilation · Question 3",
         "lecture": "Management of Parkinson Disease Part 1: Pharmacology"
       },
       {
@@ -4313,34 +2940,6 @@ const questionBank = {
         "lecture": "Management of Parkinson Disease Part 1: Pharmacology"
       },
       {
-        "id": "49.source.04.07",
-        "stem": "Which statement about falls in PD is consistent with the lecture?",
-        "choices": [
-          "They are usually due to a single cause, postural instability",
-          "Orthostatic hypotension can be ignored if the patient has no symptoms",
-          "They are multifactorial; cholinesterase inhibitors reduced falls in several studies, and a walker is preferred to a cane",
-          "Gait aids and physiotherapy have no role"
-        ],
-        "correct": 2,
-        "rationale": "Falls are multifactorial. Cholinesterase inhibitors reduced falls in several studies, and a walker is preferred to a cane.",
-        "source": "Final Exam MCQ Compilation · Question 7",
-        "lecture": "Management of Parkinson Disease Part 1: Pharmacology"
-      },
-      {
-        "id": "49.source.04.08",
-        "stem": "Which statement about DBS is consistent with the lecture?",
-        "choices": [
-          "It is first-line therapy for early, mild PD",
-          "It improves symptoms that do not respond to levodopa",
-          "It is best suited to patients with cognitive impairment",
-          "Targets are the GPi or STN; it mimics the patient's best \"on\" state and is generally reserved for younger, cognitively intact patients with medically refractory motor complications"
-        ],
-        "correct": 3,
-        "rationale": "DBS targets the GPi or STN and mimics the best \"on\" state. It doesn't treat levodopa-unresponsive symptoms and is reserved for younger, cognitively intact patients with medically refractory complications.",
-        "source": "Final Exam MCQ Compilation · Question 8",
-        "lecture": "Management of Parkinson Disease Part 1: Pharmacology"
-      },
-      {
         "id": "49.source.04.09",
         "stem": "A man on levodopa and rasagiline gets drenching sweats, hand paresthesias and worsening anxiety at about 1500 each day, resolving about 20 minutes after his 1600 levodopa dose. The best interpretation is:",
         "choices": [
@@ -4369,34 +2968,6 @@ const questionBank = {
         "lecture": "Management of Parkinson Disease Part 1: Pharmacology"
       },
       {
-        "id": "49.source.05.01",
-        "stem": "Which best describes interdisciplinary care as the lecture defines it?",
-        "choices": [
-          "Each discipline independently treats the issues in its own specialty",
-          "A physician directs the plan and the other professionals carry it out",
-          "Team members, including the patient and family, collaboratively develop a coordinated care plan while respecting each other's autonomy",
-          "Allied health referral begins only after complications develop"
-        ],
-        "correct": 2,
-        "rationale": "Interdisciplinary care is collaborative planning that includes the patient and family, with role interdependence and respect for autonomy. A describes multidisciplinary care.",
-        "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Management of Parkinson Disease Part 2: Interprofessional Collaboration"
-      },
-      {
-        "id": "49.source.05.02",
-        "stem": "A man recently started levodopa asks about taking pills with meals and about his constipation. Which teaching points match the lecture?",
-        "choices": [
-          "Protein can reduce levodopa absorption and effectiveness, and constipation can impair absorption",
-          "Levodopa should always be taken with a high-protein meal to prevent nausea",
-          "Bowel function does not affect medication absorption",
-          "Initial nausea or light-headedness means the drug should be stopped permanently"
-        ],
-        "correct": 0,
-        "rationale": "Protein competes with levodopa for absorption, and constipation impairs absorption. High-protein meals reduce effectiveness. Initial nausea or light-headedness is expected during initiation, not a reason to stop.",
-        "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Management of Parkinson Disease Part 2: Interprofessional Collaboration"
-      },
-      {
         "id": "49.source.05.03",
         "stem": "Which is a baseline outcome measure a physiotherapist would record at an early-stage assessment?",
         "choices": [
@@ -4408,90 +2979,6 @@ const questionBank = {
         "correct": 3,
         "rationale": "The PT's baseline measures are gait speed, Timed Up and Go, Timed 5 Sit to Stand, and the Berg or miniBESTest. VR-QOL, SDQ and hearing screening belong to the SLP.",
         "source": "Final Exam MCQ Compilation · Question 3",
-        "lecture": "Management of Parkinson Disease Part 2: Interprofessional Collaboration"
-      },
-      {
-        "id": "49.source.05.04",
-        "stem": "A patient's Swallow Disturbance Questionnaire score is 14. According to the lecture, the next step is:",
-        "choices": [
-          "Reassure and rescreen in several years",
-          "Refer for a comprehensive swallow assessment (VFSS or FEES)",
-          "Trial a voice amplifier alone",
-          "Provide a low-tech communication book"
-        ],
-        "correct": 1,
-        "rationale": "The lecture says an SDQ score over 12.5 should be referred for a comprehensive swallow assessment (VFSS or FEES); 14 is above the cut-off. Reassuring and rescreening ignores a positive screen. A voice amplifier or communication book addresses speech and communication, not swallowing. Pneumonia is the leading cause of death in PD, and swallowing impairment can be silent, so a screen result should trigger instrumental testing. (The 12.5 cut-off could not be verified against the SDQ validation study.)",
-        "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "Management of Parkinson Disease Part 2: Interprofessional Collaboration"
-      },
-      {
-        "id": "49.source.05.05",
-        "stem": "A 70-year-old says his medications aren't working as well, has pills sticking in his throat and slower thinking, and doesn't reliably take his doses. Which nursing approach best fits the lecture?",
-        "choices": [
-          "Immediately increase the levodopa dose",
-          "Refer for DBS without further assessment",
-          "Determine whether the change is gradual or sudden, check for infection, relate symptoms to ON/OFF timing, review dose times, request a symptom diary, check a recent MoCA, consider a swallowing assessment and use adherence aids such as bubble packing or phone alarms",
-          "Advise him to skip doses when pills stick"
-        ],
-        "correct": 2,
-        "rationale": "A structured nursing assessment covers: gradual vs sudden change, infection, ON/OFF timing, dose review, diary, MoCA, swallowing, and adherence aids. Increasing the dose or referring for DBS before assessing skips that.",
-        "source": "Final Exam MCQ Compilation · Question 5",
-        "lecture": "Management of Parkinson Disease Part 2: Interprofessional Collaboration"
-      },
-      {
-        "id": "49.source.05.06",
-        "stem": "An occupational therapist wants to assess a patient's visual attention, peripheral vision, scanning and reaction time as part of evaluating driving. Which tool did the lecture show?",
-        "choices": [
-          "Dynavision",
-          "Berg Balance Assessment",
-          "VR-QOL questionnaire",
-          "An expiratory muscle strength trainer"
-        ],
-        "correct": 0,
-        "rationale": "Dynavision assesses visual attention, peripheral vision, scanning, reaction time and visuomotor coordination. Berg tests balance, and VR-QOL measures voice.",
-        "source": "Final Exam MCQ Compilation · Question 6",
-        "lecture": "Management of Parkinson Disease Part 2: Interprofessional Collaboration"
-      },
-      {
-        "id": "49.source.05.07",
-        "stem": "A late-stage patient reports \"seeing people in the house.\" Which nursing assessment fits the lecture?",
-        "choices": [
-          "Start an antipsychotic immediately",
-          "Dismiss it as normal aging",
-          "Stop levodopa abruptly to see whether it resolves",
-          "Assess frequency, review medications that may cause hallucinations, ask whether they are troubling, and reassess medication self-management and caregiver support"
-        ],
-        "correct": 3,
-        "rationale": "Assess frequency, medications that may cause hallucinations, and whether they are troubling, and reassess medication self-management and caregiver support. Abruptly stopping levodopa is dangerous (parkinsonism-hyperpyrexia syndrome).",
-        "source": "Final Exam MCQ Compilation · Question 7",
-        "lecture": "Management of Parkinson Disease Part 2: Interprofessional Collaboration"
-      },
-      {
-        "id": "49.source.05.08",
-        "stem": "Which patient best meets the lecture's criteria for LCIG or subcutaneous levodopa infusion?",
-        "choices": [
-          "A newly diagnosed patient with mild tremor",
-          "A patient with advanced PD and motor fluctuations spending over 25% of time OFF despite adequate trials of levodopa and adjunctive medications",
-          "A patient whose symptoms are well controlled with minimal OFF time",
-          "A patient whose only problem is hallucinations"
-        ],
-        "correct": 1,
-        "rationale": "The criteria are advanced PD with motor fluctuations and over 25% OFF despite adequate trials of levodopa and adjunctive drugs.",
-        "source": "Final Exam MCQ Compilation · Question 8",
-        "lecture": "Management of Parkinson Disease Part 2: Interprofessional Collaboration"
-      },
-      {
-        "id": "49.source.05.09",
-        "stem": "Which advice for postural hypotension matches the lecture's nursing recommendations?",
-        "choices": [
-          "Restrict fluids and salt",
-          "Stay lying flat for most of the day",
-          "Increase water intake, increase salt in the diet and elevate the legs",
-          "Stop all PD medications"
-        ],
-        "correct": 2,
-        "rationale": "Increase water, increase salt and elevate the legs.",
-        "source": "Final Exam MCQ Compilation · Question 9",
         "lecture": "Management of Parkinson Disease Part 2: Interprofessional Collaboration"
       },
       {
@@ -4593,20 +3080,6 @@ const questionBank = {
         "lecture": "Hyperkinetic Movement Disorders Part 2: Chorea and Dystonia"
       },
       {
-        "id": "49.source.06.07",
-        "stem": "Which statement about tardive syndromes is consistent with the lecture?",
-        "choices": [
-          "Tardive dystonia is more common in older patients",
-          "Tardive dyskinesia classically features axial truncal hyperextension",
-          "Anticholinergics are preferred for generalized dystonia in older adults",
-          "Onset typically occurs after roughly 6 months of chronic neuroleptic exposure"
-        ],
-        "correct": 3,
-        "rationale": "Onset typically comes after roughly 6 months of chronic neuroleptic exposure (mean about 6 months); tardive means \"late\". A reverses the age pattern: tardive dystonia is more common in younger patients, tardive dyskinesia (choreiform oromandibular movements) in older patients. B swaps the syndromes' features: axial truncal and cervical hyperextension is tardive dystonia. C is wrong because anticholinergics are for generalized dystonia in a young person and are avoided in older people because of cognitive side effects.",
-        "source": "Final Exam MCQ Compilation · Question 7",
-        "lecture": "Hyperkinetic Movement Disorders Part 2: Chorea and Dystonia"
-      },
-      {
         "id": "49.source.06.08",
         "stem": "A young woman develops new chorea. Her ANA and anti-dsDNA are positive. Which is the mainstay of treatment?",
         "choices": [
@@ -4632,20 +3105,6 @@ const questionBank = {
         "correct": 3,
         "rationale": "Huntington disease is autosomal dominant, with HTT triplet expansion causing chorea and behavioural change.",
         "source": "Final Exam MCQ Compilation · Question 9",
-        "lecture": "Hyperkinetic Movement Disorders Part 2: Chorea and Dystonia"
-      },
-      {
-        "id": "49.source.06.10",
-        "stem": "Which statement about symptomatic treatment of chorea is consistent with the lecture?",
-        "choices": [
-          "Anticholinergics such as trihexyphenidyl are first-line for all chorea",
-          "Botulinum toxin is the standard treatment for generalized chorea",
-          "Low-dose D2 blockers such as risperidone can help, alongside treating the cause",
-          "Levodopa at escalating doses is the standard treatment for chorea"
-        ],
-        "correct": 2,
-        "rationale": "Neuroleptics (D2 blockers) such as low-dose risperidone (0.5–1 mg once or twice daily) can be very effective for symptomatic chorea, but the underlying cause (e.g. autoimmune) remains the mainstay of treatment. Anticholinergics belong to dystonia and the acute dystonic reaction; botulinum toxin is for focal dystonia; levodopa is first-line for dopa-responsive dystonia and can itself cause chorea (levodopa-induced dyskinesia).",
-        "source": "Final Exam MCQ Compilation · Question 10",
         "lecture": "Hyperkinetic Movement Disorders Part 2: Chorea and Dystonia"
       },
       {
@@ -4691,34 +3150,6 @@ const questionBank = {
         "lecture": "Clinical Decision Making: Approach to Gait Dysfunction and Ataxia"
       },
       {
-        "id": "49.source.07.04",
-        "stem": "A 62-year-old smoker has a cerebellar syndrome that has progressed over about 3 months. Which time category and concern fit the lecture's schema?",
-        "choices": [
-          "Acute (days to weeks); cerebellar stroke is the main concern",
-          "Chronic (months to years); hereditary ataxia is the main concern",
-          "Subacute (weeks to months); paraneoplastic disease or a mass lesion are concerns",
-          "Acute (days to weeks); toxin exposure is the only consideration"
-        ],
-        "correct": 2,
-        "rationale": "Progression over about 3 months is subacute (weeks to months), and a smoker raises paraneoplastic disease (e.g. small cell lung cancer) or a mass lesion.",
-        "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "Clinical Decision Making: Approach to Gait Dysfunction and Ataxia"
-      },
-      {
-        "id": "49.source.07.05",
-        "stem": "Which investigation does the lecture reserve for ataxia that is progressing more rapidly?",
-        "choices": [
-          "Lumbar puncture",
-          "A genetic ataxia panel",
-          "Tilt table testing",
-          "Audiometry with electrocochleography"
-        ],
-        "correct": 0,
-        "rationale": "Lumbar puncture is for ataxia progressing more rapidly. Genetic testing is for when no cause is found, tilt table testing is for orthostatic hypotension, and electrocochleography is a Ménière's test.",
-        "source": "Final Exam MCQ Compilation · Question 5",
-        "lecture": "Clinical Decision Making: Approach to Gait Dysfunction and Ataxia"
-      },
-      {
         "id": "49.source.07.06",
         "stem": "In the case patient, which combination most supports alcohol-related cerebellar degeneration?",
         "choices": [
@@ -4744,20 +3175,6 @@ const questionBank = {
         "correct": 3,
         "rationale": "Normal pressure hydrocephalus: a magnetic, wide-based gait, urinary incontinence and cognitive decline, with enlarged ventricles on MRI (slide 44 pattern). Alcoholic cerebellar degeneration (A) also gives a wide-based gait but presents with gradual gait ataxia and limb incoordination in a chronic heavy drinker, with cerebellar atrophy; incontinence, cognitive decline and enlarged ventricles don't belong to it. B (vestibular neuritis) is sudden vertigo after a viral illness; C (Parkinson disease) gives a shuffling gait, rest tremor and bradykinesia, with levodopa response. A wide-based gait is non-specific, so look at what accompanies it. NPH is potentially treatable (CSF shunting) [added].",
         "source": "Final Exam MCQ Compilation · Question 7",
-        "lecture": "Clinical Decision Making: Approach to Gait Dysfunction and Ataxia"
-      },
-      {
-        "id": "49.source.07.08",
-        "stem": "Which management approach matches the lecture for alcohol-related cerebellar ataxia?",
-        "choices": [
-          "Start a levodopa trial and review in three months",
-          "Refer for emergency chemotherapy for paraneoplastic disease",
-          "Stop alcohol, supplement B vitamins, and arrange physiotherapy and gait aids",
-          "Give intravenous immunoglobulin for presumed autoimmune cerebellitis"
-        ],
-        "correct": 2,
-        "rationale": "Stop alcohol, supplement B vitamins, and arrange physiotherapy and gait aids. If it keeps progressing despite abstinence, revisit the diagnosis.",
-        "source": "Final Exam MCQ Compilation · Question 8",
         "lecture": "Clinical Decision Making: Approach to Gait Dysfunction and Ataxia"
       },
       {
@@ -4787,20 +3204,6 @@ const questionBank = {
         "rationale": "BPPV gives brief positional vertigo with a positive Dix-Hallpike, and the Epley maneuver resolves it. Ménière's is episodic vertigo with tinnitus and hearing loss, vestibular neuritis is sudden sustained vertigo after a viral illness, and a cerebellar stroke needs imaging and HINTS.",
         "source": "Final Exam MCQ Compilation · Question 10",
         "lecture": "Clinical Decision Making: Approach to Gait Dysfunction and Ataxia"
-      },
-      {
-        "id": "49.source.08.01",
-        "stem": "Which pairing of system and role in movement matches the lecture?",
-        "choices": [
-          "Pyramidal system: planning and learning of movement",
-          "Neocortical areas: execution of voluntary movement",
-          "Basal ganglia: coordination and modulation of movement",
-          "Cerebellum: relay of final commands to motor neurons"
-        ],
-        "correct": 2,
-        "rationale": "The basal ganglia coordinate and modulate movement. The pyramidal system executes, the neocortex plans and learns, and the cerebellum coordinates (and plans).",
-        "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Neuropathology of Movement Disorders"
       },
       {
         "id": "49.source.08.02",
@@ -4842,20 +3245,6 @@ const questionBank = {
         "correct": 3,
         "rationale": "Loss of dopamine gives net inhibition of the direct pathway and net activation of the indirect pathway, producing hypokinesia.",
         "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "Neuropathology of Movement Disorders"
-      },
-      {
-        "id": "49.source.08.05",
-        "stem": "Which statement about alpha-synuclein is consistent with the lecture?",
-        "choices": [
-          "It is expressed only in the substantia nigra and nowhere else",
-          "Its function is fully defined as a structural neurofilament",
-          "It is linked to vesicle trafficking and release, and mutations cause familial PD",
-          "Its accumulation stays limited to the midbrain throughout the disease"
-        ],
-        "correct": 2,
-        "rationale": "α-synuclein is tied to vesicle trafficking and release, and mutations cause familial PD. It is widely expressed in the CNS, its function is not fully defined, and its pathology spreads beyond the midbrain.",
-        "source": "Final Exam MCQ Compilation · Question 5",
         "lecture": "Neuropathology of Movement Disorders"
       },
       {
@@ -5004,36 +3393,6 @@ const questionBank = {
         "lecture": "Schizophrenia and Psychotic Disorders (psychosis overview)"
       },
       {
-        "id": "50.source.01.05",
-        "stem": "A 30-year-old man with schizophrenia and his wife, who has no psychiatric history, ask about their future child's lifetime risk. Using the lecture's figures, which estimate is closest?",
-        "choices": [
-          "About 1%",
-          "About 3%",
-          "About 7%",
-          "About 9%",
-          "About 37%"
-        ],
-        "correct": 3,
-        "rationale": "One affected parent gives ~9.4% per the deck. 1% is the baseline, 7.3% is sibling, and 36.6% is both parents.",
-        "source": "Final Exam MCQ Compilation · Question 5",
-        "lecture": "Schizophrenia and Psychotic Disorders (psychosis overview)"
-      },
-      {
-        "id": "50.source.01.06",
-        "stem": "A 21-year-old woman, 3 months after her first episode of schizophrenia, attends every appointment and takes all her medication. She asks, \"If I do everything perfectly, will I stay well?\" According to the lecture, what is the most accurate counselling?",
-        "choices": [
-          "\"Perfect adherence essentially removes relapse risk, so most people never have another episode.\"",
-          "\"Most people recover completely after one episode, so long-term relapse risk is low.\"",
-          "\"Relapse is common even with good adherence, roughly 80% within two years of a first episode.\"",
-          "\"Relapse is rare, but when it occurs the illness usually becomes continuously progressive.\"",
-          "\"Relapse risk is high only if substances are used; otherwise the course is reliably stable.\""
-        ],
-        "correct": 2,
-        "rationale": "The deck says ~80% relapse at 2 years even with good adherence.",
-        "source": "Final Exam MCQ Compilation · Question 6",
-        "lecture": "Schizophrenia and Psychotic Disorders (psychosis overview)"
-      },
-      {
         "id": "50.source.01.07",
         "stem": "Which of the following patients has the poorest expected long-term outcome?",
         "choices": [
@@ -5046,21 +3405,6 @@ const questionBank = {
         "correct": 1,
         "rationale": "Poor premorbid function, substance use, a long DUP, early onset, and male sex all predict poor outcome. In C and D, family history and urban upbringing raise the risk of developing the illness but aren't outcome predictors.",
         "source": "Final Exam MCQ Compilation · Question 7",
-        "lecture": "Schizophrenia and Psychotic Disorders (psychosis overview)"
-      },
-      {
-        "id": "50.source.01.08",
-        "stem": "A 66-year-old man with Parkinson disease has his levodopa dose increased. Two weeks later, he becomes convinced his wife is stealing from him and sees people in the garden at night. He is fully oriented and alert. Which explanation best fits the lecture's framework?",
-        "choices": [
-          "Late-onset schizophrenia, because paranoid delusions are present",
-          "Delusional disorder, because the suspicion about his wife is fixed and systematized",
-          "Psychosis from the neurodegenerative process alone, unrelated to the dose change",
-          "Medication-induced psychosis, consistent with excess dopamine signalling driving positive symptoms",
-          "Bipolar disorder, because medication changes commonly precipitate hypomanic episodes"
-        ],
-        "correct": 3,
-        "rationale": "The temporal link to a dopamine-raising drug, with preserved orientation and alertness, points to medication-induced psychosis. This also supports the dopamine hypothesis.",
-        "source": "Final Exam MCQ Compilation · Question 8",
         "lecture": "Schizophrenia and Psychotic Disorders (psychosis overview)"
       },
       {
@@ -5109,21 +3453,6 @@ const questionBank = {
         "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
       },
       {
-        "id": "50.source.02.02",
-        "stem": "A 31-year-old man with schizophrenia has his fluphenazine dose increased. Two weeks later he has a resting tremor, cogwheel rigidity, a mask-like face and drooling. Which explanation is most consistent with the lecture?",
-        "choices": [
-          "Nigrostriatal D2 blockade above about 80%, with relatively unopposed cholinergic signalling",
-          "Mesolimbic D2 blockade of 65–75%, the range expected to mediate antipsychotic efficacy",
-          "Mesocortical D2 blockade, producing neuroleptic-induced deficit syndrome and slowed behaviour",
-          "Tuberoinfundibular D2 blockade, producing prolactin-mediated slowing of voluntary movement",
-          "Histamine H1 antagonism, producing sedation that is mistaken for motor slowing"
-        ],
-        "correct": 0,
-        "rationale": "Parkinsonism after a dose increase reflects nigrostriatal D2 blockade (>80% occupancy). The unopposed acetylcholine is why anticholinergics help.",
-        "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
-      },
-      {
         "id": "50.source.02.03",
         "stem": "A 45-year-old man starts olanzapine 20 mg/day. Over 3 months he gains 12 kg and becomes sleepy, constipated, and troubled by dry mouth and blurred vision. Which receptor profile best explains these effects?",
         "choices": [
@@ -5139,21 +3468,6 @@ const questionBank = {
         "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
       },
       {
-        "id": "50.source.02.04",
-        "stem": "A student asks why SGAs usually cause less parkinsonism than FGAs. According to the lecture, which explanation is best?",
-        "choices": [
-          "They block D2 only in the mesolimbic pathway and leave the nigrostriatal pathway untouched",
-          "They act as partial D2 agonists in all four pathways, so dopamine is never fully blocked",
-          "They block M1 receptors in the substantia nigra, which directly increases dopamine synthesis",
-          "They raise serotonin release, which then reduces inhibition of nigrostriatal dopamine neurons",
-          "They block 5-HT2A receptors, removing serotonin's brake on dopamine release in the nigrostriatal pathway"
-        ],
-        "correct": 4,
-        "rationale": "5-HT2A blockade removes serotonin's brake on dopamine release in the nigrostriatal pathway. This offsets the D2 blockade and reduces EPS.",
-        "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
-      },
-      {
         "id": "50.source.02.05",
         "stem": "A pharmacology tutor asks you to describe aripiprazole's action at the D2 receptor. Which statement is most accurate?",
         "choices": [
@@ -5166,21 +3480,6 @@ const questionBank = {
         "correct": 1,
         "rationale": "Aripiprazole is a partial D2 agonist (intrinsic activity ~23%), not a pure antagonist. Haloperidol and the other FGAs and SGAs have an intrinsic activity of 0. The TGAs sit between 0 and 1, so they dampen D2 signalling where dopamine is high and provide some stimulation where it is low. Option E describes the \"fast-off\" exception (clozapine and quetiapine), a different mechanism.",
         "source": "Final Exam MCQ Compilation · Question 5",
-        "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
-      },
-      {
-        "id": "50.source.02.06",
-        "stem": "A 26-year-old man with schizophrenia has persistent positive symptoms despite two sequential trials of different SGAs. Each trial was at an adequate dose and duration, with adherence confirmed by plasma levels. According to the algorithm, what is the next step?",
-        "choices": [
-          "Add a second antipsychotic to the current agent as first-line combination therapy",
-          "Switch to the long-acting injectable form of the most recent agent for another full trial",
-          "Raise the dose of the current agent above the usual range and reassess at 8 weeks",
-          "Switch to clozapine, using slow divided-dose titration with careful monitoring",
-          "Begin ECT immediately as the first-line augmentation strategy"
-        ],
-        "correct": 3,
-        "rationale": "Failure of two adequate SGA/TGA trials leads to clozapine. LAIs can be considered earlier in the algorithm, but clozapine is the next step here.",
-        "source": "Final Exam MCQ Compilation · Question 6",
         "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
       },
       {
@@ -5229,36 +3528,6 @@ const questionBank = {
         "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
       },
       {
-        "id": "50.source.02.10",
-        "stem": "A 68-year-old woman has taken haloperidol and benztropine for 4 years. She now shows lip smacking, tongue protrusion and choreiform hand movements, which worsen when she is anxious. What is the best next step according to the lecture?",
-        "choices": [
-          "Increase the benztropine, since anticholinergics are the standard treatment for these movements",
-          "Increase the haloperidol, because greater D2 blockade suppresses the involuntary movements",
-          "Add propranolol as first-line therapy for the repetitive facial movements",
-          "Start bromocriptine to restore dopamine tone in the nigrostriatal pathway",
-          "Stop the benztropine and consider valbenazine or deutetrabenazine where available"
-        ],
-        "correct": 4,
-        "rationale": "Lip smacking, tongue protrusion and choreiform hand movements after 4 years of haloperidol are tardive dyskinesia (TD). Stop the anticholinergic, because it can worsen TD, then consider valbenazine or deutetrabenazine (VMAT2 inhibitors). Propranolol is the akathisia treatment (onset days to weeks), not TD (months to years). Increasing haloperidol may transiently mask TD but worsens the long-term course; increasing benztropine is the opposite of what is recommended; bromocriptine is a dopamine agonist for hyperprolactinemia that can worsen psychosis.",
-        "source": "Final Exam MCQ Compilation · Question 10",
-        "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
-      },
-      {
-        "id": "50.source.03.01",
-        "stem": "A 20-year-old woman notices her heart pounding while studying. She thinks \"this is a heart attack,\" feels intense fear, and repeatedly checks her pulse and attends the emergency department. According to the cognitive-behavioural model in the lecture, what best explains her distress?",
-        "choices": [
-          "The physical sensation directly produces fear, and the interpretation is a harmless by-product",
-          "Her catastrophic interpretation of the sensation drives fear, and the checking helps maintain the cycle",
-          "A repressed conflict is expressed through the sensation, and the interpretation merely disguises it",
-          "A conditioned response alone explains the fear, so her interpretation has no part to play",
-          "The checking behaviour is the original cause, with the thought and feeling arising only afterward"
-        ],
-        "correct": 1,
-        "rationale": "The interpretation (\"heart attack\") drives the fear, and the checking and help-seeking behaviours maintain the cycle (slide 9).",
-        "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
-      },
-      {
         "id": "50.source.03.02",
         "stem": "A man tells his therapist that the voices are CIA agents using secret technology to bully him. Which therapist response best fits the alliance-building approach of CBT-p?",
         "choices": [
@@ -5271,21 +3540,6 @@ const questionBank = {
         "correct": 2,
         "rationale": "Validate the feeling (fear, frustration), not the belief, and stay curious (slide 17). A and B challenge the belief. D and E move to testing before trust exists.",
         "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
-      },
-      {
-        "id": "50.source.03.03",
-        "stem": "A resident asks how the \"dimensional model of psychosis\" slide should be interpreted. Which statement is most accurate?",
-        "choices": [
-          "Experiences (~8%) are the broadest group, with symptoms (~4%) and disorders (~3%) nested inside it as distress and impairment increase",
-          "Disorders (~3%) form the broadest group, with milder experiences sitting outside it as a separate category",
-          "The three groups are separate categories with no overlap, distinguished only by the content of the beliefs",
-          "The percentages give the proportion of people with experiences who will later develop a full disorder",
-          "Distress and impairment are equal across all groups, so the continuum reflects frequency rather than severity"
-        ],
-        "correct": 0,
-        "rationale": "Nested ovals: experiences ~8% ⊃ symptoms ~4% ⊃ disorder ~3%, with distress and impairment increasing along the continuum (slide 20). The percentages are population prevalences, not conversion rates.",
-        "source": "Final Exam MCQ Compilation · Question 3",
         "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
       },
       {
@@ -5319,66 +3573,6 @@ const questionBank = {
         "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
       },
       {
-        "id": "50.source.03.06",
-        "stem": "A therapist tells a client who believes a parked police car means he is being watched: \"Let's brainstorm 20 possible reasons a police car might be outside.\" According to the lecture, what is the main goal of this exercise?",
-        "choices": [
-          "To prove the belief false so that he abandons it by the end of the session",
-          "To teach him that police presence in his neighbourhood is always benign",
-          "To lower his anxiety by distracting him from the belief",
-          "To identify which explanation is correct using the therapist's judgement as the reference",
-          "To build cognitive flexibility, rather than necessarily to change the belief itself"
-        ],
-        "correct": 4,
-        "rationale": "The \"20 reasons\" exercise builds cognitive flexibility. It does not aim to change the belief per se (slide 25).",
-        "source": "Final Exam MCQ Compilation · Question 6",
-        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
-      },
-      {
-        "id": "50.source.03.07",
-        "stem": "A 27-year-old with schizophrenia spends most days in bed, takes no pleasure in activities, and feels hopeless. He reports no distressing voices at present. Which CBT-p technique from the lecture best targets this presentation?",
-        "choices": [
-          "Exposure therapy to reduce safety behaviours in anxiety-provoking situations",
-          "Behavioural activation to raise his sense of achievement and pleasure",
-          "Cognitive restructuring of a specific delusional belief using evidence for and against it",
-          "Paced breathing as a coping skill during distressing hallucinations",
-          "Relapse prevention planning around triggers and early warning signs"
-        ],
-        "correct": 1,
-        "rationale": "Behavioural activation targets negative and depressive symptoms by increasing achievement and pleasure (slide 26). Exposure, restructuring, and paced breathing target anxiety or positive symptoms.",
-        "source": "Final Exam MCQ Compilation · Question 7",
-        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
-      },
-      {
-        "id": "50.source.03.08",
-        "stem": "Which patient is the most appropriate candidate to begin CBT-p now, according to the lecture?",
-        "choices": [
-          "A 22-year-old stabilized after a first-episode psychosis, engaged in care, with persistent distressing voices",
-          "A 30-year-old admitted yesterday with agitated, disorganized, florid psychosis who cannot sit through a session",
-          "A 35-year-old whose psychosis began after a three-day amphetamine binge and is clearly drug-induced",
-          "A 40-year-old with severe cognitive impairment and communication barriers who cannot follow a conversation",
-          "A 28-year-old with severe treatment-interfering behaviours who disrupts or leaves every attempted session"
-        ],
-        "correct": 0,
-        "rationale": "First-episode psychosis once stabilized is a listed indication (slide 30). B–E match the \"may be contraindicated\" list (slide 31): acute florid psychosis, substance-induced psychosis, cognitive or communication barriers, and treatment-interfering behaviours. Slide 31 says \"may be\" contraindicated: a caution, not an absolute rule.",
-        "source": "Final Exam MCQ Compilation · Question 8",
-        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
-      },
-      {
-        "id": "50.source.03.09",
-        "stem": "Which statement best reflects the lecture's rationale and evidence for CBT-p?",
-        "choices": [
-          "Antipsychotics produce full remission in most patients, so CBT-p is reserved for those who refuse medication",
-          "Meta-analyses show CBT-p effects far exceed those of antipsychotics, especially for delusions",
-          "Medication substantially corrects maladaptive thinking and behaviour, so CBT-p mainly adds supportive contact",
-          "Effect sizes are small to moderate and similar to antipsychotics, and CBT-p targets thinking and behaviour that medication leaves largely unchanged",
-          "CBT-p lacks randomized evidence and is recommended only on the basis of clinical consensus"
-        ],
-        "correct": 3,
-        "rationale": "Effect sizes are small to moderate and similar to antipsychotics. CBT-p reaches maladaptive thinking and behaviour that medication leaves largely unchanged (slides 14, 29). Caveat: effect sizes tend to shrink with blinded raters (Jauhar et al., 2014).",
-        "source": "Final Exam MCQ Compilation · Question 9",
-        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
-      },
-      {
         "id": "50.source.03.10",
         "stem": "A theorist proposes that psychopathology arises because the mind processes information with bias and error. Which stage in the history of CBT does this correspond to?",
         "choices": [
@@ -5392,66 +3586,6 @@ const questionBank = {
         "rationale": "The cognitive science era (after 1950) saw the mind as an information processor with bias and error (slide 13). D reverses the CBT-p split: cognitive techniques are for positive symptoms and behavioural ones for negative symptoms.",
         "source": "Final Exam MCQ Compilation · Question 10",
         "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
-      },
-      {
-        "id": "50.source.04.01",
-        "stem": "A 16-year-old swallows several extra tablets of her own medication, immediately texts a friend a photo of the pills, and calls 911. She tells staff she \"wanted someone to notice how bad things are\" and denies wanting to die. Which term from the lecture best fits this behaviour?",
-        "choices": [
-          "Non-suicidal self-injury, since she denies wanting to die and the dose was small",
-          "Suicide attempt, since any overdose is by definition done with intent to die",
-          "Suicide gesture (symbolic suicidal expression), since the behaviour communicated her distress",
-          "Unintentional self-injury, since she did not intend the behaviour to harm her lastingly",
-          "Automatic self-soothing behaviour, since it was repetitive and linked to a neurodiversity"
-        ],
-        "correct": 2,
-        "rationale": "Texting a photo and calling 911 communicated her distress, which fits a suicide gesture (symbolic suicidal expression, slide 14). \"Small overdose\" appears under both NSSI and gesture, so the purpose decides: NSSI serves a goal other than suicide, such as calming down, while a gesture communicates. Slide 7 adds that we can never truly know intent, so we ask.",
-        "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Suicide and Self-Harm"
-      },
-      {
-        "id": "50.source.04.02",
-        "stem": "A 15-year-old tells her parent that cutting \"calms me down.\" The parent asks how to respond. Which approach best matches the lecture?",
-        "choices": [
-          "Stay calm, confirm no medical attention is needed, and offer to listen to the distress behind it",
-          "Remove all sharp objects at once and keep her home from school until the cutting stops",
-          "Focus on injury prevention first, since the wounds are the most visible and urgent problem",
-          "Give clear advice on healthier coping, since adolescents seldom know what they need",
-          "Seek professional help only if she mentions suicide, since NSSI alone needs no assessment"
-        ],
-        "correct": 0,
-        "rationale": "Don't react negatively, check for medical needs, and listen to the distress underneath (slides 55–57). B (removing sharps and school exclusion) contradicts slides 57–58, C is the \"natural focus\" error, and E misses that SI and attempts frequently accompany NSSI.",
-        "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Suicide and Self-Harm"
-      },
-      {
-        "id": "50.source.04.03",
-        "stem": "In the stress-test studies cited in the lecture, which cortisol finding was reported in young people who self-injure compared with controls?",
-        "choices": [
-          "A higher and longer-lasting cortisol surge, reflecting heightened physiological reactivity",
-          "An identical cortisol response, with differences appearing only in pain-threshold testing",
-          "A response that peaks earlier than controls but returns to a higher baseline afterwards",
-          "Higher baseline cortisol with a normal rise, suggesting chronic stress instead of blunted reactivity",
-          "Lower cortisol levels with a flatter response to stress, consistent with a blunted stress reaction"
-        ],
-        "correct": 4,
-        "rationale": "Young people who self-injure showed lower, flatter cortisol responses to stress (slides 44–47).",
-        "source": "Final Exam MCQ Compilation · Question 3",
-        "lecture": "Suicide and Self-Harm"
-      },
-      {
-        "id": "50.source.04.04",
-        "stem": "Which statement is consistent with the Canadian data presented in the lecture?",
-        "choices": [
-          "Among 10–14 year-olds, male rates have exceeded female rates by a wide margin throughout",
-          "Among 10–14 year-olds, rates were similar by sex in the 2000s, and female rates later exceeded male rates",
-          "Among adults in midlife, male and female suicide rates are approximately equal",
-          "Indigenous over-representation reflects Indigenous identity itself acting as a risk factor",
-          "The male-to-female ratio falls steadily with age and reaches parity after age 80"
-        ],
-        "correct": 1,
-        "rationale": "The 10–14 male:female ratio was 1.1:1 in the 2000s, 0.7:1 in the 2010s, and 0.6:1 in the 2020s (slide 21). Midlife is about 3:1, and the ratio widens in the oldest ages (80+ at 5.4–6.5:1). Slide 35 says Indigenous over-representation reflects systemic barriers and discrimination, not identity.",
-        "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "Suicide and Self-Harm"
       },
       {
         "id": "50.source.04.05",
@@ -5514,96 +3648,6 @@ const questionBank = {
         "lecture": "Suicide and Self-Harm"
       },
       {
-        "id": "50.source.04.09",
-        "stem": "Which entry best meets the lecture's standard for documenting a suicide risk assessment?",
-        "choices": [
-          "\"Denies suicidality at interview. Mental state stable, no acute concerns identified. Safe for discharge home with routine follow-up.\"",
-          "\"SAD PERSONS score 4, below the admission threshold. Low risk by validated scale. Discharge with standard outpatient follow-up.\"",
-          "\"Signed a no-suicide contract and says she will stay safe. Appears reliable and engaged. Discharge to parents with outpatient referral.\"",
-          "\"Risk factors: male, prior attempt, active depression, recent job loss. Protective factors not recorded. Plan: admit overnight and reassess.\"",
-          "\"Prior attempt and depression raise risk; supportive family and future plans protect. Interview felt open. Moderate concern; means secured, follow-up in 48 hours.\""
-        ],
-        "correct": 4,
-        "rationale": "It lists risk and protective factors, includes the clinician's impression of the interview, states a sense of risk, and gives a plan (slide 110). \"Denies suicidality\" alone documents nothing. SAD PERSONS is the scale the lecturer booed.",
-        "source": "Final Exam MCQ Compilation · Question 9",
-        "lecture": "Suicide and Self-Harm"
-      },
-      {
-        "id": "50.source.04.10",
-        "stem": "According to the lecture's Japan example, which statement is most accurate?",
-        "choices": [
-          "Japan's rate fell mainly through hospital-based safety planning programs for individual patients",
-          "Japan's rate stayed two to three times higher than the comparison countries despite legislation",
-          "After a public petition and allocated funding, Japan's rate moved much closer to the comparison countries",
-          "Japan's rate declined before any legislation, showing that policy had no effect",
-          "The comparison countries' rates fell sharply while Japan's remained essentially flat"
-        ],
-        "correct": 2,
-        "rationale": "After a public petition (100,000 signatures) and allocated funding, Japan's rate fell from about 2.5× the comparison countries (2003) to about 1.2–1.3× (2019–2022, slide 124). Slide 124 shows a time trend alongside the policy changes, so it suggests but does not prove causation.",
-        "source": "Final Exam MCQ Compilation · Question 10",
-        "lecture": "Suicide and Self-Harm"
-      },
-      {
-        "id": "50.source.05.01",
-        "stem": "A 30-year-old says she smokes \"rock,\" with a rush within minutes that fades in about an hour. Which statement about this form of cocaine matches the lecture?",
-        "choices": [
-          "It is the water-soluble salt, usually snorted for a peak at 20–30 minutes lasting 1–2 hours",
-          "It is the base form, not water soluble, smoked for a peak at 3–5 minutes lasting 30–60 minutes",
-          "It is the base form, dissolved in water and injected for a peak at 3–5 minutes lasting 1–2 hours",
-          "It is the salt form, smoked directly for a peak at 20–30 minutes lasting 30–60 minutes",
-          "It is a methamphetamine formulation with a half-life of about ten hours, usually smoked"
-        ],
-        "correct": 1,
-        "rationale": "\"Rock\" is crack cocaine, the base form. It is not water soluble and is smoked, with a peak at 3–5 minutes lasting 30–60 minutes (slide 9). The hydrochloride salt is snorted or injected, and peaks later but lasts longer.",
-        "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
-      },
-      {
-        "id": "50.source.05.02",
-        "stem": "A 25-year-old used crystal methamphetamine yesterday evening and still has tachycardia and insomnia the next afternoon. His friend used cocaine at the same time and feels fine. What is the best explanation from the lecture?",
-        "choices": [
-          "Crystal methamphetamine has a longer half-life than powder or base forms, so its effects last longest",
-          "Cocaine has a longer duration than any methamphetamine form when it is smoked",
-          "Methamphetamine's half-life depends mainly on the route, with smoking producing the longest effects",
-          "All three methamphetamine forms have a half-life of about ten hours, far longer than cocaine's effects",
-          "The two drugs last about equally, so his friend probably used a smaller dose"
-        ],
-        "correct": 3,
-        "rationale": "All three methamphetamine forms (powder, base, crystal) have a half-life of about 10 hours (slide 12), far longer than cocaine's effects.",
-        "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
-      },
-      {
-        "id": "50.source.05.03",
-        "stem": "A patient who only uses stimulants asks why you recommend carrying naloxone. Which rationale best fits the lecture?",
-        "choices": [
-          "Opioid–stimulant polysubstance use is an under-recognized contributor to overdose deaths, and stimulants feature in most BC deaths",
-          "Naloxone directly reverses stimulant overdose, which is why it appears among harm reduction principles",
-          "Naloxone treats stimulant-induced agitation and prevents the cardiovascular complications of stimulant use",
-          "Only people who inject stimulants are at risk of opioid exposure, so naloxone applies to that group",
-          "Opioid use is rare among people who use stimulants, so naloxone is a general precaution only"
-        ],
-        "correct": 0,
-        "rationale": "Opioid–stimulant polysubstance use is an underappreciated contributor to the overdose crisis (the \"4th wave\", slide 36). More than 80% of BC overdose deaths involve stimulants (slide 16), and 31.4% of amphetamine-related ED presenters had a history of opioid use (slide 15). Naloxone reverses opioids, not stimulants.",
-        "source": "Final Exam MCQ Compilation · Question 3",
-        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
-      },
-      {
-        "id": "50.source.05.04",
-        "stem": "Which statement best contrasts how cocaine and methamphetamine raise synaptic monoamines, as shown in the lecture's synapse diagrams?",
-        "choices": [
-          "Cocaine enters the neuron and forces dopamine out of vesicles, whereas methamphetamine blocks the transporter from outside",
-          "Both drugs act only on postsynaptic receptors, mimicking dopamine without affecting the transporter",
-          "Both drugs reduce dopamine release, so the stimulant effect arises from receptor upregulation",
-          "Cocaine destroys presynaptic neurons, while methamphetamine only prevents vesicle formation",
-          "Cocaine blocks the dopamine transporter, whereas methamphetamine enters the neuron and promotes dopamine release"
-        ],
-        "correct": 4,
-        "rationale": "Cocaine blocks the dopamine transporter, so dopamine accumulates in the cleft. Methamphetamine enters the presynaptic neuron and promotes dopamine release (slide 21).",
-        "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
-      },
-      {
         "id": "50.source.05.05",
         "stem": "A 28-year-old woman's urine drug test is positive for amphetamines and cocaine. Which interpretation is most appropriate?",
         "choices": [
@@ -5649,111 +3693,6 @@ const questionBank = {
         "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
       },
       {
-        "id": "50.source.05.08",
-        "stem": "Two weeks after stopping daily stimulant use, a patient reports low mood, insomnia, anxiety, and poor concentration, with no agitation or psychosis. Which statement best reflects the lecture?",
-        "choices": [
-          "These symptoms point to relapse, since withdrawal resolves within 12–24 hours of the last use",
-          "Methylphenidate is the recommended first-line treatment for stimulant withdrawal symptoms",
-          "Post-acute symptoms can last weeks to months, and no specific medication is recommended, so care targets the symptoms",
-          "Withdrawal is as medically dangerous as alcohol withdrawal and needs an inpatient benzodiazepine taper",
-          "Mirtazapine is the guideline-recommended standard treatment for the withdrawal syndrome"
-        ],
-        "correct": 2,
-        "rationale": "Post-acute withdrawal (depression, anxiety, insomnia, irritability) can last weeks to months. No specific pharmacotherapy is recommended, so management targets the symptoms (slide 27). The 12–24 hour figure applies only to the acute phase.",
-        "source": "Final Exam MCQ Compilation · Question 8",
-        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
-      },
-      {
-        "id": "50.source.05.09",
-        "stem": "Which statement best summarizes the meta-analytic evidence (50 RCTs) presented for psychosocial treatment?",
-        "choices": [
-          "CBT had the strongest effect, with an NNT of 5.44 and sustained long-term benefit",
-          "CM improved end-of-treatment abstinence (NNT 5.44) with uncertain long-term benefit, whereas CBT's effect was non-significant",
-          "CM and CBT both significantly improved abstinence, and CBT is preferred because it raises no moral objections",
-          "Neither approach improved abstinence, so medication is the recommended first-line treatment",
-          "CM had no effect at end of treatment but produced strong sustained gains at follow-up"
-        ],
-        "correct": 1,
-        "rationale": "The NNT of 5.44 belongs to contingency management (CM), not CBT. About 5 patients treated with CM gives 1 additional person abstinent at the end of treatment; CM's long-term benefit is questionable and uptake is limited by moral objections. CBT's pooled effect on end-of-treatment abstinence was non-significant (inconsistent results; needs specialist training). Option C fails because CBT's effect was not significant and the moral-objection limitation belongs to CM. Option E reverses the CM pattern (it worked at end of treatment; the open question is long-term benefit) (slides 31–32).",
-        "source": "Final Exam MCQ Compilation · Question 9",
-        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
-      },
-      {
-        "id": "50.source.05.10",
-        "stem": "A 40-year-old with methamphetamine use disorder and co-occurring alcohol use disorder wants medication. According to the pharmacotherapy table in the lecture, which approach is supported?",
-        "choices": [
-          "Modafinil alone, since it is recommended for amphetamine use when alcohol use disorder is present",
-          "Methylphenidate at a dose below the standard range, to avoid reinforcing stimulant use",
-          "Bupropion alone at any level of use, since alcohol use disorder does not change the choice",
-          "Bupropion combined with naltrexone-XR, with topiramate as another option to consider",
-          "Mirtazapine alone, since it is the only medication listed for amphetamine use disorder"
-        ],
-        "correct": 3,
-        "rationale": "For amphetamine use with co-occurring alcohol use disorder, bupropion is combined with naltrexone-XR, and topiramate is another option to consider (slide 33). Modafinil is listed under cocaine use, and only without co-occurring alcohol use disorder.",
-        "source": "Final Exam MCQ Compilation · Question 10",
-        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
-      },
-      {
-        "id": "50.source.06.01",
-        "stem": "A 21-year-old eats a cannabis chocolate. After 45 minutes he feels nothing and eats more. Three hours later he is intensely anxious, paranoid, and tachycardic, and he presents to the ED, where he settles with a quiet room and observation. Which explanation best fits the lecture?",
-        "choices": [
-          "Ingested THC peaks within minutes, so the second dose caused a rapid overdose that would have been fatal without treatment",
-          "Ingestion produces effects within three minutes and fades in a few hours, so his symptoms show a new psychotic disorder",
-          "Ingested THC has a delayed onset and can last 12+ hours, so re-dosing risks over-intoxication that usually resolves with supportive care",
-          "CBD in the chocolate initially blocked THC's effects, then wore off and released a sudden surge of intoxication",
-          "Edibles are absorbed through the lungs, so effects depend on how long the product is held in the mouth"
-        ],
-        "correct": 2,
-        "rationale": "Ingested THC has a delayed onset (30–120 min) and can last 12+ hours (slide 9), so re-dosing risks over-intoxication. This usually resolves with supportive care (slide 29). Inhaled THC acts within about 3 minutes, which is why edibles catch people out.",
-        "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Cannabis and Mental Health"
-      },
-      {
-        "id": "50.source.06.02",
-        "stem": "A patient with THC-induced anxiety asks how THC and CBD differ. Which statement best reflects the lecture?",
-        "choices": [
-          "THC is a partial CB1 agonist that mediates psychotropic effects, whereas CBD has low CB1/CB2 affinity and may blunt THC-induced anxiety",
-          "THC acts mainly on CB2 receptors in immune tissue, whereas CBD is the main psychoactive agonist at CB1",
-          "Both are full CB1 agonists with equal intoxicating potency, differing only in how the liver metabolizes them",
-          "CBD is intoxicating and addictive, whereas THC has no psychoactive effect and is mainly anti-inflammatory",
-          "THC blocks the FAAH and MAGL enzymes, whereas CBD directly activates CB1 receptors"
-        ],
-        "correct": 0,
-        "rationale": "THC is a partial CB1 agonist that mediates the psychotropic effects. CBD has low CB1/CB2 affinity and may reduce THC-induced anxiety or psychosis (slides 9, 11, 15). CB2 sits mainly in immune tissue and the GI tract.",
-        "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Cannabis and Mental Health"
-      },
-      {
-        "id": "50.source.06.03",
-        "stem": "A 45-year-old with chronic neuropathic pain asks whether CBD oil from a pet store will help. Which response best reflects the lecture's evidence?",
-        "choices": [
-          "CBD is the best-supported cannabinoid for pain, with most randomized trials showing clear benefit over placebo",
-          "CBD products are regulated to a uniform standard in Canada, so the pet-store product equals a prescribed one",
-          "CBD is effective only at doses above 1,600 mg, so titrate to that dose first",
-          "CBD works for pain only alongside an opioid, which is why trials of CBD alone failed",
-          "In a review of 16 randomized trials, 15 showed no benefit over placebo, and unregulated products add further concerns"
-        ],
-        "correct": 4,
-        "rationale": "In the 2024 review, 15 of 16 randomized trials showed no benefit of CBD over placebo for pain, and products from unregulated sources have further problems (slides 13–14).",
-        "source": "Final Exam MCQ Compilation · Question 3",
-        "lecture": "Cannabis and Mental Health"
-      },
-      {
-        "id": "50.source.06.04",
-        "stem": "A policy analyst compares hospitalizations for cannabis poisoning in children aged 0–9 across provinces before and after edibles were legalized in January 2020. Which finding does the lecture's JAMA Health Forum study report?",
-        "choices": [
-          "No difference between provinces, so edible legalization had no effect on pediatric poisonings",
-          "A larger rise in cannabis's share of poisoning hospitalizations in provinces permitting edible sales than in Quebec, which restricted them",
-          "Higher rates in Quebec, since restrictions pushed families toward unregulated products",
-          "A fall in poisonings in every province, driven by child-resistant packaging",
-          "A rise in every province that began before edibles were legal and was unrelated to policy"
-        ],
-        "correct": 1,
-        "rationale": "Provinces that permitted edible sales (Ontario; Alberta and BC) saw a larger rise in cannabis's share of poisoning hospitalizations in children aged 0–9 than Quebec, which restricted edibles (slides 20–21).",
-        "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "Cannabis and Mental Health"
-      },
-      {
         "id": "50.source.06.05",
         "stem": "Which patient most clearly meets DSM-5 criteria for cannabis use disorder?",
         "choices": [
@@ -5766,21 +3705,6 @@ const questionBank = {
         "correct": 3,
         "rationale": "DSM-5 needs ≥2 of 11 criteria with clinically significant impairment or distress over 12 months. D shows larger amounts than planned, unsuccessful attempts to cut down, and failure to meet obligations (slide 31). A, B, C, and E each show at most one criterion, or no impairment.",
         "source": "Final Exam MCQ Compilation · Question 5",
-        "lecture": "Cannabis and Mental Health"
-      },
-      {
-        "id": "50.source.06.06",
-        "stem": "A 17-year-old who has used cannabis daily for two years wants help stopping and asks which pill treats cannabis use disorder. What is the best response according to the lecture?",
-        "choices": [
-          "Several approved medications exist, and gabapentin is the usual first choice for adolescents",
-          "No medication is approved; current options are cognitive behavioural therapy and motivational enhancement therapy",
-          "CB1-agonist replacement is approved and recommended for adolescents with daily use",
-          "N-acetylcysteine is approved for adolescents and works in most cases",
-          "Treatment is unnecessary, since fewer than 1% of daily users develop the disorder"
-        ],
-        "correct": 1,
-        "rationale": "No pharmacotherapy is approved. There is only limited pilot data for CB1 agonists, gabapentin, and N-acetylcysteine, and current interventions are CBT and motivational enhancement therapy (slide 32).",
-        "source": "Final Exam MCQ Compilation · Question 6",
         "lecture": "Cannabis and Mental Health"
       },
       {
@@ -5814,126 +3738,6 @@ const questionBank = {
         "lecture": "Cannabis and Mental Health"
       },
       {
-        "id": "50.source.06.09",
-        "stem": "A genome-wide study of 2,082 healthy individuals found that carrying schizophrenia risk alleles was associated with greater cannabis use. Which interpretation best fits the lecture's framework?",
-        "choices": [
-          "It proves cannabis directly causes schizophrenia, since risk alleles lead to cannabis exposure",
-          "It proves self-medication alone explains the association, since risk alleles reduce symptoms",
-          "It rules out environmental influences on the cannabis–psychosis link",
-          "It shows that cannabis use alters the genome, creating schizophrenia risk alleles",
-          "It supports shared genetic etiology as one contributor, alongside causality, gene-environment interaction, and self-medication"
-        ],
-        "correct": 4,
-        "rationale": "Shared genetic etiology is one contributor, alongside direct causality, gene-environment interaction, and self-medication (slides 50–53). The study doesn't prove any single explanation.",
-        "source": "Final Exam MCQ Compilation · Question 9",
-        "lecture": "Cannabis and Mental Health"
-      },
-      {
-        "id": "50.source.06.10",
-        "stem": "A 24-year-old whose mother has schizophrenia asks whether cannabis would help her anxiety. Which counselling best reflects the lecture?",
-        "choices": [
-          "Advise against it, since guidelines recommend avoiding cannabis with a personal or family history of psychosis, and evidence for anxiety is limited",
-          "Recommend a high-THC product, since higher THC reduces anxiety more reliably",
-          "Recommend smoking over ingesting, since inhalation is the lowest-risk method",
-          "Reassure her that randomized trials have disproven the link with psychosis",
-          "Suggest starting daily use early to build tolerance before any risk emerges"
-        ],
-        "correct": 0,
-        "rationale": "Guidelines recommend that people with a personal or family history of psychosis avoid cannabis (slide 55), and the evidence for anxiety is limited (slide 62). The guidelines also advise using lower-THC products and not smoking, which rules out B and C.",
-        "source": "Final Exam MCQ Compilation · Question 10",
-        "lecture": "Cannabis and Mental Health"
-      },
-      {
-        "id": "50.source.07.01",
-        "stem": "A 71-year-old woman is brought in after two days of seeing \"children\" in her room. Her daughter says she was normal last week. She is disoriented to date, drowsy in the afternoon and alert at night, with a temperature of 38.4 °C and dysuria. Using the lecture's approach to psychosis, which category is the best fit?",
-        "choices": [
-          "Primary psychiatric disorder, since hallucinations are the main symptom and no psychiatric trigger is evident",
-          "Delirium, since onset is acute with disorientation, fluctuating alertness, and a likely infectious cause",
-          "Drug-induced psychosis, since visual hallucinations indicate an intoxication syndrome",
-          "Schizophreniform disorder, since symptoms have lasted under six months in a patient with hallucinations",
-          "Mood disorder with psychotic features, since hallucinations coincide with a disturbed sleep-wake cycle"
-        ],
-        "correct": 1,
-        "rationale": "Acute onset, disorientation, fluctuating alertness, fever, and dysuria point to delirium from a likely urinary infection (slides 10, 12). Visual hallucinations as the main symptom favour a secondary cause.",
-        "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
-      },
-      {
-        "id": "50.source.07.02",
-        "stem": "A 23-year-old man presents with a first episode of psychosis. Which set of history elements best matches the lecture's hypothesis-driven history?",
-        "choices": [
-          "Developmental milestones, family tree, and school records, since early development determines the diagnosis",
-          "Substances, medications, and recent trauma, since drug-induced psychosis is the commonest cause at this age",
-          "Hallucinations, delusions, and their timing, since psychosis is the presenting problem and the others are secondary",
-          "Mania and depression symptoms with suicide screening, since mood disorders are the main alternative diagnosis",
-          "Psychosis, mania, and depression screens; timing; collateral; past history, medications, substances; function and cognitive baseline"
-        ],
-        "correct": 4,
-        "rationale": "The hypothesis-driven history screens for psychosis, mania, and depression, then covers timing, collateral, past history, medications, substances and trauma, and functional and cognitive baseline (slides 14–15).",
-        "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
-      },
-      {
-        "id": "50.source.07.03",
-        "stem": "An 80-year-old man is newly confused and has visual hallucinations. He is afebrile, his labs are normal, and he has no new medications, but he has had no bowel movement for six days and has a distended bladder. Which element of the lecture's delirium mnemonic best explains this?",
-        "choices": [
-          "Drugs, from an unrecognized medication or over-the-counter product",
-          "Infection, from an occult urinary or respiratory source",
-          "Retention, from urinary retention or fecal impaction",
-          "Structural, from an intracranial mass or hemorrhage",
-          "Metabolic, from an electrolyte or glucose disturbance"
-        ],
-        "correct": 2,
-        "rationale": "\"R\" in DIMS-R is retention (urinary retention or fecal impaction), a recognized precipitant of delirium (slide 20).",
-        "source": "Final Exam MCQ Compilation · Question 3",
-        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
-      },
-      {
-        "id": "50.source.07.04",
-        "stem": "A 34-year-old woman has had hallucinations and delusions for three weeks with no mood symptoms. Over the past two years she has had several major depressive episodes that have been present most of the time. Which diagnosis fits the lecture's diagnostic clue?",
-        "choices": [
-          "Schizoaffective disorder, since psychosis occurred for at least two weeks without a major mood episode and mood episodes dominate the illness",
-          "Bipolar disorder with psychosis, since psychosis occurs only during mood episodes",
-          "Schizophrenia, since psychotic symptoms occurred without a mood episode",
-          "Brief psychotic disorder, since the psychotic symptoms lasted under one month",
-          "Substance-induced psychosis, since the mood symptoms indicate withdrawal"
-        ],
-        "correct": 0,
-        "rationale": "Schizoaffective disorder needs ≥2 weeks of delusions or hallucinations with no major mood episode, plus mood episodes present for most of the illness (slide 11). Bipolar with psychosis has psychosis only during mood episodes.",
-        "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
-      },
-      {
-        "id": "50.source.07.05",
-        "stem": "A 24-year-old man developed paranoia and hallucinations after a methamphetamine binge. He has been abstinent in hospital for six weeks, and the psychosis persists unchanged. Which interpretation best matches the lecture?",
-        "choices": [
-          "Substance-induced psychosis is confirmed, since symptoms began after use and have lasted for weeks",
-          "Delirium is likely, since psychosis persisting this long implies global brain dysfunction",
-          "The psychosis cannot be primary, since a documented drug trigger excludes other disorders",
-          "Persistence for more than about a month after use ends suggests an independent disorder, although methamphetamine psychosis can last months",
-          "Schizophrenia should be diagnosed immediately, since six weeks of symptoms satisfies the duration criterion"
-        ],
-        "correct": 3,
-        "rationale": "Psychosis lasting more than about a month after intoxication or withdrawal ends suggests an independent disorder, although methamphetamine psychosis can persist for months (slide 12). Option E fails because schizophrenia also needs a substance exclusion and a 6-month duration (slide 48).",
-        "source": "Final Exam MCQ Compilation · Question 5",
-        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
-      },
-      {
-        "id": "50.source.07.06",
-        "stem": "A man says, \"I feel terrible, I've been depressed for weeks,\" while smiling and laughing throughout the interview. Which description matches the lecture's mental status exam definitions?",
-        "choices": [
-          "Mood is smiling and laughing; affect is depressed",
-          "Mood is depressed (sustained state); affect is bright (observable expression) and incongruent with the mood",
-          "Mood and affect are both depressed, since mood always determines affect",
-          "Mood is flat and affect is labile",
-          "Affect is the sustained emotional state; mood is the momentary expression"
-        ],
-        "correct": 1,
-        "rationale": "Mood is the sustained emotional state (depressed), and affect is the observable expression (bright, incongruent) (slide 21).",
-        "source": "Final Exam MCQ Compilation · Question 6",
-        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
-      },
-      {
         "id": "50.source.07.07",
         "stem": "JP's GCS is 15 and he is oriented to person, place, and month, but not to the date. What is the most appropriate step to evaluate the delirium hypothesis?",
         "choices": [
@@ -5949,66 +3753,6 @@ const questionBank = {
         "lecture": "Clinical Decision Making: Psychosis (case of JP)"
       },
       {
-        "id": "50.source.07.08",
-        "stem": "JP, who has persecutory delusions and threatening voices, says he would take \"whatever actions were necessary\" to protect himself. He denies suicidal thoughts and owns no firearms. According to the lecture's triage principles, what should happen first, regardless of the final diagnosis?",
-        "choices": [
-          "Treat it as an emergency and complete a structured risk assessment for harm to self or others",
-          "Wait for diagnostic clarity before deciding how to triage him",
-          "Classify him as stable, since he denied suicidal ideation",
-          "Classify him as urgent only, since he has no weapon",
-          "Discharge with follow-up, since his basic blood tests are normal"
-        ],
-        "correct": 0,
-        "rationale": "Triage the risk before the diagnosis is clear: a stated intent to \"take whatever actions necessary\" against perceived persecutors is a potential risk to others, so treat it as an emergency (slides 31–32, 48). Denying suicidal ideation and having no firearm don't remove that risk.",
-        "source": "Final Exam MCQ Compilation · Question 8",
-        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
-      },
-      {
-        "id": "50.source.07.09",
-        "stem": "Which patient meets all the criteria for involuntary admission under the BC Mental Health Act as described in the lecture?",
-        "choices": [
-          "A 28-year-old with mild anxiety who declines medication but functions well at work and at home",
-          "A 45-year-old with insight into schizophrenia who agrees to a voluntary admission for treatment",
-          "A 50-year-old with a psychotic disorder and severely impaired ability to react to the environment, who needs hospital treatment to prevent deterioration or protect others and refuses voluntary admission",
-          "A 60-year-old with alcohol intoxication who is sleeping and can be safely observed and discharged",
-          "A 35-year-old who is sad after a bereavement and prefers time alone, with no impairment"
-        ],
-        "correct": 2,
-        "rationale": "The BC Mental Health Act needs all of the following (slide 34): a disorder of the mind seriously impairing the ability to react to the environment, a need for treatment in a designated facility to prevent deterioration or protect others, and no suitable voluntary admission.",
-        "source": "Final Exam MCQ Compilation · Question 9",
-        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
-      },
-      {
-        "id": "50.source.07.10",
-        "stem": "The morning after admission, JP is fatigued with low mood, asks to sleep and for extra food, speaks and moves slowly, and denies suicidal intent. His urine drug screen is positive for cocaine. Which interpretation best fits the lecture?",
-        "choices": [
-          "Major depressive episode, since low mood and psychomotor slowing are present",
-          "Delirium, since fatigue indicates reduced arousal",
-          "Bipolar mania switching to depression, since his rapid speech has resolved",
-          "Schizophrenia with negative symptoms, since he appears slowed and withdrawn",
-          "Stimulant withdrawal, with dysphoric mood plus fatigue, hypersomnia, increased appetite, and psychomotor retardation after cocaine use"
-        ],
-        "correct": 4,
-        "rationale": "Dysphoric mood plus fatigue, hypersomnia, increased appetite, and psychomotor retardation after cocaine use fits stimulant withdrawal (slide 46). JP's behaviours (asking to sleep and for extra food) map to the criteria directly.",
-        "source": "Final Exam MCQ Compilation · Question 10",
-        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
-      },
-      {
-        "id": "50.source.08.01",
-        "stem": "A 27-year-old woman develops hallucinations and delusions after her father's sudden death. The symptoms last 10 days and then resolve fully, and she returns to her usual functioning. She uses no substances and her medical work-up is normal. Which diagnosis fits the DSM-5 definitions in the lecture?",
-        "choices": [
-          "Schizophreniform disorder, since the symptoms lasted under six months",
-          "Schizophrenia, since more than one psychotic symptom was present",
-          "Substance/medication-induced psychotic disorder, since a stressor preceded onset",
-          "Brief psychotic disorder, since symptoms lasted over a day, remitted within a month, and function returned to baseline",
-          "Delusional disorder, since a fixed false belief was the main feature"
-        ],
-        "correct": 3,
-        "rationale": "Symptoms lasting over one day, remitting within a month, with full return to baseline define brief psychotic disorder (slide 8). Schizophreniform needs 1–6 months.",
-        "source": "Final Exam MCQ Compilation · Question 1",
-        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
-      },
-      {
         "id": "50.source.08.02",
         "stem": "A 42-year-old accountant has for eight months been convinced his neighbour is secretly monitoring him. He has no hallucinations, disorganized speech, or negative symptoms, works normally, and his work-up is normal. What is the most likely diagnosis?",
         "choices": [
@@ -6021,126 +3765,6 @@ const questionBank = {
         "correct": 1,
         "rationale": "One delusion lasting ≥1 month with no other psychotic symptoms and preserved functioning is delusional disorder (slide 7). Schizophrenia needs two or more symptom domains.",
         "source": "Final Exam MCQ Compilation · Question 2",
-        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
-      },
-      {
-        "id": "50.source.08.03",
-        "stem": "A 24-year-old is brought in agitated and paranoid after taking \"angel dust\" at a party. Which receptor system does the lecture associate with the psychotic effects of this drug?",
-        "choices": [
-          "Dopamine, as with amphetamine and cocaine",
-          "Serotonin 5HT, as with LSD and psilocybin",
-          "Cannabinoid receptors, as with THC",
-          "GABA, as with alcohol withdrawal",
-          "NMDA glutamate receptors, shared with ketamine and dextromethorphan"
-        ],
-        "correct": 4,
-        "rationale": "PCP (\"angel dust\") acts on NMDA glutamate receptors, shared with ketamine and dextromethorphan (slide 9). Slide 9 pairs each drug with its system: dopamine (amphetamine, cocaine, methylphenidate, levodopa, ropinirole), serotonin (LSD, psilocybin, MDMA), NMDA (PCP, ketamine, dextromethorphan), cannabinoid (THC). GABA was a distractor for alcohol, which slide 9 lists separately under intoxication or late-stage withdrawal with no receptor system attached.",
-        "source": "Final Exam MCQ Compilation · Question 3",
-        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
-      },
-      {
-        "id": "50.source.08.04",
-        "stem": "A 30-year-old man with known schizophrenia is pacing in the ED, shouting that he is being hunted. His vital signs are stable. What is the best initial approach according to the lecture?",
-        "choices": [
-          "Use verbal and behavioural de-escalation while ruling out a medical cause, and add a chemical intervention if agitation persists",
-          "Give an antipsychotic and a benzodiazepine immediately to every agitated patient, and investigate afterward",
-          "Begin involuntary admission paperwork before any other assessment",
-          "Discharge him with outpatient follow-up, since the diagnosis is already known",
-          "Start clozapine to prevent further episodes"
-        ],
-        "correct": 0,
-        "rationale": "Verbal and behavioural de-escalation first, rule out a medical cause, then use a chemical intervention if agitation persists (slide 10).",
-        "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
-      },
-      {
-        "id": "50.source.08.05",
-        "stem": "A 22-year-old remitted after a first psychotic episode on olanzapine. Two years later he has a second episode. What does the lecture recommend about the duration of antipsychotic treatment now?",
-        "choices": [
-          "Stop after six months of remission, then restart only if he relapses",
-          "Continue 18–24 months, then stop and monitor, as after a first episode",
-          "Continue indefinitely, since two or more episodes warrants long-term treatment",
-          "Continue until age 30, since risk falls after the mid-twenties",
-          "Stop when negative symptoms resolve, since this indicates remission"
-        ],
-        "correct": 2,
-        "rationale": "Treatment continues 18–24 months after a first episode and indefinitely after two or more episodes (slide 11).",
-        "source": "Final Exam MCQ Compilation · Question 5",
-        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
-      },
-      {
-        "id": "50.source.08.06",
-        "stem": "A 29-year-old with schizophrenia still has hallucinations after two trials of different antipsychotics, each at an adequate dose and duration, with adherence confirmed by plasma levels. What does the lecture recommend next, and what must be monitored?",
-        "choices": [
-          "Switch to a third first-generation agent, and monitor liver enzymes",
-          "Add a second antipsychotic to the current one, and monitor prolactin",
-          "Stop antipsychotics and begin CBT alone, and monitor mood",
-          "Trial clozapine, and monitor neutrophils and cardiac biomarkers",
-          "Raise the dose above the usual maximum, and monitor blood pressure"
-        ],
-        "correct": 3,
-        "rationale": "Persistent positive symptoms despite two adequate trials with confirmed adherence is treatment-resistant schizophrenia (about 30% of patients). The next step is clozapine, with neutrophil and cardiac biomarker monitoring (slide 14).",
-        "source": "Final Exam MCQ Compilation · Question 6",
-        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
-      },
-      {
-        "id": "50.source.08.07",
-        "stem": "A 28-year-old on olanzapine gains 15 kg and develops raised fasting glucose and triglycerides. His psychiatrist considers switching to aripiprazole. Which pair of statements matches the lecture?",
-        "choices": [
-          "Olanzapine is linked to metabolic syndrome; aripiprazole is a D2 partial agonist, with agitation/restlessness, nausea, and insomnia",
-          "Olanzapine is a D2 partial agonist; aripiprazole is a D2 antagonist linked to metabolic syndrome",
-          "Both are first-generation D2 antagonists, differing only in how sedating they are",
-          "Olanzapine mainly causes EPS; aripiprazole mainly causes elevated prolactin",
-          "Aripiprazole is a serotonin agonist with no D2 activity, so it avoids all side effects"
-        ],
-        "correct": 0,
-        "rationale": "Olanzapine is an SGA linked to metabolic syndrome (weight gain, insulin insensitivity, dyslipidemia). Aripiprazole is a TGA with D2 partial agonism and agitation/restlessness, nausea, insomnia, and compulsive behaviour (slides 13, 16).",
-        "source": "Final Exam MCQ Compilation · Question 7",
-        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
-      },
-      {
-        "id": "50.source.08.08",
-        "stem": "A 34-year-old on haloperidol develops a temperature of 39.5 °C, severe muscle rigidity, labile blood pressure and heart rate, and confusion. Which complication does the lecture describe that fits this picture?",
-        "choices": [
-          "Acute dystonia, a sudden muscle spasm, usually early in treatment",
-          "Akathisia, inner restlessness, assessed with the Simpson-Angus Scale",
-          "Neuroleptic malignant syndrome, a rare syndrome of rigidity, hyperthermia, and autonomic instability",
-          "Tardive dyskinesia, repetitive facial movements, assessed with the AIMS",
-          "Orthostatic hypotension, a blood-pressure drop on standing, from α1 blockade"
-        ],
-        "correct": 2,
-        "rationale": "Fever, severe rigidity, autonomic instability, and altered consciousness on a first-generation agent is neuroleptic malignant syndrome (about 0.2%, more often male) (slide 15).",
-        "source": "Final Exam MCQ Compilation · Question 8",
-        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
-      },
-      {
-        "id": "50.source.08.09",
-        "stem": "A family asks about the long-term outlook for their 20-year-old with schizophrenia. Which statement matches the lecture?",
-        "choices": [
-          "Most people have only one episode, and life expectancy is normal with medication",
-          "About 80% have a second episode, and life expectancy is reduced by 10–20 years, mostly from cardiovascular disease, diabetes, and smoking-related illness",
-          "Suicide accounts for most of the excess deaths, at about 70%, and cardiovascular disease for about 5%",
-          "Substance use disorders are rare, at about 5%, and do not affect prognosis",
-          "Prognosis is poorest with early treatment and a mostly positive symptom picture"
-        ],
-        "correct": 1,
-        "rationale": "About 80% have a second episode, and life expectancy is reduced by 10–20 years. Deaths are about 70% cardiovascular, diabetes, and smoking-related, versus 5% suicide, and about 40% have a concurrent substance use disorder (slide 18).",
-        "source": "Final Exam MCQ Compilation · Question 9",
-        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
-      },
-      {
-        "id": "50.source.08.10",
-        "stem": "A clinician wants a group programme that helps patients with persistent delusions understand how people jump to conclusions and hold on to false beliefs. Which intervention from the lecture fits best?",
-        "choices": [
-          "Cognitive remediation, which trains attention and memory for cognitive impairments",
-          "Supported employment, which places patients in competitive jobs",
-          "Avatar therapy, in which the patient dialogues with a representation of the voice",
-          "Family therapy, which improves communication and support at home",
-          "Metacognitive training, which builds insight into jumping to conclusions and holding false beliefs"
-        ],
-        "correct": 4,
-        "rationale": "Metacognitive training builds insight into how people jump to conclusions and hold false beliefs (slide 12). Avatar therapy targets voices, and cognitive remediation targets cognitive impairment.",
-        "source": "Final Exam MCQ Compilation · Question 10",
         "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
       }
     ]
@@ -9014,21 +6638,6 @@ const questionBank = {
         "lecture": "4.4 Clinical Decision Making: Approach to CKD"
       },
       {
-        "id": "52.source.19.10",
-        "stem": "A nephrology resident is asked to rank the leading causes of CKD in a referral population. Which ordering best reflects the data presented?",
-        "choices": [
-          "Glomerulonephritis (36%), diabetes (11%), hypertension or renal vascular disease (11%)",
-          "Hypertension or renal vascular disease (36%), diabetes (11%), glomerulonephritis (11%)",
-          "Diabetes (36%), polycystic kidney disease (11%), glomerulonephritis (11%)",
-          "Diabetes (36%), hypertension or renal vascular disease (11%), glomerulonephritis (11%)",
-          "Diabetes (36%), glomerulonephritis (11%), polycystic kidney disease (11%)"
-        ],
-        "correct": 3,
-        "rationale": "Diabetes 36%, hypertension or renal vascular disease 11%, glomerulonephritis 11%, PKD 3.4%.",
-        "source": "Final Exam MCQ Compilation · Question 10",
-        "lecture": "4.4 Clinical Decision Making: Approach to CKD"
-      },
-      {
         "id": "52.source.20.01",
         "stem": "A research ethics board chair explains that a 1979 report, written in response to abuses such as the Tuskegee study, set the foundation for human research ethics. Which three principles did it establish?",
         "choices": [
@@ -9086,21 +6695,6 @@ const questionBank = {
         "correct": 2,
         "rationale": "WES examines the coding region (~1% of the genome). It is used when a genetic cause is suspected but no specific condition is, and it is faster than WGS and often easier to get covered. WGS adds non-coding \"junk DNA\" and is currently mostly research (per the slide). A single gene test needs a specific suspicion, and a panel needs a specific condition. A PRS is not a diagnostic test.",
         "source": "Final Exam MCQ Compilation · Question 4",
-        "lecture": "4.5 Genomics in the Clinic: Ethical Implications"
-      },
-      {
-        "id": "52.source.20.05",
-        "stem": "A 55-year-old man is diagnosed with Lynch syndrome and refuses to tell his siblings, saying the result is private. Which approach best reflects the Canadian guidance described?",
-        "choices": [
-          "Contact his siblings directly, since Canadian law clearly requires warning relatives at risk",
-          "Take no further action, since confidentiality is absolute and cannot be revisited",
-          "Notify the siblings' family physicians without his knowledge to protect them",
-          "Release the result to any relative who asks, since a family request overrides confidentiality",
-          "Encourage disclosure and support him in informing relatives, seeking ethics or CMPA input if needed"
-        ],
-        "correct": 4,
-        "rationale": "The Canadian landscape: encourage disclosure, support patient-mediated communication, seek ethics and CMPA advice, and breach confidentiality only in exceptional circumstances. There is no clear legal duty to warn third parties, so A and C overreach. Confidentiality is not absolute and a relative's request does not override it (B, D).",
-        "source": "Final Exam MCQ Compilation · Question 5",
         "lecture": "4.5 Genomics in the Clinic: Ethical Implications"
       },
       {
@@ -10981,21 +8575,6 @@ const questionBank = {
         "lecture": "Common Benign Skin Lesions (Dr. Harvey Lui)"
       },
       {
-        "id": "53.source.09.10",
-        "stem": "A 55-year-old woman has a new 8 mm pigmented lesion on her calf with irregular borders. She asks whether she should \"just watch it\". Which approach is most consistent with the lecture's management guidelines?",
-        "choices": [
-          "Biopsy or refer, because \"watching\" shifts the burden to the patient",
-          "Reassure her and ask her to watch it for 6 months",
-          "Tell her it is surely benign and does not need follow-up",
-          "Remove it only if she wants a cosmetic improvement",
-          "Wait until it becomes symptomatic before acting"
-        ],
-        "correct": 0,
-        "rationale": "When in doubt, biopsy or refer. Asking the patient to watch a suspicious lesion shifts the burden to them. A new, irregular pigmented lesion is not a cosmetic question. The cosmetic-removal guideline applies only to lesions already confirmed benign.",
-        "source": "Final Exam MCQ Compilation · Question 10",
-        "lecture": "Common Benign Skin Lesions (Dr. Harvey Lui)"
-      },
-      {
         "id": "53.source.10.01",
         "stem": "A 26-year-old woman develops itchy, red, scaly patches on her earlobes and on the skin under her belt buckle. The rash began shortly after she started wearing new jewellery. Which primary management approach fits best?",
         "choices": [
@@ -11148,3 +8727,169 @@ const questionBank = {
     ]
   }
 };
+
+const retiredQuestionIds = new Set([
+  "46.01.01",
+  "46.01.02",
+  "46.01.03",
+  "46.01.04",
+  "46.01.06",
+  "46.01.07",
+  "46.01.09",
+  "46.01.10",
+  "46.02.01",
+  "46.02.03",
+  "46.02.05",
+  "46.02.06",
+  "46.02.07",
+  "46.02.08",
+  "46.02.10",
+  "46.03.01",
+  "46.03.02",
+  "46.03.04",
+  "46.03.05",
+  "46.03.06",
+  "46.03.08",
+  "46.03.10",
+  "46.04.01",
+  "46.04.03",
+  "46.04.04",
+  "46.04.07",
+  "46.04.08",
+  "46.04.10",
+  "46.05.02",
+  "46.05.03",
+  "46.05.04",
+  "46.05.06",
+  "46.05.07",
+  "46.05.08",
+  "46.06.02",
+  "46.06.03",
+  "46.06.07",
+  "46.06.08",
+  "46.07.01",
+  "46.07.02",
+  "46.07.05",
+  "46.07.09",
+  "46.08.01",
+  "46.08.03",
+  "46.08.05",
+  "46.08.06",
+  "46.08.09",
+  "46.09.04",
+  "46.09.09",
+  "47.03.07",
+  "47.03.10",
+  "47.04.06",
+  "47.04.09",
+  "47.05.05",
+  "47.08.03",
+  "47.08.07",
+  "47.08.09",
+  "47.09.02",
+  "47.09.04",
+  "47.09.05",
+  "47.09.06",
+  "47.10.01",
+  "47.10.04",
+  "48.01.03",
+  "48.01.04",
+  "48.01.07",
+  "48.01.08",
+  "48.02.02",
+  "48.02.04",
+  "48.02.06",
+  "48.02.08",
+  "48.03.02",
+  "48.03.03",
+  "48.03.05",
+  "48.03.06",
+  "48.03.08",
+  "48.03.09",
+  "48.04.07",
+  "48.05.01",
+  "48.05.02",
+  "48.05.03",
+  "48.05.04",
+  "48.05.05",
+  "48.05.06",
+  "48.05.07",
+  "49.source.01.02",
+  "49.source.02.01",
+  "49.source.02.03",
+  "49.source.03.05",
+  "49.source.03.08",
+  "49.source.03.10",
+  "49.source.04.03",
+  "49.source.04.07",
+  "49.source.04.08",
+  "49.source.05.01",
+  "49.source.05.02",
+  "49.source.05.04",
+  "49.source.05.05",
+  "49.source.05.06",
+  "49.source.05.07",
+  "49.source.05.08",
+  "49.source.05.09",
+  "49.source.06.07",
+  "49.source.06.10",
+  "49.source.07.04",
+  "49.source.07.05",
+  "49.source.07.08",
+  "49.source.08.01",
+  "49.source.08.05",
+  "50.source.01.05",
+  "50.source.01.06",
+  "50.source.01.08",
+  "50.source.02.02",
+  "50.source.02.04",
+  "50.source.02.06",
+  "50.source.02.10",
+  "50.source.03.01",
+  "50.source.03.03",
+  "50.source.03.06",
+  "50.source.03.07",
+  "50.source.03.08",
+  "50.source.03.09",
+  "50.source.04.01",
+  "50.source.04.02",
+  "50.source.04.03",
+  "50.source.04.04",
+  "50.source.04.09",
+  "50.source.04.10",
+  "50.source.05.01",
+  "50.source.05.02",
+  "50.source.05.03",
+  "50.source.05.04",
+  "50.source.05.08",
+  "50.source.05.09",
+  "50.source.05.10",
+  "50.source.06.01",
+  "50.source.06.02",
+  "50.source.06.03",
+  "50.source.06.04",
+  "50.source.06.06",
+  "50.source.06.09",
+  "50.source.06.10",
+  "50.source.07.01",
+  "50.source.07.02",
+  "50.source.07.03",
+  "50.source.07.04",
+  "50.source.07.05",
+  "50.source.07.06",
+  "50.source.07.08",
+  "50.source.07.09",
+  "50.source.07.10",
+  "50.source.08.01",
+  "50.source.08.03",
+  "50.source.08.04",
+  "50.source.08.05",
+  "50.source.08.06",
+  "50.source.08.07",
+  "50.source.08.08",
+  "50.source.08.09",
+  "50.source.08.10",
+  "52.source.19.10",
+  "52.source.20.05",
+  "53.source.09.10"
+]);
