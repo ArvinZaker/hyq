@@ -17,6 +17,7 @@ function initialState() {
     flags: {},
     needsReview: {},
     historyFilter: 'all',
+    historyWeek: 'all',
     session: null,
     view: 'setup',
     theme: null
@@ -475,9 +476,11 @@ function renderQuiz() {
 function renderHistory() {
   const filter = state.historyFilter;
   byId('history-filter').value = filter;
+  byId('history-week').value = state.historyWeek;
   const marks = { flagged: state.flags, 'needs-review': state.needsReview }[filter];
   const ids = Object.keys(marks ?? state.progress);
   const entries = ids.map(id => [id, state.progress[id]])
+    .filter(([id]) => state.historyWeek === 'all' || questions[id].week === state.historyWeek)
     .filter(([, record]) => marks || filter === 'all' || record.correct === (filter === 'correct'))
     .sort(([, a], [, b]) => (b?.answeredAt ?? 0) - (a?.answeredAt ?? 0));
   const count = byId('history-count');
@@ -653,6 +656,17 @@ byId('history-back').addEventListener('click', () => {
 });
 byId('history-filter').addEventListener('change', event => {
   state.historyFilter = event.target.value;
+  renderHistory();
+  save();
+});
+const historyWeek = byId('history-week');
+for (const week of ['all', ...weeks]) {
+  const option = node('option', week === 'all' ? 'All weeks' : `Week ${week}`);
+  option.value = week;
+  historyWeek.append(option);
+}
+historyWeek.addEventListener('change', event => {
+  state.historyWeek = event.target.value;
   renderHistory();
   save();
 });
