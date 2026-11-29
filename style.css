@@ -1,0 +1,91 @@
+:root {
+  color-scheme: light;
+  --page: #f0eef8;
+  --card: #fff;
+  --ink: #24212c;
+  --muted: #585463;
+  --line: #dcd8e8;
+  --accent: #5e3c99;
+  --on-accent: #fff;
+  --hover: #f2edfa;
+  --good: #12653b;
+  --bad: #a12b36;
+  --good-bg: #e9f7ee;
+  --bad-bg: #fceef0;
+  --space: 1rem;
+  --radius: .7rem;
+  --width: 44rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) { color-scheme: dark; }
+}
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="dark"],
+:root:not([data-theme]) {
+  --page: light-dark(#f0eef8, #181521);
+  --card: light-dark(#fff, #23202c);
+  --ink: light-dark(#24212c, #f1eef7);
+  --muted: light-dark(#585463, #c6c0d2);
+  --line: light-dark(#dcd8e8, #4d455c);
+  --accent: light-dark(#5e3c99, #d1b6ff);
+  --on-accent: light-dark(#fff, #25173b);
+  --hover: light-dark(#f2edfa, #352a49);
+  --good: light-dark(#12653b, #93eab2);
+  --bad: light-dark(#a12b36, #ffb2b8);
+  --good-bg: light-dark(#e9f7ee, #203a2d);
+  --bad-bg: light-dark(#fceef0, #472630);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }
+main { width: min(var(--width), calc(100% - 2 * var(--space))); margin: 2rem auto 3rem; }
+.card, dialog {
+  background: var(--card); color: var(--ink); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: clamp(1rem, 4vw, 1.55rem); margin-bottom: var(--space);
+}
+.masthead { border-top: .5rem solid var(--accent); }
+.masthead, .session-header, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
+.masthead, .session-header { justify-content: space-between; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(1.55rem, 5vw, 2.1rem); line-height: 1.15; }
+h2 { font-size: 1.25rem; }
+p { color: var(--muted); }
+h1 + p, h2 + p { margin-top: .35rem; }
+button, select, input { font: inherit; }
+button, select, input[type="number"] { min-height: 2.65rem; border-radius: .45rem; }
+button { background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent); padding: .4rem .85rem; cursor: pointer; font-weight: 600; }
+button:hover { filter: brightness(.94); }
+.quiet { color: var(--accent); background: var(--card); border-color: var(--line); }
+.quiet:hover { background: var(--hover); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+select, input[type="number"] { background: var(--card); color: var(--ink); border: 1px solid var(--line); padding: .3rem .55rem; }
+#builder > label { display: block; margin-top: var(--space); font-weight: 600; }
+#pool { max-width: 100%; margin-top: .3rem; }
+#weeks { margin-block: var(--space); }
+.week-block { padding: .7rem 0; border-top: 1px solid var(--line); }
+.week-block:last-child { border-bottom: 1px solid var(--line); }
+.week-block select { display: block; width: min(100%, 25rem); margin-top: .55rem; }
+.week-row { display: grid; grid-template-columns: minmax(0, 1fr) 4.4rem; gap: .6rem; align-items: center; }
+.week-row small { display: block; color: var(--muted); }
+.week-row input { width: 100%; }
+fieldset { min-inline-size: 0; border: 0; padding: 0; margin: 0; }
+legend { padding: 0; font-weight: 650; margin-bottom: .6rem; }
+.week-tag { font-size: .85rem; margin-bottom: .35rem; }
+.lecture-review h3 { font-size: 1rem; margin: var(--space) 0 .25rem; }
+.lecture-review ul { margin: 0; padding: 0; list-style: none; }
+.lecture-review li { padding: .4rem 0; border-bottom: 1px solid var(--line); }
+.lecture-review li span { display: block; color: var(--muted); font-size: .88rem; }
+.review-week > h2 { margin: 1.35rem 0 .65rem; }
+.choice { display: flex; align-items: baseline; gap: .65rem; padding: .52rem .55rem; border-radius: .4rem; }
+.choice:has(input:enabled):hover { background: var(--hover); cursor: pointer; }
+.choice input { margin: 0; flex: none; accent-color: var(--accent); }
+.choice.correct { background: var(--good-bg); color: var(--good); }
+.choice.incorrect { background: var(--bad-bg); color: var(--bad); }
+.feedback { margin-top: var(--space); border-top: 1px solid var(--line); padding-top: .75rem; }
+.feedback h3 { font-size: 1rem; margin: 0 0 .25rem; }
+.feedback p + p { margin-top: .4rem; font-size: .85rem; }
+.error { color: var(--bad); margin-bottom: .75rem; }
+dialog { width: min(30rem, calc(100% - 2 * var(--space))); margin: auto; }
+dialog .actions { margin-top: var(--space); }
+dialog::backdrop { background: rgb(0 0 0 / .55); }
+@media (max-width: 30rem) { main { margin-top: var(--space); } }

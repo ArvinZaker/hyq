@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MEDD 521 Practice</title>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="questions.js?v=4" defer></script>
+  <script src="quiz.js?v=4" defer></script>
+</head>
+<body>
+  <main>
+    <header class="card masthead">
+      <div><h1>MEDD 521 Practice</h1><p id="week-range">Weeks 46–53</p></div>
+      <button type="button" class="quiet" id="theme">Change theme</button>
+    </header>
+    <p id="storage-note" role="status" hidden>Browser storage is unavailable. Progress will last until you close this page.</p>
+    <section class="card" id="setup">
+      <h2>Build a quiz</h2>
+      <form id="builder">
+        <label for="pool">Question pool</label>
+        <select id="pool">
+          <option value="all">All questions</option>
+          <option value="unused">Unused</option>
+          <option value="incorrect">Incorrect on last attempt</option>
+        </select>
+        <div id="weeks"></div>
+        <p id="build-error" class="error" role="alert" hidden></p>
+        <div class="actions">
+          <button type="submit">Start quiz</button>
+          <button type="button" class="quiet" id="resume" hidden>Resume quiz</button>
+          <button type="button" class="quiet" id="reset">Reset progress</button>
+        </div>
+      </form>
+    </section>
+    <section id="session" hidden>
+      <header class="card session-header">
+        <div><h2 id="session-title" tabindex="-1"></h2><p id="summary" aria-live="polite" hidden></p></div>
+        <button type="button" class="quiet" id="back">Quiz setup</button>
+      </header>
+      <form id="quiz">
+        <div id="items"></div>
+        <button id="submit-quiz" type="submit">Submit answers</button>
+      </form>
+    </section>
+    <dialog id="reset-dialog">
+      <form method="dialog">
+        <h2>Reset progress?</h2>
+        <p>This clears your answered questions, results and current quiz in this browser.</p>
+        <div class="actions">
+          <button class="quiet" value="cancel" autofocus>Cancel</button>
+          <button value="reset">Reset progress</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+</body>
+</html>
