@@ -172,10 +172,11 @@ function renderSetup() {
     chart.setAttribute('role', 'img');
     const statuses = ['correct', 'incorrect', 'unused'];
     const segments = statuses.map(status => node('span', null, `chart-${status}`));
-    const percentages = statuses.map(status => node('span', null, `percent-${status}`));
+    const counts = statuses.map(status => node('span', null, `count-${status}`));
+    const accuracy = node('span', null, 'week-accuracy');
     chart.append(...segments);
     const breakdown = node('div', null, 'week-breakdown');
-    breakdown.append(...percentages);
+    breakdown.append(counts[0], ' / ', counts[1], ' / ', counts[2], ' ', accuracy);
     overview.append(label, chart, breakdown);
     const controls = node('div', null, 'week-controls');
     const row = node('div', null, 'week-count');
@@ -200,9 +201,11 @@ function renderSetup() {
       chart.setAttribute('aria-label', `${right} correct, ${wrong} incorrect, ${unused} unused`);
       [right, wrong, unused].forEach((count, index) => {
         segments[index].style.flexGrow = count;
-        const percent = (100 * count / scope.length).toFixed(1).replace(/\.0$/, '');
-        percentages[index].textContent = `${percent}% ${statuses[index]}`;
+        const status = statuses[index];
+        counts[index].textContent = `${status[0].toUpperCase()} ${count}`;
+        counts[index].title = `${count} ${status}`;
       });
+      accuracy.textContent = results.length ? `(${Math.round(100 * right / results.length)}% correct)` : '';
       input.max = available;
       input.value = Math.min(state.counts[week] ?? 10, available);
       input.disabled = available === 0;

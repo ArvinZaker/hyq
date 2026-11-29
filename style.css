@@ -74,11 +74,11 @@ select, input[type="number"] { background: var(--card); color: var(--ink); borde
 .chart-correct { background: var(--good); }
 .chart-incorrect { background: var(--bad); }
 .chart-unused { background: var(--muted); }
-.week-breakdown { display: flex; flex-wrap: wrap; gap: .1rem .55rem; margin-top: .25rem; font-size: .75rem; line-height: 1.25; }
+.week-breakdown { margin-top: .25rem; font-size: .75rem; line-height: 1.25; color: var(--muted); }
 .week-breakdown span { white-space: nowrap; }
-.percent-correct { color: var(--good); }
-.percent-incorrect { color: var(--bad); }
-.percent-unused { color: var(--muted); }
+.count-correct { color: var(--good); }
+.count-incorrect { color: var(--bad); }
+.count-unused { color: var(--muted); }
 .overall-accuracy { margin-top: var(--space); font-weight: 600; }
 fieldset { min-inline-size: 0; border: 0; padding: 0; margin: 0; }
 legend { padding: 0; font-weight: 650; margin-bottom: .6rem; }
