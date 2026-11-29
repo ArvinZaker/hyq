@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MEDD 521 Practice</title>
-  <link rel="stylesheet" href="style.css?v=14">
+  <link rel="stylesheet" href="style.css?v=15">
   <script src="questions.js?v=5" defer></script>
   <script src="quiz.js?v=13" defer></script>
 </head>
@@ -19,11 +19,18 @@
       <h2>Build a quiz</h2>
       <form id="builder">
         <label for="pool">Question pool</label>
-        <select id="pool">
-          <option value="all">All questions</option>
-          <option value="unused">Unused</option>
-          <option value="incorrect">Incorrect on last attempt</option>
-        </select>
+        <div class="pool-row">
+          <select id="pool">
+            <option value="all">All questions</option>
+            <option value="unused">Unused</option>
+            <option value="incorrect">Incorrect on last attempt</option>
+          </select>
+          <ul class="chart-key" aria-label="Progress colors">
+            <li class="count-correct">Correct</li>
+            <li class="count-incorrect">Incorrect</li>
+            <li class="count-unused">Unused</li>
+          </ul>
+        </div>
         <div id="weeks"></div>
         <p id="build-error" class="error" role="alert" hidden></p>
         <div class="actions">
