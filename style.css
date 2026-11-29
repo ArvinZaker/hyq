@@ -94,6 +94,7 @@ legend { padding: 0; font-weight: 650; margin-bottom: .6rem; }
 .icon-button svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .icon-button[aria-pressed="true"], .strike-tool[aria-pressed="true"] { background: var(--hover); border-color: var(--accent); }
 .flag-tool[aria-pressed="true"] svg { fill: currentColor; }
+.review-tool[aria-pressed="true"] { color: var(--bad); background: var(--bad-bg); border-color: var(--bad); }
 legend.marker-active { cursor: text; }
 legend mark { background: #ffe779; color: #2b2409; border-radius: .15rem; }
 .choice:has(input:enabled):hover { background: var(--hover); cursor: pointer; }

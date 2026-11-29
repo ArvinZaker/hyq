@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MEDD 521 Practice</title>
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=9">
   <script src="questions.js?v=4" defer></script>
-  <script src="quiz.js?v=8" defer></script>
+  <script src="quiz.js?v=9" defer></script>
 </head>
 <body>
   <main>
@@ -57,6 +57,7 @@
             <option value="correct">Correct</option>
             <option value="incorrect">Incorrect</option>
             <option value="flagged">Flagged</option>
+            <option value="needs-review">Needs rewriting</option>
           </select>
         </div>
         <p id="history-count" aria-live="polite"></p>
@@ -72,7 +73,7 @@
     <dialog id="reset-dialog">
       <form method="dialog">
         <h2>Reset progress?</h2>
-        <p>This clears your answered questions, flags, results and current quiz in this browser.</p>
+        <p>This clears your results, flags, thumbs-down marks and current quiz in this browser.</p>
         <div class="actions">
           <button class="quiet" value="cancel" autofocus>Cancel</button>
           <button value="reset">Reset progress</button>

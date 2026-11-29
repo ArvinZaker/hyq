@@ -15,6 +15,7 @@ function initialState() {
     lectures: {},
     progress: {},
     flags: {},
+    needsReview: {},
     historyFilter: 'all',
     session: null,
     view: 'setup',
@@ -67,6 +68,7 @@ function content(tag, text) {
 const iconPaths = {
   flag: 'M5 21V4m0 1c4-5 10 3 14-1v10c-4 4-10-4-14 1',
   marker: 'm13 5 6 6m-9 2 3 3m-7 3-3 1 1-3L15 5a2 2 0 0 1 3 0l1 1a2 2 0 0 1 0 3L8 20H4m8 1h8',
+  thumbsDown: 'M7 3v11m0-10h10a2 2 0 0 1 2 1.7l1 6a2 2 0 0 1-2 2.3h-4l.7 3.4a2.2 2.2 0 0 1-2.2 2.6L7 14H4V4h3Z',
   sun: 'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5m-7 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z',
   moon: 'M20.5 15.5A9 9 0 0 1 8.5 3.5a9 9 0 1 0 12 12Z'
 };
@@ -233,16 +235,20 @@ function shuffle(items) {
   return shuffled;
 }
 
-function flagButton(id, onChange) {
-  const button = node('button', null, 'quiet icon-button flag-tool');
+function questionMarkButton(id, kind, onChange) {
+  const isFlag = kind === 'flags';
+  const marks = state[kind];
+  const button = node('button', null, `quiet icon-button ${isFlag ? 'flag-tool' : 'review-tool'}`);
   button.type = 'button';
   function update() {
-    setIcon(button, 'flag', state.flags[id] ? 'Remove flag' : 'Flag question');
-    button.setAttribute('aria-pressed', String(Boolean(state.flags[id])));
+    const label = isFlag ? (marks[id] ? 'Remove flag' : 'Flag question') :
+      (marks[id] ? 'Remove thumbs-down mark' : 'Mark question for rewriting');
+    setIcon(button, isFlag ? 'flag' : 'thumbsDown', label);
+    button.setAttribute('aria-pressed', String(Boolean(marks[id])));
   }
   button.addEventListener('click', () => {
-    if (state.flags[id]) delete state.flags[id];
-    else state.flags[id] = true;
+    if (marks[id]) delete marks[id];
+    else marks[id] = true;
     update();
     save();
     if (onChange) onChange();
@@ -269,7 +275,7 @@ function renderQuestion(id, index, session) {
   }
   legend.append(`${index + 1}. `, stem);
   const tools = node('div', null, 'question-tools');
-  tools.append(flagButton(id));
+  tools.append(questionMarkButton(id, 'flags'), questionMarkButton(id, 'needsReview'));
   if (!review) {
     const marker = node('button', null, 'quiet icon-button marker-tool');
     marker.type = 'button';
@@ -425,9 +431,10 @@ function renderQuiz() {
 function renderHistory() {
   const filter = state.historyFilter;
   byId('history-filter').value = filter;
-  const ids = filter === 'flagged' ? Object.keys(state.flags) : Object.keys(state.progress);
+  const marks = { flagged: state.flags, 'needs-review': state.needsReview }[filter];
+  const ids = Object.keys(marks ?? state.progress);
   const entries = ids.map(id => [id, state.progress[id]])
-    .filter(([, record]) => filter === 'flagged' || filter === 'all' || record.correct === (filter === 'correct'))
+    .filter(([, record]) => marks || filter === 'all' || record.correct === (filter === 'correct'))
     .sort(([, a], [, b]) => (b?.answeredAt ?? 0) - (a?.answeredAt ?? 0));
   const count = byId('history-count');
   count.textContent = entries.length === 1 ? '1 question' : `${entries.length} questions`;
@@ -445,18 +452,26 @@ function renderHistory() {
     card.append(summary, node('p', `Week ${item.week} · ${item.lecture}`, 'week-tag'));
     const answer = record?.answer ?? (record?.correct ? item.correct : undefined);
     if (answer !== undefined) card.append(content('p', `**Your answer** · ${item.choices[answer]}`));
+    const controls = node('div', null, 'actions history-transfer');
+    controls.append(
+      questionMarkButton(id, 'flags', filter === 'flagged' ? renderHistory : undefined),
+      questionMarkButton(id, 'needsReview', filter === 'needs-review' ? renderHistory : undefined)
+    );
     card.append(
       content('p', `**Correct answer** · ${item.choices[item.correct]}`),
       content('p', item.rationale),
       node('p', item.source, 'week-tag'),
-      flagButton(id, filter === 'flagged' ? renderHistory : undefined)
+      controls
     );
     return card;
   }));
 }
 
 function exportHistory() {
-  const backup = { format: historyFormat, version: 1, progress: state.progress, flags: Object.keys(state.flags) };
+  const backup = {
+    format: historyFormat, version: 1, progress: state.progress,
+    flags: Object.keys(state.flags), needsReview: Object.keys(state.needsReview)
+  };
   const file = new Blob([JSON.stringify(backup, null, 2) + '\n'], { type: 'application/json' });
   const url = URL.createObjectURL(file);
   const link = node('a');
@@ -484,16 +499,19 @@ function parseHistory(text) {
     }
   }
   const flags = backup.flags ?? [];
-  if (!Array.isArray(flags) || flags.some(id => typeof id !== 'string' || !Object.hasOwn(questions, id))) {
-    throw new Error('Invalid flagged questions');
+  const needsReview = backup.needsReview ?? [];
+  for (const marks of [flags, needsReview]) {
+    if (!Array.isArray(marks) || marks.some(id => typeof id !== 'string' || !Object.hasOwn(questions, id))) {
+      throw new Error('Invalid question marks');
+    }
   }
-  return { entries, flags };
+  return { entries, flags, needsReview };
 }
 
 async function importHistory(file) {
   const status = byId('history-transfer-status');
   try {
-    const { entries, flags } = parseHistory(await file.text());
+    const { entries, flags, needsReview } = parseHistory(await file.text());
     let imported = 0;
     for (const [id, record] of entries) {
       const existing = state.progress[id];
@@ -504,12 +522,15 @@ async function importHistory(file) {
     }
     const newFlags = [...new Set(flags)].filter(id => !state.flags[id]);
     for (const id of newFlags) state.flags[id] = true;
+    const newReviews = [...new Set(needsReview)].filter(id => !state.needsReview[id]);
+    for (const id of newReviews) state.needsReview[id] = true;
     save();
     renderHistory();
     status.textContent = imported === 1 ? 'Imported 1 result.' : `Imported ${imported} results.`;
     const kept = entries.length - imported;
     if (kept) status.textContent += ` Kept ${kept} existing ${kept === 1 ? 'result' : 'results'}.`;
     if (newFlags.length) status.textContent += ` Added ${newFlags.length} ${newFlags.length === 1 ? 'flag' : 'flags'}.`;
+    if (newReviews.length) status.textContent += ` Marked ${newReviews.length} for rewriting.`;
   } catch {
     status.textContent = 'Could not import this file. Choose a JSON backup exported by this quiz.';
   }
