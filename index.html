@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MEDD 521 Practice</title>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <script src="questions.js?v=4" defer></script>
-  <script src="quiz.js?v=6" defer></script>
+  <script src="quiz.js?v=7" defer></script>
 </head>
 <body>
   <main>
@@ -51,11 +51,12 @@
           <button type="button" class="quiet" id="history-back">Quiz setup</button>
         </div>
         <div class="history-filter">
-          <label for="history-filter">Last answer</label>
+          <label for="history-filter">Filter questions</label>
           <select id="history-filter">
             <option value="all">All answered</option>
             <option value="correct">Correct</option>
             <option value="incorrect">Incorrect</option>
+            <option value="flagged">Flagged</option>
           </select>
         </div>
         <p id="history-count" aria-live="polite"></p>
@@ -71,7 +72,7 @@
     <dialog id="reset-dialog">
       <form method="dialog">
         <h2>Reset progress?</h2>
-        <p>This clears your answered questions, results and current quiz in this browser.</p>
+        <p>This clears your answered questions, flags, results and current quiz in this browser.</p>
         <div class="actions">
           <button class="quiet" value="cancel" autofocus>Cancel</button>
           <button value="reset">Reset progress</button>

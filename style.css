@@ -85,6 +85,14 @@ legend { padding: 0; font-weight: 650; margin-bottom: .6rem; }
 .right-text { color: var(--good); }
 .wrong-text { color: var(--bad); }
 .choice { display: flex; align-items: baseline; gap: .65rem; padding: .52rem .55rem; border-radius: .4rem; }
+.choice-row { display: flex; align-items: center; gap: .35rem; }
+.choice-row .choice { flex: 1; min-width: 0; }
+.choice-row.crossed .choice span { text-decoration: line-through; color: var(--muted); }
+.strike-tool { flex: none; min-height: 2rem; min-width: 2rem; padding: .1rem .35rem; }
+.question-tools { margin-top: .65rem; }
+.question-tool { min-height: 2rem; padding: .22rem .6rem; font-size: .88rem; }
+.question-tool[aria-pressed="true"], .strike-tool[aria-pressed="true"] { background: var(--hover); border-color: var(--accent); }
+.stem-highlight { background: #ffe779; color: #2b2409; border-radius: .2rem; }
 .choice:has(input:enabled):hover { background: var(--hover); cursor: pointer; }
 .choice input { margin: 0; flex: none; accent-color: var(--accent); }
 .choice.correct { background: var(--good-bg); color: var(--good); }

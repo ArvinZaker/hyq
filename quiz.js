@@ -9,10 +9,12 @@ const historyFormat = 'medd521-question-history';
 
 function initialState() {
   return {
-    pool: 'all',
+    pool: 'unused',
+    poolDefault: 'unused',
     counts: Object.fromEntries(weeks.map(week => [week, Number(week) <= 48 ? 10 : 0])),
     lectures: {},
     progress: {},
+    flags: {},
     historyFilter: 'all',
     session: null,
     view: 'setup',
@@ -25,6 +27,7 @@ function readState() {
     const saved = JSON.parse(localStorage.getItem(storageKey));
     const defaults = initialState();
     const restored = { ...defaults, ...saved, counts: { ...defaults.counts, ...saved?.counts } };
+    if (!saved?.poolDefault && restored.pool === 'all') restored.pool = defaults.pool;
     restored.progress = Object.fromEntries(Object.entries(restored.progress).filter(([id]) => questions[id]));
     if (restored.session?.ids.some(id => !questions[id])) restored.session = null;
     return restored;
@@ -151,6 +154,24 @@ function shuffle(items) {
   return shuffled;
 }
 
+function flagButton(id, onChange) {
+  const button = node('button', null, 'quiet question-tool');
+  button.type = 'button';
+  function update() {
+    button.textContent = state.flags[id] ? 'Flagged' : 'Flag';
+    button.setAttribute('aria-pressed', String(Boolean(state.flags[id])));
+  }
+  button.addEventListener('click', () => {
+    if (state.flags[id]) delete state.flags[id];
+    else state.flags[id] = true;
+    update();
+    save();
+    if (onChange) onChange();
+  });
+  update();
+  return button;
+}
+
 function renderQuestion(id, index, session) {
   const item = questions[id];
   const selected = session.answers[id];
@@ -158,7 +179,11 @@ function renderQuestion(id, index, session) {
   const correct = selected === item.correct;
   const card = node('article', null, 'card');
   const fieldset = node('fieldset');
-  fieldset.append(content('legend', `${index + 1}. ${item.stem}`));
+  const legend = content('legend', `${index + 1}. ${item.stem}`);
+  const highlighted = session.highlights ??= {};
+  const strikes = session.strikes ??= {};
+  legend.classList.toggle('stem-highlight', Boolean(highlighted[id]));
+  fieldset.append(legend);
   if (review) fieldset.append(node('p', item.lecture, 'week-tag'));
   item.choices.forEach((choice, choiceIndex) => {
     const label = node('label', null, 'choice');
@@ -167,7 +192,8 @@ function renderQuestion(id, index, session) {
     radio.name = id;
     radio.value = choiceIndex;
     radio.checked = selected === choiceIndex;
-    radio.disabled = review;
+    let crossed = !review && Boolean(strikes[id]?.includes(choiceIndex));
+    radio.disabled = review || crossed;
     radio.addEventListener('change', () => {
       session.answers[id] = choiceIndex;
       save();
@@ -175,9 +201,53 @@ function renderQuestion(id, index, session) {
     if (review && choiceIndex === item.correct) label.classList.add('correct');
     if (review && radio.checked && !correct) label.classList.add('incorrect');
     label.append(radio, content('span', `${String.fromCharCode(65 + choiceIndex)}. ${choice}`));
-    fieldset.append(label);
+    const row = node('div', null, 'choice-row');
+    row.append(label);
+    if (!review) {
+      const strike = node('button', '×', 'quiet strike-tool');
+      strike.type = 'button';
+      strike.setAttribute('aria-label', `Cross out answer ${String.fromCharCode(65 + choiceIndex)}`);
+      strike.title = 'Cross out or restore this answer';
+      function updateStrike() {
+        row.classList.toggle('crossed', crossed);
+        strike.setAttribute('aria-pressed', String(crossed));
+      }
+      strike.addEventListener('click', () => {
+        crossed = !crossed;
+        radio.disabled = crossed;
+        if (crossed) {
+          (strikes[id] ??= []).push(choiceIndex);
+          if (session.answers[id] === choiceIndex) {
+            delete session.answers[id];
+            radio.checked = false;
+          }
+        } else {
+          strikes[id] = strikes[id].filter(choice => choice !== choiceIndex);
+        }
+        updateStrike();
+        save();
+      });
+      updateStrike();
+      row.append(strike);
+    }
+    fieldset.append(row);
   });
   card.append(fieldset);
+  const tools = node('div', null, 'actions question-tools');
+  tools.append(flagButton(id));
+  if (!review) {
+    const highlight = node('button', 'Highlight stem', 'quiet question-tool');
+    highlight.type = 'button';
+    highlight.setAttribute('aria-pressed', String(Boolean(highlighted[id])));
+    highlight.addEventListener('click', () => {
+      highlighted[id] = !highlighted[id];
+      legend.classList.toggle('stem-highlight', highlighted[id]);
+      highlight.setAttribute('aria-pressed', String(highlighted[id]));
+      save();
+    });
+    tools.append(highlight);
+  }
+  card.append(tools);
   if (review) {
     const feedback = node('div', null, 'feedback');
     const status = selected === undefined ? 'Unanswered' : correct ? 'Correct' : 'Incorrect';
@@ -248,9 +318,10 @@ function renderQuiz() {
 function renderHistory() {
   const filter = state.historyFilter;
   byId('history-filter').value = filter;
-  const entries = Object.entries(state.progress)
-    .filter(([, record]) => filter === 'all' || record.correct === (filter === 'correct'))
-    .sort(([, a], [, b]) => (b.answeredAt ?? 0) - (a.answeredAt ?? 0));
+  const ids = filter === 'flagged' ? Object.keys(state.flags) : Object.keys(state.progress);
+  const entries = ids.map(id => [id, state.progress[id]])
+    .filter(([, record]) => filter === 'flagged' || filter === 'all' || record.correct === (filter === 'correct'))
+    .sort(([, a], [, b]) => (b?.answeredAt ?? 0) - (a?.answeredAt ?? 0));
   const count = byId('history-count');
   count.textContent = entries.length === 1 ? '1 question' : `${entries.length} questions`;
   if (!entries.length) {
@@ -261,22 +332,24 @@ function renderHistory() {
     const item = questions[id];
     const card = node('details', null, 'card history-item');
     const summary = node('summary');
-    const status = node('span', record.correct ? 'Correct' : 'Incorrect', record.correct ? 'right-text' : 'wrong-text');
+    const label = record ? (record.correct ? 'Correct' : 'Incorrect') : 'Unanswered';
+    const status = node('span', label, record && (record.correct ? 'right-text' : 'wrong-text'));
     summary.append(status, content('span', item.stem));
     card.append(summary, node('p', `Week ${item.week} · ${item.lecture}`, 'week-tag'));
-    const answer = record.answer ?? (record.correct ? item.correct : undefined);
+    const answer = record?.answer ?? (record?.correct ? item.correct : undefined);
     if (answer !== undefined) card.append(content('p', `**Your answer** · ${item.choices[answer]}`));
     card.append(
       content('p', `**Correct answer** · ${item.choices[item.correct]}`),
       content('p', item.rationale),
-      node('p', item.source, 'week-tag')
+      node('p', item.source, 'week-tag'),
+      flagButton(id, filter === 'flagged' ? renderHistory : undefined)
     );
     return card;
   }));
 }
 
 function exportHistory() {
-  const backup = { format: historyFormat, version: 1, progress: state.progress };
+  const backup = { format: historyFormat, version: 1, progress: state.progress, flags: Object.keys(state.flags) };
   const file = new Blob([JSON.stringify(backup, null, 2) + '\n'], { type: 'application/json' });
   const url = URL.createObjectURL(file);
   const link = node('a');
@@ -303,13 +376,17 @@ function parseHistory(text) {
       throw new Error('Invalid question history');
     }
   }
-  return entries;
+  const flags = backup.flags ?? [];
+  if (!Array.isArray(flags) || flags.some(id => typeof id !== 'string' || !Object.hasOwn(questions, id))) {
+    throw new Error('Invalid flagged questions');
+  }
+  return { entries, flags };
 }
 
 async function importHistory(file) {
   const status = byId('history-transfer-status');
   try {
-    const entries = parseHistory(await file.text());
+    const { entries, flags } = parseHistory(await file.text());
     let imported = 0;
     for (const [id, record] of entries) {
       const existing = state.progress[id];
@@ -318,11 +395,14 @@ async function importHistory(file) {
       state.progress[id] = { correct, answer, answeredAt };
       imported++;
     }
+    const newFlags = [...new Set(flags)].filter(id => !state.flags[id]);
+    for (const id of newFlags) state.flags[id] = true;
     save();
     renderHistory();
     status.textContent = imported === 1 ? 'Imported 1 result.' : `Imported ${imported} results.`;
     const kept = entries.length - imported;
     if (kept) status.textContent += ` Kept ${kept} existing ${kept === 1 ? 'result' : 'results'}.`;
+    if (newFlags.length) status.textContent += ` Added ${newFlags.length} ${newFlags.length === 1 ? 'flag' : 'flags'}.`;
   } catch {
     status.textContent = 'Could not import this file. Choose a JSON backup exported by this quiz.';
   }
