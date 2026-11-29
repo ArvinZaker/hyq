@@ -5,6 +5,7 @@ const weeks = Object.keys(questionBank);
 const questions = Object.fromEntries(weeks.flatMap(week =>
   questionBank[week].items.map(item => [item.id, { ...item, week }])));
 const storageKey = 'medd521-weeks46-48-v2';
+const historyFormat = 'medd521-question-history';
 
 function initialState() {
   return {
@@ -274,6 +275,59 @@ function renderHistory() {
   }));
 }
 
+function exportHistory() {
+  const backup = { format: historyFormat, version: 1, progress: state.progress };
+  const file = new Blob([JSON.stringify(backup, null, 2) + '\n'], { type: 'application/json' });
+  const url = URL.createObjectURL(file);
+  const link = node('a');
+  link.href = url;
+  link.download = 'medd521-history.json';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function parseHistory(text) {
+  const backup = JSON.parse(text);
+  if (backup?.format !== historyFormat || backup.version !== 1 ||
+      !backup.progress || typeof backup.progress !== 'object' || Array.isArray(backup.progress)) {
+    throw new Error('Unsupported history format');
+  }
+  const entries = Object.entries(backup.progress);
+  for (const [id, record] of entries) {
+    const item = Object.hasOwn(questions, id) ? questions[id] : undefined;
+    if (!item || !record || typeof record.correct !== 'boolean' ||
+        (record.answer !== undefined && (!Number.isInteger(record.answer) ||
+          record.answer < 0 || record.answer >= item.choices.length ||
+          record.correct !== (record.answer === item.correct))) ||
+        (record.answeredAt !== undefined && (!Number.isSafeInteger(record.answeredAt) || record.answeredAt < 0))) {
+      throw new Error('Invalid question history');
+    }
+  }
+  return entries;
+}
+
+async function importHistory(file) {
+  const status = byId('history-transfer-status');
+  try {
+    const entries = parseHistory(await file.text());
+    let imported = 0;
+    for (const [id, record] of entries) {
+      const existing = state.progress[id];
+      if (existing && (existing.answeredAt ?? 0) >= (record.answeredAt ?? 0)) continue;
+      const { correct, answer, answeredAt } = record;
+      state.progress[id] = { correct, answer, answeredAt };
+      imported++;
+    }
+    save();
+    renderHistory();
+    status.textContent = imported === 1 ? 'Imported 1 result.' : `Imported ${imported} results.`;
+    const kept = entries.length - imported;
+    if (kept) status.textContent += ` Kept ${kept} existing ${kept === 1 ? 'result' : 'results'}.`;
+  } catch {
+    status.textContent = 'Could not import this file. Choose a JSON backup exported by this quiz.';
+  }
+}
+
 function openQuiz() {
   showView('quiz');
   byId('session-title').focus();
@@ -340,6 +394,13 @@ byId('history-filter').addEventListener('change', event => {
   renderHistory();
   save();
 });
+byId('export-history').addEventListener('click', exportHistory);
+byId('import-history').addEventListener('click', () => byId('history-file').click());
+byId('history-file').addEventListener('change', event => {
+  const file = event.target.files[0];
+  event.target.value = '';
+  if (file) importHistory(file);
+});
 
 const dialog = byId('reset-dialog');
 byId('reset').addEventListener('click', () => {
@@ -350,6 +411,7 @@ dialog.addEventListener('close', () => {
   if (dialog.returnValue !== 'reset') return;
   state = { ...initialState(), theme: state.theme };
   byId('build-error').hidden = true;
+  byId('history-transfer-status').textContent = '';
   showView('setup');
 });
 

@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MEDD 521 Practice</title>
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
   <script src="questions.js?v=4" defer></script>
-  <script src="quiz.js?v=5" defer></script>
+  <script src="quiz.js?v=6" defer></script>
 </head>
 <body>
   <main>
@@ -59,6 +59,12 @@
           </select>
         </div>
         <p id="history-count" aria-live="polite"></p>
+        <div class="actions history-transfer">
+          <button type="button" class="quiet" id="export-history">Export JSON</button>
+          <button type="button" class="quiet" id="import-history">Import JSON</button>
+          <input type="file" id="history-file" accept=".json,application/json" hidden>
+        </div>
+        <p id="history-transfer-status" role="status"></p>
       </header>
       <div id="history-items"></div>
     </section>
