@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MEDD 521 Practice</title>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   <script src="questions.js?v=4" defer></script>
-  <script src="quiz.js?v=4" defer></script>
+  <script src="quiz.js?v=5" defer></script>
 </head>
 <body>
   <main>
@@ -29,6 +29,7 @@
         <div class="actions">
           <button type="submit">Start quiz</button>
           <button type="button" class="quiet" id="resume" hidden>Resume quiz</button>
+          <button type="button" class="quiet" id="open-history">History</button>
           <button type="button" class="quiet" id="reset">Reset progress</button>
         </div>
       </form>
@@ -42,6 +43,24 @@
         <div id="items"></div>
         <button id="submit-quiz" type="submit">Submit answers</button>
       </form>
+    </section>
+    <section id="history" hidden>
+      <header class="card">
+        <div class="session-header">
+          <h2 id="history-title" tabindex="-1">Question history</h2>
+          <button type="button" class="quiet" id="history-back">Quiz setup</button>
+        </div>
+        <div class="history-filter">
+          <label for="history-filter">Last answer</label>
+          <select id="history-filter">
+            <option value="all">All answered</option>
+            <option value="correct">Correct</option>
+            <option value="incorrect">Incorrect</option>
+          </select>
+        </div>
+        <p id="history-count" aria-live="polite"></p>
+      </header>
+      <div id="history-items"></div>
     </section>
     <dialog id="reset-dialog">
       <form method="dialog">

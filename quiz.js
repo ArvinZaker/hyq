@@ -12,6 +12,7 @@ function initialState() {
     counts: Object.fromEntries(weeks.map(week => [week, Number(week) <= 48 ? 10 : 0])),
     lectures: {},
     progress: {},
+    historyFilter: 'all',
     session: null,
     view: 'setup',
     theme: null
@@ -132,9 +133,11 @@ function showView(view) {
   state.view = view;
   byId('setup').hidden = view !== 'setup';
   byId('session').hidden = view !== 'quiz';
+  byId('history').hidden = view !== 'history';
   byId('week-range').hidden = view !== 'setup';
   if (view === 'setup') renderSetup();
-  else renderQuiz();
+  else if (view === 'quiz') renderQuiz();
+  else renderHistory();
   save();
 }
 
@@ -241,6 +244,36 @@ function renderQuiz() {
   byId('submit-quiz').hidden = session.submitted;
 }
 
+function renderHistory() {
+  const filter = state.historyFilter;
+  byId('history-filter').value = filter;
+  const entries = Object.entries(state.progress)
+    .filter(([, record]) => filter === 'all' || record.correct === (filter === 'correct'))
+    .sort(([, a], [, b]) => (b.answeredAt ?? 0) - (a.answeredAt ?? 0));
+  const count = byId('history-count');
+  count.textContent = entries.length === 1 ? '1 question' : `${entries.length} questions`;
+  if (!entries.length) {
+    byId('history-items').replaceChildren(node('p', 'No questions match this filter.', 'card'));
+    return;
+  }
+  byId('history-items').replaceChildren(...entries.map(([id, record]) => {
+    const item = questions[id];
+    const card = node('details', null, 'card history-item');
+    const summary = node('summary');
+    const status = node('span', record.correct ? 'Correct' : 'Incorrect', record.correct ? 'right-text' : 'wrong-text');
+    summary.append(status, content('span', item.stem));
+    card.append(summary, node('p', `Week ${item.week} · ${item.lecture}`, 'week-tag'));
+    const answer = record.answer ?? (record.correct ? item.correct : undefined);
+    if (answer !== undefined) card.append(content('p', `**Your answer** · ${item.choices[answer]}`));
+    card.append(
+      content('p', `**Correct answer** · ${item.choices[item.correct]}`),
+      content('p', item.rationale),
+      node('p', item.source, 'week-tag')
+    );
+    return card;
+  }));
+}
+
 function openQuiz() {
   showView('quiz');
   byId('session-title').focus();
@@ -282,7 +315,7 @@ byId('quiz').addEventListener('submit', event => {
   const unanswered = session.ids.filter(id => session.answers[id] === undefined).length;
   if (unanswered && !window.confirm(`Submit with ${unanswered} unanswered?`)) return;
   for (const [id, answer] of Object.entries(session.answers)) {
-    state.progress[id] = { correct: answer === questions[id].correct };
+    state.progress[id] = { correct: answer === questions[id].correct, answer, answeredAt: Date.now() };
   }
   session.submitted = true;
   openQuiz();
@@ -293,6 +326,20 @@ byId('back').addEventListener('click', () => {
   byId('pool').focus();
 });
 byId('resume').addEventListener('click', openQuiz);
+byId('open-history').addEventListener('click', () => {
+  showView('history');
+  byId('history-title').focus();
+  window.scrollTo(0, 0);
+});
+byId('history-back').addEventListener('click', () => {
+  showView('setup');
+  byId('open-history').focus();
+});
+byId('history-filter').addEventListener('change', event => {
+  state.historyFilter = event.target.value;
+  renderHistory();
+  save();
+});
 
 const dialog = byId('reset-dialog');
 byId('reset').addEventListener('click', () => {
@@ -320,4 +367,4 @@ byId('theme').addEventListener('click', () => {
 });
 
 applyTheme();
-showView(state.view === 'quiz' && state.session ? 'quiz' : 'setup');
+showView(state.view === 'history' || (state.view === 'quiz' && state.session) ? state.view : 'setup');
