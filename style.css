@@ -61,21 +61,24 @@ button:hover { filter: brightness(.94); }
 select, input[type="number"] { background: var(--card); color: var(--ink); border: 1px solid var(--line); padding: .3rem .55rem; }
 #builder > label { display: block; margin-top: var(--space); font-weight: 600; }
 #pool { max-width: 100%; margin-top: .3rem; }
-#weeks { margin-top: var(--space); }
-.week-block { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: .75rem; align-items: start; padding: .7rem 0; border-top: 1px solid var(--line); }
+#weeks { margin: .85rem 0; }
+.week-block { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: .8rem; align-items: start; padding: .55rem 0; border-top: 1px solid var(--line); }
 .week-block:last-child { border-bottom: 1px solid var(--line); }
-.week-controls select { display: block; width: 100%; margin-top: .45rem; }
-.week-count { display: flex; align-items: center; justify-content: flex-end; gap: .55rem; }
-.week-count input { width: 4.4rem; }
-.availability { color: var(--muted); text-align: right; }
+.week-controls select { display: block; width: 100%; margin-top: .3rem; font-size: .86rem; }
+.week-count { display: flex; align-items: center; gap: .38rem; }
+.week-count input { width: 4rem; }
+.availability { color: var(--muted); white-space: nowrap; }
 .week-overview label { font-weight: 600; }
-.week-chart { display: flex; height: .48rem; border-radius: .3rem; overflow: clip; margin-top: .45rem; background: var(--line); }
+.week-chart { display: flex; height: .48rem; border-radius: .3rem; overflow: clip; margin-top: .3rem; background: var(--line); }
 .week-chart span { flex-basis: 0; }
-.chart-correct, .key-correct::before { background: var(--good); }
-.chart-incorrect, .key-incorrect::before { background: var(--bad); }
-.chart-unused, .key-unused::before { background: var(--line); }
-.chart-key { display: flex; flex-wrap: wrap; gap: .7rem; margin: .6rem 0 var(--space); font-size: .8rem; }
-.chart-key span::before { content: ''; display: inline-block; width: .55rem; height: .55rem; margin-right: .28rem; border-radius: .12rem; }
+.chart-correct { background: var(--good); }
+.chart-incorrect { background: var(--bad); }
+.chart-unused { background: var(--muted); }
+.week-breakdown { display: flex; flex-wrap: wrap; gap: .1rem .55rem; margin-top: .25rem; font-size: .75rem; line-height: 1.25; }
+.week-breakdown span { white-space: nowrap; }
+.percent-correct { color: var(--good); }
+.percent-incorrect { color: var(--bad); }
+.percent-unused { color: var(--muted); }
 .overall-accuracy { margin-top: var(--space); font-weight: 600; }
 fieldset { min-inline-size: 0; border: 0; padding: 0; margin: 0; }
 legend { padding: 0; font-weight: 650; margin-bottom: .6rem; }

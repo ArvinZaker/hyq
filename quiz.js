@@ -170,9 +170,13 @@ function renderSetup() {
     label.htmlFor = `count-${week}`;
     const chart = node('div', null, 'week-chart');
     chart.setAttribute('role', 'img');
-    const segments = ['correct', 'incorrect', 'unused'].map(status => node('span', null, `chart-${status}`));
+    const statuses = ['correct', 'incorrect', 'unused'];
+    const segments = statuses.map(status => node('span', null, `chart-${status}`));
+    const percentages = statuses.map(status => node('span', null, `percent-${status}`));
     chart.append(...segments);
-    overview.append(label, chart);
+    const breakdown = node('div', null, 'week-breakdown');
+    breakdown.append(...percentages);
+    overview.append(label, chart, breakdown);
     const controls = node('div', null, 'week-controls');
     const row = node('div', null, 'week-count');
     const availability = node('small', null, 'availability');
@@ -191,10 +195,13 @@ function renderSetup() {
       const right = results.filter(record => record.correct).length;
       const wrong = results.length - right;
       const unused = scope.length - results.length;
-      availability.textContent = `${available} available`;
+      availability.textContent = `/ ${available}`;
+      availability.setAttribute('aria-label', `${available} questions available`);
       chart.setAttribute('aria-label', `${right} correct, ${wrong} incorrect, ${unused} unused`);
       [right, wrong, unused].forEach((count, index) => {
         segments[index].style.flexGrow = count;
+        const percent = (100 * count / scope.length).toFixed(1).replace(/\.0$/, '');
+        percentages[index].textContent = `${percent}% ${statuses[index]}`;
       });
       input.max = available;
       input.value = Math.min(state.counts[week] ?? 10, available);
@@ -207,7 +214,7 @@ function renderSetup() {
       }
     });
     updateAvailability();
-    row.append(availability, input);
+    row.append(input, availability);
     controls.append(row);
     if (section.lectures) {
       const lecture = node('select');
