@@ -280,6 +280,31 @@ function shuffle(items) {
   return shuffled;
 }
 
+function sampleByLecture(items, count) {
+  const byLecture = new Map();
+  for (const item of items) {
+    if (!byLecture.has(item.lecture)) byLecture.set(item.lecture, []);
+    byLecture.get(item.lecture).push(item.id);
+  }
+  let groups = [...byLecture.values()].map(shuffle);
+  const selected = [];
+  while (groups.length && selected.length < count) {
+    for (const group of shuffle(groups)) {
+      selected.push(group.pop());
+      if (selected.length === count) break;
+    }
+    groups = groups.filter(group => group.length);
+  }
+  return selected;
+}
+
+function randomizedChoices(item) {
+  const indexes = item.choices.map((_, index) => index);
+  // Keep original letters where imported explanations may refer to those choices.
+  const positional = /\b[B-E]\b|\(A\)|\b(?:option|choice) A\b|(?:^|[.!?] )A (?=is|has|describes|lists|suggests|points|was|reverses|\()/;
+  return positional.test(item.rationale) ? indexes : shuffle(indexes);
+}
+
 function questionMarkButton(id, kind, onChange) {
   const isFlag = kind === 'flags';
   const marks = state[kind];
@@ -358,7 +383,10 @@ function renderQuestion(id, index, session) {
   card.append(tools);
   fieldset.append(legend);
   if (review) fieldset.append(node('p', item.lecture, 'week-tag'));
-  item.choices.forEach((choice, choiceIndex) => {
+  const order = session.choiceOrder?.[id] ?? item.choices.map((_, index) => index);
+  order.forEach((choiceIndex, position) => {
+    const choice = item.choices[choiceIndex];
+    const letter = String.fromCharCode(65 + position);
     const label = node('label', null, 'choice');
     const radio = node('input');
     radio.type = 'radio';
@@ -373,13 +401,13 @@ function renderQuestion(id, index, session) {
     });
     if (review && choiceIndex === item.correct) label.classList.add('correct');
     if (review && radio.checked && !correct) label.classList.add('incorrect');
-    label.append(radio, content('span', `${String.fromCharCode(65 + choiceIndex)}. ${choice}`));
+    label.append(radio, content('span', `${letter}. ${choice}`));
     const row = node('div', null, 'choice-row');
     row.append(label);
     if (!review) {
       const strike = node('button', '×', 'quiet strike-tool');
       strike.type = 'button';
-      strike.setAttribute('aria-label', `Cross out answer ${String.fromCharCode(65 + choiceIndex)}`);
+      strike.setAttribute('aria-label', `Cross out answer ${letter}`);
       strike.title = 'Cross out or restore this answer';
       function updateStrike() {
         row.classList.toggle('crossed', crossed);
@@ -410,7 +438,7 @@ function renderQuestion(id, index, session) {
     const feedback = node('div', null, 'feedback');
     const status = selected === undefined ? 'Unanswered' : correct ? 'Correct' : 'Incorrect';
     feedback.append(
-      node('h3', `${status} · Answer ${String.fromCharCode(65 + item.correct)}`),
+      node('h3', `${status} · Answer ${String.fromCharCode(65 + order.indexOf(item.correct))}`),
       content('p', item.rationale),
       node('p', item.source)
     );
@@ -612,7 +640,7 @@ byId('builder').addEventListener('submit', event => {
     week, Number(byId(`count-${week}`).value)
   ]));
   const ids = shuffle(weeks.flatMap(week =>
-    shuffle(eligible(week)).slice(0, counts[week]).map(item => item.id)));
+    sampleByLecture(eligible(week), counts[week])));
   if (!ids.length) {
     const error = byId('build-error');
     error.textContent = 'Choose at least one available question.';
@@ -622,7 +650,8 @@ byId('builder').addEventListener('submit', event => {
   if (state.session && !state.session.submitted &&
       !window.confirm('Replace your current quiz with a new one?')) return;
   state.counts = counts;
-  state.session = { ids, answers: {}, submitted: false };
+  const choiceOrder = Object.fromEntries(ids.map(id => [id, randomizedChoices(questions[id])]));
+  state.session = { ids, choiceOrder, answers: {}, submitted: false };
   byId('build-error').hidden = true;
   openQuiz();
 });
