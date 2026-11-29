@@ -2504,7 +2504,7 @@ const questionBank = {
         "lecture": "Atrial fibrillation and flutter, part 2"
       },
       {
-        "stem": "How is atrial flutter characterized in the part 2 summary?",
+        "stem": "A patient has a regular atrial rhythm close to 300 beats/min with persistent flutter waves. Which mechanism best explains this rhythm?",
         "choices": [
           "Disorganized atrial rhythm with no organized activity",
           "Organized atrial rhythm at 250–350 bpm due to a large re-entrant loop",
@@ -2516,6 +2516,314 @@ const questionBank = {
         "rationale": "The lecture describes flutter as an organized atrial rhythm of 250–350 bpm caused by a large re-entrant loop, with CTI-dependent and non-CTI-dependent forms.",
         "source": "Atrial Fibrillation and Flutter, Part 2, PDF p. 9.",
         "id": "48.05.10",
+        "lecture": "Atrial fibrillation and flutter, part 2"
+      },
+      {
+        "id": "48.add.01.01",
+        "stem": "A pacemaker focus at the AV junction takes over after sinus arrest. Why is its intrinsic rhythm usually slower than the preceding sinus rhythm?",
+        "choices": [
+          "It is triggered by skeletal-muscle potentials",
+          "It requires retrograde atrial activation before every discharge",
+          "It has a longer ventricular repolarization interval",
+          "Its spontaneous phase 4 depolarization reaches threshold less frequently"
+        ],
+        "correct": 3,
+        "rationale": "The sinus node normally dominates because it reaches threshold faster than subsidiary pacemakers.",
+        "source": "Cardiac Electrical System and Genesis of the ECG, PDF p. 10.",
+        "lecture": "Conduction system and ECG"
+      },
+      {
+        "id": "48.add.01.02",
+        "stem": "During mean ventricular depolarization, the electrical vector is directed toward a lead's positive pole. What deflection should that lead record?",
+        "choices": [
+          "Predominantly negative",
+          "Isoelectric regardless of magnitude",
+          "Biphasic with equal positive and negative amplitudes",
+          "Predominantly positive"
+        ],
+        "correct": 3,
+        "rationale": "A depolarization vector pointing toward the positive electrode produces a positive deflection.",
+        "source": "Cardiac Electrical System and Genesis of the ECG, PDF p. 11.",
+        "lecture": "Conduction system and ECG"
+      },
+      {
+        "id": "48.add.01.03",
+        "stem": "The ECG of a patient with intraventricular conduction delay shows a broad QRS. Which process is taking longer?",
+        "choices": [
+          "Depolarization of the ventricles",
+          "Repolarization of the ventricles",
+          "Conduction from atrium to His bundle before ventricular activation",
+          "Depolarization of the atria"
+        ],
+        "correct": 0,
+        "rationale": "QRS duration measures the time required to depolarize both ventricles.",
+        "source": "Cardiac Electrical System and Genesis of the ECG, PDF p. 13.",
+        "lecture": "Conduction system and ECG"
+      },
+      {
+        "id": "48.add.01.04",
+        "stem": "Which pair consists of one frontal-plane limb lead and one horizontal-plane precordial lead, in that order?",
+        "choices": [
+          "aVF and V4",
+          "Lead II and aVR",
+          "V1 and aVL",
+          "V2 and V6"
+        ],
+        "correct": 0,
+        "rationale": "aVF is an augmented limb lead and V4 is a precordial lead.",
+        "source": "Cardiac Electrical System and Genesis of the ECG, PDF pp. 16, 20.",
+        "lecture": "Conduction system and ECG"
+      },
+      {
+        "id": "48.add.02.01",
+        "stem": "A laboratory model shows that adenosine decreases cAMP in AV nodal cells. Which receptor coupling explains this finding?",
+        "choices": [
+          "Beta-1 receptor activation of Gs",
+          "Alpha-1 receptor activation of Gq",
+          "A2A receptor activation of Gs",
+          "A1 receptor activation of Gi"
+        ],
+        "correct": 3,
+        "rationale": "The AV nodal A1 receptor is Gi-coupled and inhibits adenylyl cyclase.",
+        "source": "Adenosine for AV Node-Dependent Paroxysmal SVT, PDF p. 1.",
+        "lecture": "Adenosine for SVT"
+      },
+      {
+        "id": "48.add.02.02",
+        "stem": "A patient develops warmth and facial redness immediately after an adenosine bolus. Which action explains the peripheral finding?",
+        "choices": [
+          "Alpha-1 receptor activation in skin vessels",
+          "A2A receptor-mediated vasodilation",
+          "A1 receptor-mediated systemic vasoconstriction",
+          "Beta-2 receptor blockade in skeletal muscle"
+        ],
+        "correct": 1,
+        "rationale": "Adenosine can cause peripheral vasodilation through A2A receptors.",
+        "source": "Adenosine for AV Node-Dependent Paroxysmal SVT, PDF p. 1.",
+        "lecture": "Adenosine for SVT"
+      },
+      {
+        "id": "48.add.02.03",
+        "stem": "A patient has active wheezing from bronchospasm while being evaluated for a narrow-complex tachycardia. Which finding specifically makes adenosine unsuitable in this case?",
+        "choices": [
+          "Active bronchospasm",
+          "A normal AV conduction interval before the episode",
+          "A history of a successfully ablated accessory pathway",
+          "Brief symptoms during a prior episode of tachycardia"
+        ],
+        "correct": 0,
+        "rationale": "Active bronchospasm is a contraindication to adenosine.",
+        "source": "Adenosine for AV Node-Dependent Paroxysmal SVT, PDF p. 2.",
+        "lecture": "Adenosine for SVT"
+      },
+      {
+        "id": "48.add.02.04",
+        "stem": "Two patients receive comparable adenosine boluses. One takes dipyridamole and develops a more pronounced effect. Which mechanism explains the difference?",
+        "choices": [
+          "Increased filtration of adenosine by the kidney",
+          "Competition at the adenosine receptor",
+          "Induction of hepatic adenosine metabolism",
+          "Reduced cellular uptake of adenosine"
+        ],
+        "correct": 3,
+        "rationale": "Dipyridamole inhibits nucleoside uptake, increasing the effect of adenosine.",
+        "source": "Adenosine for AV Node-Dependent Paroxysmal SVT, PDF pp. 1–2.",
+        "lecture": "Adenosine for SVT"
+      },
+      {
+        "id": "48.add.03.01",
+        "stem": "An ECG shows continuous regular flutter waves. The ventricular response alternates between 2:1 and 3:1 conduction. Which observation explains the irregular R–R intervals?",
+        "choices": [
+          "Ventricular ectopy initiates each atrial wave",
+          "The sinus node repeatedly accelerates and slows",
+          "The AV node conducts a variable fraction of atrial impulses",
+          "The atrial circuit changes direction after every QRS"
+        ],
+        "correct": 2,
+        "rationale": "A regular atrial flutter circuit can yield variable ventricular intervals when AV conduction ratios change.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 1, PDF pp. 20–22.",
+        "lecture": "Atrial fibrillation and flutter, part 1"
+      },
+      {
+        "id": "48.add.03.02",
+        "stem": "During mapping of typical atrial flutter, which anatomic segment is part of the right atrial re-entry circuit and can be targeted by ablation?",
+        "choices": [
+          "Left ventricular outflow tract",
+          "Interatrial septum at the fossa ovalis",
+          "Cavotricuspid isthmus",
+          "Left superior pulmonary vein ostium"
+        ],
+        "correct": 2,
+        "rationale": "Typical flutter is a right atrial macro-re-entrant rhythm that depends on the cavotricuspid isthmus.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 1, PDF pp. 18–19.",
+        "lecture": "Atrial fibrillation and flutter, part 1"
+      },
+      {
+        "id": "48.add.03.03",
+        "stem": "A patient with new AF also has weight loss, heat intolerance, and a fine tremor. Which reversible contributor is best supported by those findings?",
+        "choices": [
+          "Obstructive sleep apnea",
+          "Chronic alcohol withdrawal",
+          "Mitral stenosis",
+          "Thyrotoxicosis"
+        ],
+        "correct": 3,
+        "rationale": "Thyrotoxicosis can increase atrial irritability and accounts for the concurrent systemic symptoms.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 1, PDF pp. 25, 46.",
+        "lecture": "Atrial fibrillation and flutter, part 1"
+      },
+      {
+        "id": "48.add.03.04",
+        "stem": "In a patient with non-valvular AF, which structure is a common origin for thrombus that can embolize to the brain?",
+        "choices": [
+          "Right ventricular apex",
+          "Right atrial appendage",
+          "Left atrial appendage",
+          "Coronary sinus"
+        ],
+        "correct": 2,
+        "rationale": "Blood stasis in the left atrial appendage favours thrombus formation in AF.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 1, PDF p. 31.",
+        "lecture": "Atrial fibrillation and flutter, part 1"
+      },
+      {
+        "id": "48.add.03.05",
+        "stem": "After starting diltiazem, a patient remains in atrial fibrillation but the ventricular rate falls from 130 to 85 beats/min. What effect accounts for the improvement?",
+        "choices": [
+          "Blockade of fast sodium channels in the ventricular myocardium",
+          "Suppression of pulmonary-vein ectopy restoring sinus rhythm",
+          "Interruption of the cavotricuspid isthmus circuit",
+          "Slower AV nodal conduction"
+        ],
+        "correct": 3,
+        "rationale": "Diltiazem slows conduction through the AV node and can control ventricular rate during ongoing AF.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 1, PDF pp. 48–52.",
+        "lecture": "Atrial fibrillation and flutter, part 1"
+      },
+      {
+        "id": "48.add.03.06",
+        "stem": "A patient has AF episodes lasting two days. Each has ended spontaneously and sinus rhythm is documented between episodes. How is this pattern classified?",
+        "choices": [
+          "Paroxysmal AF",
+          "Long-standing persistent AF",
+          "Permanent AF",
+          "Persistent AF"
+        ],
+        "correct": 0,
+        "rationale": "Episodes that terminate spontaneously within seven days are paroxysmal.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 1, PDF p. 16.",
+        "lecture": "Atrial fibrillation and flutter, part 1"
+      },
+      {
+        "id": "48.add.04.01",
+        "stem": "A 61-year-old with diabetes briefly loses consciousness in the waiting room after taking insulin and skipping breakfast. He remains sweaty and confused after being helped to a chair. What bedside test best evaluates a readily reversible explanation?",
+        "choices": [
+          "Orthostatic blood pressure after prolonged standing",
+          "Dix–Hallpike manoeuvre",
+          "Capillary blood glucose",
+          "Carotid auscultation"
+        ],
+        "correct": 2,
+        "rationale": "Insulin use, missed food, diaphoresis and ongoing confusion warrant immediate assessment for hypoglycemia rather than assuming uncomplicated syncope.",
+        "source": "Clinical Decision Making: Approach to Syncope, PDF pp. 6, 14.",
+        "lecture": "Approach to syncope"
+      },
+      {
+        "id": "48.add.05.01",
+        "stem": "A patient's heart rate is controlled soon after AF is diagnosed. What decision still needs to be made separately from symptom management?",
+        "choices": [
+          "Whether controlled AV conduction proves sinus rhythm",
+          "Whether left ventricular function can be inferred from the pulse alone",
+          "Whether antiarrhythmic therapy has become mandatory",
+          "Whether thromboembolic risk warrants stroke prevention"
+        ],
+        "correct": 3,
+        "rationale": "Rate control and stroke prevention address separate goals.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 2, PDF p. 3.",
+        "lecture": "Atrial fibrillation and flutter, part 2"
+      },
+      {
+        "id": "48.add.05.02",
+        "stem": "Two adults have non-valvular AF and are younger than 65. Which added finding changes the stroke-prevention assessment under the Canadian CHADS-65 approach?",
+        "choices": [
+          "A remote uncomplicated ankle fracture",
+          "A family history of atrial flutter",
+          "A prior transient ischemic attack",
+          "An isolated episode of palpitations during exercise"
+        ],
+        "correct": 2,
+        "rationale": "Prior stroke or TIA is a CHADS-65 risk factor even when age is below 65.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 2, PDF p. 3.",
+        "lecture": "Atrial fibrillation and flutter, part 2"
+      },
+      {
+        "id": "48.add.05.03",
+        "stem": "An ECG still shows AF after bisoprolol. The ventricular rate is slower and the patient feels less breathless. Which treatment goal has been met?",
+        "choices": [
+          "Prevention of left atrial thrombus by rhythm treatment",
+          "Electrical cardioversion",
+          "Restoration of coordinated atrial contraction",
+          "Ventricular rate control"
+        ],
+        "correct": 3,
+        "rationale": "Rate control can relieve symptoms by slowing ventricular activation while AF continues.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 2, PDF pp. 3, 5.",
+        "lecture": "Atrial fibrillation and flutter, part 2"
+      },
+      {
+        "id": "48.add.05.04",
+        "stem": "An AF trial enrolls adults soon after diagnosis and compares an early rhythm-control strategy with usual care. Which interpretation respects the trial population?",
+        "choices": [
+          "The findings eliminate the need to assess stroke risk",
+          "The findings apply most directly to patients with recently diagnosed AF and similar risk profiles",
+          "The findings establish equal benefit in long-standing permanent AF",
+          "The findings compare ablation with anticoagulation as interchangeable treatments"
+        ],
+        "correct": 1,
+        "rationale": "EAST-AFNET studied recent-onset AF with cardiovascular risk factors, which limits direct generalization.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 2, PDF p. 6.",
+        "lecture": "Atrial fibrillation and flutter, part 2"
+      },
+      {
+        "id": "48.add.05.05",
+        "stem": "A patient asks how antiarrhythmic drug therapy and catheter ablation differ when both are offered to reduce symptomatic AF. What goal can both approaches share?",
+        "choices": [
+          "Replace stroke-risk assessment with symptom monitoring",
+          "Establish the diagnosis by measuring the baseline ventricular rate",
+          "Leave atrial rhythm unchanged while only slowing ventricular conduction",
+          "Reduce the frequency or burden of recurrent AF"
+        ],
+        "correct": 3,
+        "rationale": "Both drug-based rhythm control and ablation can aim to reduce AF recurrence or burden.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 2, PDF p. 7.",
+        "lecture": "Atrial fibrillation and flutter, part 2"
+      },
+      {
+        "id": "48.add.05.06",
+        "stem": "An older trial of rate versus rhythm control and a newer trial of early rhythm control enroll different AF populations and use different treatment strategies. What should you consider before applying both findings to the same patient?",
+        "choices": [
+          "AF duration, baseline risk, and differences in the rhythm-control strategies",
+          "Only whether both trials used random allocation",
+          "Only the number of patients enrolled",
+          "Whether the rhythm-control arm used any single drug in common"
+        ],
+        "correct": 0,
+        "rationale": "Differences in timing, population and treatment influence how directly the findings apply.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 2, PDF pp. 4, 6.",
+        "lecture": "Atrial fibrillation and flutter, part 2"
+      },
+      {
+        "id": "48.add.05.07",
+        "stem": "Which pair includes two class Ic antiarrhythmic drugs that may be considered for rhythm control in appropriately selected AF patients?",
+        "choices": [
+          "Metoprolol and bisoprolol",
+          "Diltiazem and verapamil",
+          "Flecainide and propafenone",
+          "Amiodarone and sotalol"
+        ],
+        "correct": 2,
+        "rationale": "Flecainide and propafenone are class Ic agents. The other pairs represent class III or rate-control agents.",
+        "source": "Atrial Fibrillation and Atrial Flutter, Part 2, PDF p. 7.",
         "lecture": "Atrial fibrillation and flutter, part 2"
       }
     ]
@@ -3329,7 +3637,8 @@ const questionBank = {
       "Stimulant Use Disorder (cocaine and methamphetamine)",
       "Cannabis and Mental Health",
       "Clinical Decision Making: Psychosis (case of JP)",
-      "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)",
+      "Risperidone for schizophrenia"
     ],
     "items": [
       {
@@ -3766,6 +4075,860 @@ const questionBank = {
         "rationale": "One delusion lasting ≥1 month with no other psychotic symptoms and preserved functioning is delusional disorder (slide 7). Schizophrenia needs two or more symptom domains.",
         "source": "Final Exam MCQ Compilation · Question 2",
         "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.01.01",
+        "stem": "A patient firmly believes a local broadcaster has been sending messages addressed only to him. Which feature makes this a delusion rather than a hallucination?",
+        "choices": [
+          "It is a fixed interpretation or belief rather than a sensory perception",
+          "It concerns an experience that occurred while awake",
+          "It is accompanied by fear",
+          "It refers to a real person or institution"
+        ],
+        "correct": 0,
+        "rationale": "A delusion is a belief. A hallucination is a perception without a corresponding external stimulus.",
+        "source": "Psychotic Disorders, PDF p. 6.",
+        "lecture": "Schizophrenia and Psychotic Disorders (psychosis overview)"
+      },
+      {
+        "id": "50.add.01.02",
+        "stem": "A patient has hallucinations and delusions that begin abruptly and resolve completely in 12 days. Substance and medical causes are excluded. Which disorder best fits the duration and recovery?",
+        "choices": [
+          "Delusional disorder",
+          "Schizophreniform disorder",
+          "Schizophrenia",
+          "Brief psychotic disorder"
+        ],
+        "correct": 3,
+        "rationale": "Brief psychotic disorder lasts at least one day and less than one month, with return to baseline.",
+        "source": "Psychotic Disorders, PDF p. 16.",
+        "lecture": "Schizophrenia and Psychotic Disorders (psychosis overview)"
+      },
+      {
+        "id": "50.add.01.03",
+        "stem": "A 64-year-old with no psychiatric history develops persecutory ideas and new focal weakness over a week. What feature most strongly shifts the differential toward a secondary cause?",
+        "choices": [
+          "Reduced trust in the examiner",
+          "The persecutory theme of the belief",
+          "Distress when discussing the belief",
+          "A new focal neurologic deficit"
+        ],
+        "correct": 3,
+        "rationale": "New focal neurologic signs and atypical age of onset warrant investigation for a medical or neurologic cause.",
+        "source": "Psychotic Disorders, PDF pp. 9–12.",
+        "lecture": "Schizophrenia and Psychotic Disorders (psychosis overview)"
+      },
+      {
+        "id": "50.add.02.01",
+        "stem": "A patient develops bilateral bradykinesia and rigidity after a dose increase of a dopamine antagonist. Blockade in which pathway explains this effect?",
+        "choices": [
+          "Mesolimbic",
+          "Tuberoinfundibular",
+          "Mesocortical",
+          "Nigrostriatal"
+        ],
+        "correct": 3,
+        "rationale": "Nigrostriatal D2 blockade can cause drug-induced parkinsonism.",
+        "source": "Pharmacology of Antipsychotics, PDF pp. 6, 46.",
+        "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
+      },
+      {
+        "id": "50.add.02.02",
+        "stem": "After starting an antipsychotic with alpha-1 antagonist activity, a patient becomes dizzy when getting out of bed. Which effect most directly explains this?",
+        "choices": [
+          "Reduced insulin release after a meal",
+          "Increased dopamine signalling in the pituitary",
+          "Reduced reflex peripheral vasoconstriction on standing",
+          "Increased cardiac sympathetic response on standing"
+        ],
+        "correct": 2,
+        "rationale": "Alpha-1 blockade can impair the vascular response to standing and cause orthostatic hypotension.",
+        "source": "Pharmacology of Antipsychotics, PDF p. 10.",
+        "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
+      },
+      {
+        "id": "50.add.02.03",
+        "stem": "Months after starting an antipsychotic, a patient develops repetitive lip pursing and chewing movements. Which adverse effect best fits the pattern and timing?",
+        "choices": [
+          "Drug-induced parkinsonism",
+          "Acute dystonia",
+          "Tardive dyskinesia",
+          "Akathisia"
+        ],
+        "correct": 2,
+        "rationale": "Delayed-onset stereotyped orofacial movements are characteristic of tardive dyskinesia.",
+        "source": "Pharmacology of Antipsychotics, PDF p. 49.",
+        "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
+      },
+      {
+        "id": "50.add.02.04",
+        "stem": "What information is most important before concluding that two antipsychotic trials have established treatment resistance?",
+        "choices": [
+          "One agent was taken in hospital and the other was started as an outpatient",
+          "Both trials had adequate exposure and duration with adherence assessed",
+          "The patient experienced at least one dose-related adverse effect",
+          "Both agents were taken on the same schedule, regardless of dose"
+        ],
+        "correct": 1,
+        "rationale": "Inadequate dose, duration or adherence can mimic treatment resistance.",
+        "source": "Pharmacology of Antipsychotics, PDF pp. 25–27, 36.",
+        "lecture": "Antipsychotic Pharmacology and Treatment of Schizophrenia"
+      },
+      {
+        "id": "50.add.03.01",
+        "stem": "Two people hear the same unexplained noise. One feels frightened and checks the locks repeatedly. The other shrugs and goes to sleep. What most directly explains the different reactions in a CBT formulation?",
+        "choices": [
+          "Their emotional reactions establish which interpretation is true",
+          "They experienced different external stimuli",
+          "They interpreted the same event differently",
+          "The number of times they checked determines what they initially believed"
+        ],
+        "correct": 2,
+        "rationale": "In CBT the appraisal of an event helps shape the emotional and behavioural response.",
+        "source": "Cognitive Behaviour Therapy for Psychosis, PDF pp. 8, 23.",
+        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
+      },
+      {
+        "id": "50.add.03.02",
+        "stem": "A patient says a neighbour's parked car proves she is being watched. Which response best demonstrates collaborative empiricism?",
+        "choices": [
+          "State that the belief is false and ask the patient to accept it",
+          "Confirm the surveillance to avoid straining the relationship",
+          "Ask the patient to stop discussing the belief during sessions",
+          "Agree together on observable evidence that would support or weaken the belief"
+        ],
+        "correct": 3,
+        "rationale": "Collaborative empiricism uses jointly agreed observations to test interpretations without coercion.",
+        "source": "Cognitive Behaviour Therapy for Psychosis, PDF p. 18.",
+        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
+      },
+      {
+        "id": "50.add.03.03",
+        "stem": "A patient is ashamed of hearing voices and fears that this makes her uniquely dangerous. What is the purpose of normalizing the experience in CBT-p?",
+        "choices": [
+          "Encourage ignoring all changes in the voices",
+          "Reduce shame and make it easier to discuss the experience and its impact",
+          "Conclude that the patient has no need for further assessment",
+          "Establish the voices' external origin"
+        ],
+        "correct": 1,
+        "rationale": "Normalizing can reduce stigma and make collaborative assessment easier while still recognizing distress.",
+        "source": "Cognitive Behaviour Therapy for Psychosis, PDF pp. 19–20.",
+        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
+      },
+      {
+        "id": "50.add.03.04",
+        "stem": "A patient's avoidance reduces anxiety briefly but limits opportunities to find out whether feared outcomes occur. In a 5P formulation, what role does the avoidance play?",
+        "choices": [
+          "Protective factor",
+          "Perpetuating factor",
+          "Predisposing factor",
+          "Precipitating factor"
+        ],
+        "correct": 1,
+        "rationale": "A maintaining behaviour that continues to reinforce fear is a perpetuating factor.",
+        "source": "Cognitive Behaviour Therapy for Psychosis, PDF pp. 21, 24.",
+        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
+      },
+      {
+        "id": "50.add.03.05",
+        "stem": "A patient concludes, “The cashier looked away, so she knows my private thoughts.” Which intervention most directly targets the appraisal?",
+        "choices": [
+          "Increase activity scheduling without examining the interpretation",
+          "Teach relaxation and postpone any discussion of the thought",
+          "Generate other plausible reasons for the cashier looking away",
+          "Record only the time of day when the thought occurred"
+        ],
+        "correct": 2,
+        "rationale": "Generating alternatives addresses the inference directly. Relaxation and activity can address other parts of the formulation.",
+        "source": "Cognitive Behaviour Therapy for Psychosis, PDF p. 25.",
+        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
+      },
+      {
+        "id": "50.add.03.06",
+        "stem": "A patient who recently recovered recognizes insomnia and social withdrawal as early changes before past episodes. Which intervention uses that information most directly?",
+        "choices": [
+          "Create a relapse plan with warning signs and agreed steps to take",
+          "Use a symptom score once and wait for deterioration",
+          "Increase exposure to feared situations before each session",
+          "Develop a list of unrelated positive memories"
+        ],
+        "correct": 0,
+        "rationale": "Relapse planning links individual warning signs to practical responses and supports.",
+        "source": "Cognitive Behaviour Therapy for Psychosis, PDF p. 27.",
+        "lecture": "Cognitive Behavioural Therapy for Psychosis (CBT-p)"
+      },
+      {
+        "id": "50.add.04.01",
+        "stem": "A teen reports deliberately injuring herself to reduce distress and says she had no intent to die. Which distinction determines whether the episode is classified as non-suicidal self-injury?",
+        "choices": [
+          "Whether the distress was interpersonal or academic",
+          "Whether this was the first episode",
+          "Whether there was intent to die during the episode",
+          "Whether family members learned about it"
+        ],
+        "correct": 2,
+        "rationale": "Classification depends on intent in the episode. Non-suicidal self-injury still merits an assessment of current safety and needs.",
+        "source": "Suicide and Self-Harm, PDF p. 1.",
+        "lecture": "Suicide and Self-Harm"
+      },
+      {
+        "id": "50.add.04.02",
+        "stem": "A young person says an episode of self-injury briefly reduced an overwhelming feeling. What does this observation explain?",
+        "choices": [
+          "Relief indicates there was no underlying distress",
+          "Relief makes functional assessment irrelevant",
+          "Relief establishes that future risk is low",
+          "Relief can reinforce a coping behaviour even when the behaviour causes harm"
+        ],
+        "correct": 3,
+        "rationale": "Understanding the short-term function of self-injury can help identify safer alternatives that meet the same need.",
+        "source": "Suicide and Self-Harm, PDF p. 2.",
+        "lecture": "Suicide and Self-Harm"
+      },
+      {
+        "id": "50.add.04.03",
+        "stem": "A parent asks how to start a conversation after learning that their child has self-injured. Which response is most constructive?",
+        "choices": [
+          "Wait for the child to bring it up without offering support",
+          "Acknowledge the distress, ask what the behaviour does for them, and explore safer supports",
+          "Ask for a promise that it will never happen again, then end the discussion",
+          "Focus on whether the child broke a household rule"
+        ],
+        "correct": 1,
+        "rationale": "A calm, nonjudgmental discussion can identify distress and function while maintaining connection.",
+        "source": "Suicide and Self-Harm, PDF p. 2.",
+        "lecture": "Suicide and Self-Harm"
+      },
+      {
+        "id": "50.add.04.04",
+        "stem": "Two patients disclose recent suicidal thoughts. One reports escalating intent and little available support. The other reports brief thoughts that have resolved and can identify trusted supports. Why should the immediate care plans differ?",
+        "choices": [
+          "The number of prior visits determines the urgency independently of current findings",
+          "A resolved thought removes the need to assess either patient's circumstances",
+          "Current intent, context and supports inform individualized assessment and intervention",
+          "The disclosure alone determines the same disposition for both people"
+        ],
+        "correct": 2,
+        "rationale": "Assessment considers current drivers, immediacy, coping and support, so planning cannot rely on a single yes-or-no item.",
+        "source": "Suicide and Self-Harm, PDF pp. 2–3.",
+        "lecture": "Suicide and Self-Harm"
+      },
+      {
+        "id": "50.add.04.05",
+        "stem": "A patient with recent suicidal thoughts cannot identify anyone to call if distress recurs after discharge. Which part of safety planning most directly addresses this gap?",
+        "choices": [
+          "Identify specific people and services the patient can reach and how to contact them",
+          "Delay discussion of supports until the next scheduled appointment",
+          "Ask for a fixed written promise to remain safe",
+          "Give the patient a diagnostic label to explain the episode"
+        ],
+        "correct": 0,
+        "rationale": "A practical safety plan specifies contacts and actions for worsening distress.",
+        "source": "Suicide and Self-Harm, PDF p. 3.",
+        "lecture": "Suicide and Self-Harm"
+      },
+      {
+        "id": "50.add.04.06",
+        "stem": "A clinician just finished a suicide risk assessment. Which entry is most informative for a colleague taking over care?",
+        "choices": [
+          "A description of demeanour without the patient's report or plan",
+          "A list of past diagnoses followed by a numerical score alone",
+          "Current thoughts and intent, relevant stressors and supports, assessment rationale and agreed next steps",
+          "“Low risk” with no supporting detail"
+        ],
+        "correct": 2,
+        "rationale": "Document the clinical reasoning and actionable plan so the next clinician can reassess and follow through.",
+        "source": "Suicide and Self-Harm, PDF p. 3.",
+        "lecture": "Suicide and Self-Harm"
+      },
+      {
+        "id": "50.add.05.01",
+        "stem": "Cocaine and methamphetamine both increase extracellular monoamines, but through different primary actions. Which pairing is most accurate?",
+        "choices": [
+          "Cocaine increases vesicular storage; methamphetamine blocks release",
+          "Cocaine selectively increases acetylcholine; methamphetamine inhibits dopamine synthesis",
+          "Cocaine blocks adrenergic receptors; methamphetamine activates opioid receptors",
+          "Cocaine inhibits reuptake; methamphetamine also promotes release"
+        ],
+        "correct": 3,
+        "rationale": "Cocaine blocks monoamine transporters. Methamphetamine promotes presynaptic monoamine release in addition to altering transporter function.",
+        "source": "Stimulant Use and Stimulant Use Disorders, PDF p. 21.",
+        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
+      },
+      {
+        "id": "50.add.05.02",
+        "stem": "A person who uses stimulants but does not knowingly use opioids asks why their care team offered naloxone. Which rationale is best?",
+        "choices": [
+          "Naloxone prevents hyperthermia from methamphetamine",
+          "Unregulated stimulants may contain opioids, and naloxone reverses the opioid component of an overdose",
+          "Naloxone lowers the risk of stimulant withdrawal",
+          "Naloxone reverses severe hypertension caused by cocaine"
+        ],
+        "correct": 1,
+        "rationale": "Unexpected opioid exposure can occur, so naloxone remains relevant even when the intended substance is a stimulant.",
+        "source": "Stimulant Use and Stimulant Use Disorders, PDF pp. 16, 35.",
+        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
+      },
+      {
+        "id": "50.add.05.03",
+        "stem": "A 28-year-old develops central chest pressure and new ST-segment elevation shortly after using cocaine. Which complication should be investigated even though the patient is young?",
+        "choices": [
+          "Acute myocardial infarction",
+          "Stimulant withdrawal",
+          "Panic disorder without myocardial injury",
+          "Isolated skeletal muscle breakdown"
+        ],
+        "correct": 0,
+        "rationale": "Myocardial infarction is a recognized cardiovascular complication of stimulant use. Ischemic symptoms and ECG changes require urgent evaluation.",
+        "source": "Stimulant Use and Stimulant Use Disorders, PDF p. 22.",
+        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
+      },
+      {
+        "id": "50.add.05.04",
+        "stem": "After stopping prolonged stimulant use, a previously sleepless patient becomes fatigued, sleeps much of the day and feels dysphoric. Which explanation fits the timing and pattern?",
+        "choices": [
+          "Anticholinergic toxicity",
+          "Ongoing sympathomimetic intoxication",
+          "Stimulant withdrawal",
+          "Serotonin syndrome"
+        ],
+        "correct": 2,
+        "rationale": "Fatigue, increased sleep and dysphoria can occur after cessation, contrasting with stimulant intoxication.",
+        "source": "Stimulant Use and Stimulant Use Disorders, PDF pp. 26–27.",
+        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
+      },
+      {
+        "id": "50.add.05.05",
+        "stem": "A clinic provides vouchers when patients meet agreed treatment goals verified at visits. Which psychosocial intervention is this?",
+        "choices": [
+          "Contingency management",
+          "Cognitive restructuring",
+          "Peer support",
+          "Motivational interviewing"
+        ],
+        "correct": 0,
+        "rationale": "Contingency management uses positive reinforcement contingent on a specified behaviour.",
+        "source": "Stimulant Use and Stimulant Use Disorders, PDF pp. 29, 31.",
+        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
+      },
+      {
+        "id": "50.add.05.06",
+        "stem": "A patient repeatedly uses cocaine after feeling overwhelmed at work. Which intervention best illustrates a CBT approach to this pattern?",
+        "choices": [
+          "Assign treatment according to the patient's most recent toxicology result",
+          "Explore reasons for change without practising any alternative skills",
+          "Give a tangible reward immediately after a verified target behaviour",
+          "Identify the trigger, examine thoughts before use, and rehearse an alternative response"
+        ],
+        "correct": 3,
+        "rationale": "CBT links cues, thoughts and behaviours, then develops alternative coping responses.",
+        "source": "Stimulant Use and Stimulant Use Disorders, PDF p. 32.",
+        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
+      },
+      {
+        "id": "50.add.05.07",
+        "stem": "A patient is not ready to stop stimulant use but wants fewer harms. What is the most appropriate way to start?",
+        "choices": [
+          "Recommend a treatment plan without discussing feasibility or preferences",
+          "Make access to care conditional on abstinence",
+          "Postpone all discussion until withdrawal begins",
+          "Ask about the patient's goals and agree on practical risk-reduction measures"
+        ],
+        "correct": 3,
+        "rationale": "Harm reduction can begin alongside ongoing use by aligning measures with the patient's goals.",
+        "source": "Stimulant Use and Stimulant Use Disorders, PDF pp. 34–35.",
+        "lecture": "Stimulant Use Disorder (cocaine and methamphetamine)"
+      },
+      {
+        "id": "50.add.06.01",
+        "stem": "Two cannabis products have very different THC and CBD concentrations. Which statement helps explain why they can produce different psychoactive effects?",
+        "choices": [
+          "The degree of intoxication depends on CBD alone",
+          "THC is the primary intoxicating cannabinoid; CBD does not produce the same intoxication",
+          "CBD is the primary intoxicating cannabinoid regardless of THC content",
+          "THC and CBD produce equivalent intoxication at the same dose"
+        ],
+        "correct": 1,
+        "rationale": "THC is principally responsible for the typical cannabis high. CBD has a different pharmacologic profile.",
+        "source": "Cannabis and Mental Health, PDF pp. 9–12.",
+        "lecture": "Cannabis and Mental Health"
+      },
+      {
+        "id": "50.add.06.02",
+        "stem": "A patient consumes an oral cannabis product, feels little initially, takes another serving and becomes markedly intoxicated later. Which property makes this sequence more likely with oral than inhaled cannabis?",
+        "choices": [
+          "Food changes the product's THC into CBD",
+          "Delayed onset makes redosing possible before the first dose peaks",
+          "A shorter duration means repeated doses cannot overlap",
+          "Oral cannabis has an immediate peak that fades before inhaled cannabis peaks"
+        ],
+        "correct": 1,
+        "rationale": "Oral products generally take longer to produce noticeable effects, so early repeat dosing can compound intoxication.",
+        "source": "Cannabis and Mental Health, PDF pp. 7, 29.",
+        "lecture": "Cannabis and Mental Health"
+      },
+      {
+        "id": "50.add.06.03",
+        "stem": "During acute cannabis intoxication, a patient can recall childhood events but cannot reliably hold a new sequence of instructions in mind. Which cognitive function is chiefly affected in this example?",
+        "choices": [
+          "Working memory",
+          "Recognition of familiar faces",
+          "Remote autobiographical memory",
+          "Long-term semantic knowledge"
+        ],
+        "correct": 0,
+        "rationale": "Holding and manipulating recently received information relies on working memory, which can be impaired during intoxication.",
+        "source": "Cannabis and Mental Health, PDF pp. 29–30.",
+        "lecture": "Cannabis and Mental Health"
+      },
+      {
+        "id": "50.add.06.04",
+        "stem": "After stopping heavy daily cannabis use, a patient develops irritability and difficulty sleeping. Why does this pattern matter when assessing cannabis use disorder?",
+        "choices": [
+          "It establishes severe cannabis use disorder by itself",
+          "Withdrawal is one possible diagnostic feature when it follows reduction or cessation",
+          "It distinguishes cannabis use disorder from every other substance use disorder",
+          "It confirms acute intoxication rather than cessation"
+        ],
+        "correct": 1,
+        "rationale": "Withdrawal can contribute to the diagnostic assessment, but diagnosis and severity depend on the full pattern of criteria.",
+        "source": "Cannabis and Mental Health, PDF pp. 31–32.",
+        "lecture": "Cannabis and Mental Health"
+      },
+      {
+        "id": "50.add.06.05",
+        "stem": "An observational study links frequent cannabis use with later psychosis. Why would measuring pre-existing psychotic symptoms improve the analysis?",
+        "choices": [
+          "Adjustment for symptoms establishes causation even if other confounding remains",
+          "Early symptoms can only develop after cannabis use",
+          "Early symptoms may influence cannabis use and also predict later psychosis",
+          "Measuring early symptoms randomizes exposure"
+        ],
+        "correct": 2,
+        "rationale": "Pre-existing symptoms can contribute to reverse causation or confounding, and observational association alone does not establish causality.",
+        "source": "Cannabis and Mental Health, PDF pp. 43–54.",
+        "lecture": "Cannabis and Mental Health"
+      },
+      {
+        "id": "50.add.06.06",
+        "stem": "A patient wants to reduce cannabis-related risks but plans to continue using it. Which change most directly reduces exposure to high levels of THC?",
+        "choices": [
+          "Alternate high-potency products without reducing overall exposure",
+          "Switch to concentrates while keeping the same frequency",
+          "Increase potency and rely on personal tolerance",
+          "Choose lower-THC products and avoid frequent use"
+        ],
+        "correct": 3,
+        "rationale": "Lower potency and less frequent use are among the lower-risk use principles.",
+        "source": "Cannabis and Mental Health, PDF p. 55.",
+        "lecture": "Cannabis and Mental Health"
+      },
+      {
+        "id": "50.add.06.07",
+        "stem": "A patient asks whether a positive trial for one standardized cannabinoid formulation proves an over-the-counter cannabis oil will work for a different condition. What is the main limitation?",
+        "choices": [
+          "A positive placebo comparison can be applied to any indication",
+          "All cannabinoids have identical effects when labelled natural",
+          "The formulation, dose, population and outcome differ from those tested",
+          "Product composition matters for adverse effects but never for efficacy"
+        ],
+        "correct": 2,
+        "rationale": "Evidence for one formulation and indication cannot be directly transferred to a different product and clinical use.",
+        "source": "Cannabis and Mental Health, PDF pp. 60–62.",
+        "lecture": "Cannabis and Mental Health"
+      },
+      {
+        "id": "50.add.07.01",
+        "stem": "A patient with recent-onset psychosis is tachycardic, sweating and has dilated pupils. A friend reports recent stimulant use. Which working hypothesis best integrates the mental and physical findings?",
+        "choices": [
+          "Stimulant-associated psychosis or intoxication",
+          "Depression with psychotic features in the absence of a mood syndrome",
+          "Delusional disorder with unrelated negative symptoms",
+          "A chronic psychotic disorder established by one encounter"
+        ],
+        "correct": 0,
+        "rationale": "The autonomic findings are compatible with stimulant exposure. History and serial examination help clarify whether psychosis is substance-induced.",
+        "source": "Clinical Decision Making: Approach to Psychosis, PDF pp. 10–15.",
+        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
+      },
+      {
+        "id": "50.add.07.02",
+        "stem": "A patient with persecutory beliefs has used stimulants for years. What collateral information best distinguishes a substance-induced episode from a primary psychotic disorder?",
+        "choices": [
+          "Whether symptoms preceded stimulant exposure or continued during sustained abstinence",
+          "Whether relatives consider the beliefs strange",
+          "Whether the patient obtained the stimulant from a familiar source",
+          "Whether the patient remembers the stimulant's brand name"
+        ],
+        "correct": 0,
+        "rationale": "The temporal relationship of psychosis to exposure and abstinence is more informative than exposure alone.",
+        "source": "Clinical Decision Making: Approach to Psychosis, PDF pp. 14–18, 31.",
+        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
+      },
+      {
+        "id": "50.add.07.03",
+        "stem": "A patient answers a question about sleep by jumping between only loosely connected topics and never returns to the original question. Which mental-status domain is chiefly abnormal?",
+        "choices": [
+          "Orientation",
+          "Thought content",
+          "Perception",
+          "Thought process"
+        ],
+        "correct": 3,
+        "rationale": "Thought process describes the organization and flow of ideas. Content concerns the ideas themselves.",
+        "source": "Clinical Decision Making: Approach to Psychosis, PDF pp. 21–22.",
+        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
+      },
+      {
+        "id": "50.add.07.04",
+        "stem": "A patient says, “I know the news anchor is broadcasting secret warnings meant only for me,” while speaking in coherent sentences. Which feature is abnormal?",
+        "choices": [
+          "Level of consciousness",
+          "Language comprehension",
+          "Thought content",
+          "Thought process"
+        ],
+        "correct": 2,
+        "rationale": "The belief is referential thought content. Coherent speech can coexist with an abnormal belief.",
+        "source": "Clinical Decision Making: Approach to Psychosis, PDF pp. 21–22.",
+        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
+      },
+      {
+        "id": "50.add.07.05",
+        "stem": "A patient who is fully oriented reports hearing a running commentary when no one is speaking. Which part of the mental-status examination captures this finding?",
+        "choices": [
+          "Insight",
+          "Perception",
+          "Psychomotor activity",
+          "Thought form"
+        ],
+        "correct": 1,
+        "rationale": "The report describes an auditory hallucination, which belongs under perception.",
+        "source": "Clinical Decision Making: Approach to Psychosis, PDF pp. 22, 25.",
+        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
+      },
+      {
+        "id": "50.add.07.06",
+        "stem": "A patient develops new paranoia after a collision. Imaging shows an acute injury, and collateral history also raises the possibility of recent stimulant use. How should the injury be incorporated in the problem representation?",
+        "choices": [
+          "Assume it proves that trauma directly caused the psychosis",
+          "Include it among clinically relevant findings while keeping the cause of psychosis open",
+          "Omit it once recent use is reported",
+          "Treat it as proof of a primary psychotic disorder"
+        ],
+        "correct": 1,
+        "rationale": "A problem representation summarizes salient findings and timing without converting a working hypothesis into a diagnosis.",
+        "source": "Clinical Decision Making: Approach to Psychosis, PDF pp. 26–28.",
+        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
+      },
+      {
+        "id": "50.add.07.07",
+        "stem": "The working hypothesis is stimulant-induced psychosis, but collateral history documents similar episodes well before stimulant use began. How should this information be used?",
+        "choices": [
+          "Ignore it because the current urine drug screen is positive",
+          "Treat it as evidence against the working hypothesis and reconsider primary causes",
+          "Count it as evidence that stimulant use caused all prior episodes",
+          "Assume it rules out the need to assess medical causes"
+        ],
+        "correct": 1,
+        "rationale": "Hypothesis testing weighs findings that conflict with an initial diagnosis as well as those that support it.",
+        "source": "Clinical Decision Making: Approach to Psychosis, PDF pp. 30–31.",
+        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
+      },
+      {
+        "id": "50.add.07.08",
+        "stem": "A patient with new psychosis appears frightened, is threatening a roommate and demands to leave. What should be prioritized before settling the specific psychiatric diagnosis?",
+        "choices": [
+          "Definitive diagnosis based on symptom duration",
+          "A detailed lifetime treatment history before any intervention",
+          "A final determination of the patient's long-term prognosis",
+          "Immediate assessment of risk and safety for the patient and others"
+        ],
+        "correct": 3,
+        "rationale": "Immediate risk can require action even while the cause of psychosis remains uncertain.",
+        "source": "Clinical Decision Making: Approach to Psychosis, PDF pp. 32, 48.",
+        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
+      },
+      {
+        "id": "50.add.07.09",
+        "stem": "A patient has repeatedly tried to reduce stimulant use, spends substantial time obtaining it, and continues despite missed work. Which feature supports a substance use disorder beyond the fact of exposure?",
+        "choices": [
+          "The patient can identify the substance by name",
+          "A positive urine result in the absence of functional information",
+          "Use occurring in the evening rather than the morning",
+          "Impaired control and persistent use despite functional consequences"
+        ],
+        "correct": 3,
+        "rationale": "Repeated unsuccessful efforts to reduce use and continued use despite impairment are clinically informative features.",
+        "source": "Clinical Decision Making: Approach to Psychosis, PDF pp. 45–47.",
+        "lecture": "Clinical Decision Making: Psychosis (case of JP)"
+      },
+      {
+        "id": "50.add.08.01",
+        "stem": "A patient with new hallucinations also has fluctuating consciousness and a new seizure. What should the differential include before assigning a primary psychiatric diagnosis?",
+        "choices": [
+          "Neurologic, metabolic and other medical causes of psychosis",
+          "Only disorders with a chronic psychotic component",
+          "Only personality disorders involving unusual beliefs",
+          "Only mood disorders with psychotic features"
+        ],
+        "correct": 0,
+        "rationale": "The combination of seizures and altered consciousness warrants consideration of medical and neurologic causes.",
+        "source": "Case Wrap-Up: Psychosis, PDF p. 5.",
+        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.08.02",
+        "stem": "An adult has delusions, hallucinations and significant functional decline, with continuous signs of illness for four months. Medical, substance and mood explanations are excluded. Which diagnosis best fits this duration?",
+        "choices": [
+          "Schizophrenia",
+          "Delusional disorder",
+          "Schizophreniform disorder",
+          "Brief psychotic disorder"
+        ],
+        "correct": 2,
+        "rationale": "Schizophreniform disorder spans one to less than six months when other diagnostic requirements are met.",
+        "source": "Case Wrap-Up: Psychosis, PDF pp. 6–7.",
+        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.08.03",
+        "stem": "A patient has had chronic schizophrenia with several admissions. A trainee argues that any patient with an isolated hallucination should receive the same diagnosis. What is the main flaw?",
+        "choices": [
+          "Functional change alone establishes schizophrenia",
+          "Schizophrenia requires that symptoms be exclusively visual",
+          "An isolated symptom does not establish the required pattern, duration and exclusions",
+          "Hallucinations occur only with substance intoxication"
+        ],
+        "correct": 2,
+        "rationale": "Diagnosis requires a constellation of symptoms and the proper course and exclusions.",
+        "source": "Case Wrap-Up: Psychosis, PDF pp. 6–8.",
+        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.08.04",
+        "stem": "A person develops hallucinations and behavioural changes shortly after starting high-dose corticosteroids. What should be considered during the initial differential?",
+        "choices": [
+          "A diagnosis of factitious disorder based on timing",
+          "Schizophrenia established by any medication exposure",
+          "Delusional disorder diagnosed from one encounter",
+          "Medication-induced psychosis"
+        ],
+        "correct": 3,
+        "rationale": "Corticosteroids are among medications that can precipitate psychiatric symptoms, so the timing merits assessment.",
+        "source": "Case Wrap-Up: Psychosis, PDF p. 9.",
+        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.08.05",
+        "stem": "A distressed patient with psychosis is pacing but remains redirectable. Which first interaction best supports safe assessment?",
+        "choices": [
+          "Postpone risk assessment until a definitive diagnosis is available",
+          "Speak calmly, allow space, and assess immediate safety and medical contributors",
+          "Have several staff approach and question the patient simultaneously",
+          "Challenge each belief before asking about current distress"
+        ],
+        "correct": 1,
+        "rationale": "De-escalation and assessment of safety and medical contributors come before settling the diagnosis.",
+        "source": "Case Wrap-Up: Psychosis, PDF p. 10.",
+        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.08.06",
+        "stem": "A patient recovering from psychosis asks why the team is arranging practical and psychosocial support after medication helped their hallucinations. What is the best explanation?",
+        "choices": [
+          "Psychosocial support is used only to confirm diagnosis",
+          "Practical support has value only when medication is discontinued",
+          "Recovery includes functioning and relapse prevention as well as symptom control",
+          "Once hallucinations improve, no intervention can affect functioning"
+        ],
+        "correct": 2,
+        "rationale": "Treatment can address education, coping, functioning and rehabilitation in addition to positive symptoms.",
+        "source": "Case Wrap-Up: Psychosis, PDF pp. 11–12.",
+        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.08.07",
+        "stem": "A patient asks why a medicine that reduces positive psychotic symptoms can also cause stiffness. Which explanation best links the two effects?",
+        "choices": [
+          "Motor symptoms prove that the drug has not reached the brain",
+          "The drug acts only on the motor cortex",
+          "The drug's antipsychotic effect requires motor symptoms to occur",
+          "Dopamine blockade acts in more than one pathway"
+        ],
+        "correct": 3,
+        "rationale": "Dopamine-related benefits and motor adverse effects reflect effects in distinct pathways.",
+        "source": "Case Wrap-Up: Psychosis, PDF pp. 13, 15.",
+        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.08.08",
+        "stem": "A patient continues to have intrusive voices despite optimized medication and asks for another way to reduce how distressing they are. Which intervention can directly address appraisals and coping with the voices?",
+        "choices": [
+          "Interpersonal therapy focused principally on role transitions",
+          "Behavioral activation targeting inactivity alone",
+          "Cognitive behavioural therapy for psychosis",
+          "Exposure and response prevention focused on compulsions"
+        ],
+        "correct": 2,
+        "rationale": "CBT for psychosis can help examine beliefs about voices and develop coping strategies when symptoms persist.",
+        "source": "Case Wrap-Up: Psychosis, PDF p. 14.",
+        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.08.09",
+        "stem": "A patient starting a second-generation antipsychotic asks what non-neurologic parameters are worth following over time. Which set is most relevant to metabolic adverse effects?",
+        "choices": [
+          "Visual acuity, colour perception and hearing thresholds",
+          "Coagulation time, blood group and platelet aggregation",
+          "Spirometry, oxygen saturation and exercise peak flow",
+          "Weight, glycemic measures and lipid profile"
+        ],
+        "correct": 3,
+        "rationale": "Weight gain, dysglycemia and dyslipidemia are important metabolic effects to monitor.",
+        "source": "Case Wrap-Up: Psychosis, PDF p. 16.",
+        "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
+      },
+      {
+        "id": "50.add.09.01",
+        "stem": "Risperidone's antipsychotic receptor profile is best described by which pairing?",
+        "choices": [
+          "D2 and 5-HT2A antagonism",
+          "D2 agonism and muscarinic agonism",
+          "Selective serotonin reuptake inhibition and beta blockade",
+          "GABA-A potentiation and NMDA antagonism"
+        ],
+        "correct": 0,
+        "rationale": "Risperidone is a serotonin-dopamine antagonist, with D2 and 5-HT2A antagonism.",
+        "source": "Risperidone for Schizophrenia, PDF p. 1.",
+        "lecture": "Risperidone for schizophrenia"
+      },
+      {
+        "id": "50.add.09.02",
+        "stem": "Risperidone is metabolized to an active compound that is also available as a separate antipsychotic. Which compound is it?",
+        "choices": [
+          "Paliperidone",
+          "Desmethylclozapine",
+          "Olanzapine",
+          "Aripiprazole"
+        ],
+        "correct": 0,
+        "rationale": "9-hydroxyrisperidone is paliperidone and contributes to the active drug fraction.",
+        "source": "Risperidone for Schizophrenia, PDF p. 1.",
+        "lecture": "Risperidone for schizophrenia"
+      },
+      {
+        "id": "50.add.09.03",
+        "stem": "A patient stable on risperidone starts fluoxetine and later experiences more dose-related adverse effects. Which pharmacokinetic interaction is most relevant?",
+        "choices": [
+          "Fluoxetine binds risperidone in the intestine before absorption",
+          "Fluoxetine induces CYP2D6 and increases renal drug clearance",
+          "Fluoxetine inhibits CYP2D6-mediated metabolism of risperidone",
+          "Fluoxetine increases the glomerular filtration rate"
+        ],
+        "correct": 2,
+        "rationale": "CYP2D6 inhibition can increase risperidone concentrations and warrants review for adverse effects.",
+        "source": "Risperidone for Schizophrenia, PDF p. 1.",
+        "lecture": "Risperidone for schizophrenia"
+      },
+      {
+        "id": "50.add.09.04",
+        "stem": "A patient taking risperidone has reduced kidney function. Why is this relevant when reviewing the prescription?",
+        "choices": [
+          "Reduced renal clearance of the active fraction can increase exposure",
+          "Risperidone acts only after conversion by healthy glomeruli",
+          "Renal impairment directly prevents dopamine receptor binding",
+          "Reduced kidney function increases intestinal breakdown of risperidone"
+        ],
+        "correct": 0,
+        "rationale": "Renal impairment can increase exposure to the active moiety, so dose and tolerability should be assessed.",
+        "source": "Risperidone for Schizophrenia, PDF p. 2.",
+        "lecture": "Risperidone for schizophrenia"
+      },
+      {
+        "id": "50.add.09.05",
+        "stem": "A caregiver reports new breast enlargement and sexual dysfunction after risperidone was started. Which adverse-effect mechanism is most likely?",
+        "choices": [
+          "Increased insulin due to peripheral alpha-1 blockade",
+          "Increased prolactin due to dopamine receptor blockade",
+          "Reduced prolactin due to serotonin receptor blockade",
+          "Increased thyroid hormone synthesis through histamine blockade"
+        ],
+        "correct": 1,
+        "rationale": "Dopamine normally restrains prolactin release. D2 blockade can lead to hyperprolactinemia.",
+        "source": "Risperidone for Schizophrenia, PDF p. 2.",
+        "lecture": "Risperidone for schizophrenia"
+      },
+      {
+        "id": "50.add.09.06",
+        "stem": "A patient develops tremor and rigidity soon after a risperidone dose increase. Which drug effect is most relevant?",
+        "choices": [
+          "Dose-related extrapyramidal effects from dopamine blockade",
+          "Selective peripheral histamine blockade",
+          "An antimuscarinic syndrome with reduced bowel sounds",
+          "An acute antidepressant response mediated by serotonin uptake"
+        ],
+        "correct": 0,
+        "rationale": "Risperidone can cause dose-related extrapyramidal symptoms.",
+        "source": "Risperidone for Schizophrenia, PDF p. 2.",
+        "lecture": "Risperidone for schizophrenia"
+      },
+      {
+        "id": "50.add.09.07",
+        "stem": "A patient starting risperidone feels lightheaded when standing from bed. Which counseling point directly addresses this symptom while it is assessed?",
+        "choices": [
+          "Double the next dose to prevent a blood-pressure drop",
+          "Take the medicine only after experiencing postural symptoms",
+          "Rise slowly and report persistent or severe lightheadedness",
+          "Stand abruptly to shorten the time spent sitting"
+        ],
+        "correct": 2,
+        "rationale": "Risperidone can cause orthostatic hypotension, especially early in treatment or after a dose change.",
+        "source": "Risperidone for Schizophrenia, PDF pp. 2–3.",
+        "lecture": "Risperidone for schizophrenia"
+      },
+      {
+        "id": "50.add.09.08",
+        "stem": "A patient on an antipsychotic develops fever, severe generalized rigidity and autonomic instability. Which adverse reaction must be considered urgently?",
+        "choices": [
+          "Isolated akathisia",
+          "Uncomplicated orthostatic hypotension",
+          "Neuroleptic malignant syndrome",
+          "Tardive dyskinesia"
+        ],
+        "correct": 2,
+        "rationale": "Fever, rigidity and autonomic instability suggest neuroleptic malignant syndrome, a medical emergency.",
+        "source": "Risperidone for Schizophrenia, PDF pp. 2–3.",
+        "lecture": "Risperidone for schizophrenia"
+      },
+      {
+        "id": "50.add.09.09",
+        "stem": "A family asks about using risperidone for psychosis related to dementia in an older adult. Which safety concern should be part of the discussion?",
+        "choices": [
+          "No difference in mortality because the drug is atypical",
+          "Lower stroke risk than placebo in all patients",
+          "Risk limited to transient gastrointestinal upset",
+          "Increased mortality and cerebrovascular adverse events"
+        ],
+        "correct": 3,
+        "rationale": "Antipsychotic use in older adults with dementia-related psychosis carries increased mortality and cerebrovascular risks.",
+        "source": "Risperidone for Schizophrenia, PDF p. 3.",
+        "lecture": "Risperidone for schizophrenia"
+      },
+      {
+        "id": "50.add.09.10",
+        "stem": "A patient reports that symptoms have improved and proposes stopping risperidone today without consulting their prescriber. What is the most appropriate counseling response?",
+        "choices": [
+          "Switch to doses taken only on days when symptoms are most obvious",
+          "Take twice the usual amount on the next symptomatic day",
+          "Skip alternate days without discussing the plan",
+          "Take it as prescribed and discuss any reduction or discontinuation with the prescriber"
+        ],
+        "correct": 3,
+        "rationale": "Consistent use and shared planning for medication changes help avoid abrupt interruption and symptom recurrence.",
+        "source": "Risperidone for Schizophrenia, PDF p. 3.",
+        "lecture": "Risperidone for schizophrenia"
       }
     ]
   },
