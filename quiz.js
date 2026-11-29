@@ -157,25 +157,45 @@ function eligible(week) {
 
 function renderSetup() {
   byId('pool').value = state.pool;
+  const answered = Object.values(state.progress);
+  const correct = answered.filter(record => record.correct).length;
+  byId('overall-accuracy').textContent = answered.length
+    ? `Overall accuracy · ${Math.round(100 * correct / answered.length)}% (${correct} of ${answered.length} correct)`
+    : 'Overall accuracy · Answer a question to see your score';
   byId('weeks').replaceChildren(...weeks.map(week => {
     const section = questionBank[week];
     const block = node('div', null, 'week-block');
-    const row = node('div', null, 'week-row');
+    const overview = node('div', null, 'week-overview');
     const label = node('label', `Week ${week} · ${section.title}`);
     label.htmlFor = `count-${week}`;
-    const progress = node('small');
-    label.append(progress);
+    const chart = node('div', null, 'week-chart');
+    chart.setAttribute('role', 'img');
+    const segments = ['correct', 'incorrect', 'unused'].map(status => node('span', null, `chart-${status}`));
+    chart.append(...segments);
+    overview.append(label, chart);
+    const controls = node('div', null, 'week-controls');
+    const row = node('div', null, 'week-count');
+    const availability = node('small', null, 'availability');
+    availability.id = `available-${week}`;
     const input = node('input');
     input.type = 'number';
     input.id = label.htmlFor;
+    input.setAttribute('aria-describedby', availability.id);
     input.min = 0;
     input.step = 1;
     function updateAvailability() {
       const available = eligible(week).length;
       const selected = state.lectures[week];
       const scope = section.items.filter(item => !selected || item.lecture === selected);
-      const done = scope.filter(item => state.progress[item.id]).length;
-      progress.textContent = `${done} of ${scope.length} done · ${available} available`;
+      const results = scope.map(item => state.progress[item.id]).filter(Boolean);
+      const right = results.filter(record => record.correct).length;
+      const wrong = results.length - right;
+      const unused = scope.length - results.length;
+      availability.textContent = `${available} available`;
+      chart.setAttribute('aria-label', `${right} correct, ${wrong} incorrect, ${unused} unused`);
+      [right, wrong, unused].forEach((count, index) => {
+        segments[index].style.flexGrow = count;
+      });
       input.max = available;
       input.value = Math.min(state.counts[week] ?? 10, available);
       input.disabled = available === 0;
@@ -187,8 +207,8 @@ function renderSetup() {
       }
     });
     updateAvailability();
-    row.append(label, input);
-    block.append(row);
+    row.append(availability, input);
+    controls.append(row);
     if (section.lectures) {
       const lecture = node('select');
       lecture.setAttribute('aria-label', `Lecture for week ${week}`);
@@ -205,8 +225,9 @@ function renderSetup() {
         updateAvailability();
         save();
       });
-      block.append(lecture);
+      controls.append(lecture);
     }
+    block.append(overview, controls);
     return block;
   }));
   const resume = byId('resume');
