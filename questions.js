@@ -4773,7 +4773,7 @@ const questionBank = {
         ],
         "correct": 2,
         "rationale": "CBT for psychosis can help examine beliefs about voices and develop coping strategies when symptoms persist.",
-        "source": "Case Wrap-Up: Psychosis, PDF p. 14.",
+        "source": "Case Wrap-Up: Psychosis, PDF p. 12.",
         "lecture": "Psychosis and Substance Use: CBL Wrap-Up (ten things to know about psychosis)"
       },
       {
