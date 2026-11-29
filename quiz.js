@@ -64,6 +64,85 @@ function content(tag, text) {
   return element;
 }
 
+const iconPaths = {
+  flag: 'M5 21V4m0 1c4-5 10 3 14-1v10c-4 4-10-4-14 1',
+  marker: 'm13 5 6 6m-9 2 3 3m-7 3-3 1 1-3L15 5a2 2 0 0 1 3 0l1 1a2 2 0 0 1 0 3L8 20H4m8 1h8',
+  sun: 'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5m-7 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z',
+  moon: 'M20.5 15.5A9 9 0 0 1 8.5 3.5a9 9 0 1 0 12 12Z'
+};
+
+function setIcon(button, name, label) {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('aria-hidden', 'true');
+  const path = document.createElementNS(ns, 'path');
+  path.setAttribute('d', iconPaths[name]);
+  svg.append(path);
+  button.replaceChildren(svg);
+  button.setAttribute('aria-label', label);
+  button.title = label;
+}
+
+function stemContent(text, ranges) {
+  const stem = content('span', text);
+  if (!ranges.length) return stem;
+  const walker = document.createTreeWalker(stem, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  let offset = 0;
+  for (const node of nodes) {
+    const value = node.data;
+    const end = offset + value.length;
+    const fragment = document.createDocumentFragment();
+    let cursor = 0;
+    for (const [start, stop] of ranges) {
+      if (stop <= offset || start >= end) continue;
+      const from = Math.max(0, start - offset);
+      const to = Math.min(value.length, stop - offset);
+      fragment.append(value.slice(cursor, from));
+      const mark = document.createElement('mark');
+      mark.textContent = value.slice(from, to);
+      fragment.append(mark);
+      cursor = to;
+    }
+    if (cursor > 0) {
+      fragment.append(value.slice(cursor));
+      node.replaceWith(fragment);
+    }
+    offset = end;
+  }
+  return stem;
+}
+
+function selectedOffsets(stem) {
+  const selected = window.getSelection();
+  if (!selected || selected.isCollapsed || !selected.rangeCount) return null;
+  const range = selected.getRangeAt(0);
+  if (!stem.contains(range.startContainer) || !stem.contains(range.endContainer)) return null;
+  const before = range.cloneRange();
+  before.selectNodeContents(stem);
+  before.setEnd(range.startContainer, range.startOffset);
+  const start = before.toString().length;
+  return [start, start + range.toString().length];
+}
+
+function toggleHighlight(ranges, [start, end]) {
+  if (ranges.some(([left, right]) => left <= start && end <= right)) {
+    return ranges.flatMap(([left, right]) => {
+      if (right <= start || left >= end) return [[left, right]];
+      return [[left, start], [end, right]].filter(([a, b]) => a < b);
+    });
+  }
+  const merged = [];
+  for (const range of [...ranges, [start, end]].sort(([a], [b]) => a - b)) {
+    const previous = merged.at(-1);
+    if (previous && range[0] <= previous[1]) previous[1] = Math.max(previous[1], range[1]);
+    else merged.push([...range]);
+  }
+  return merged;
+}
+
 function eligible(week) {
   return questionBank[week].items.filter(item => {
     if (state.lectures[week] && item.lecture !== state.lectures[week]) return false;
@@ -155,10 +234,10 @@ function shuffle(items) {
 }
 
 function flagButton(id, onChange) {
-  const button = node('button', null, 'quiet question-tool');
+  const button = node('button', null, 'quiet icon-button flag-tool');
   button.type = 'button';
   function update() {
-    button.textContent = state.flags[id] ? 'Flagged' : 'Flag';
+    setIcon(button, 'flag', state.flags[id] ? 'Remove flag' : 'Flag question');
     button.setAttribute('aria-pressed', String(Boolean(state.flags[id])));
   }
   button.addEventListener('click', () => {
@@ -179,10 +258,53 @@ function renderQuestion(id, index, session) {
   const correct = selected === item.correct;
   const card = node('article', null, 'card');
   const fieldset = node('fieldset');
-  const legend = content('legend', `${index + 1}. ${item.stem}`);
+  const legend = node('legend');
   const highlighted = session.highlights ??= {};
   const strikes = session.strikes ??= {};
-  legend.classList.toggle('stem-highlight', Boolean(highlighted[id]));
+  let ranges = Array.isArray(highlighted[id]) ? highlighted[id] : [];
+  let stem = stemContent(item.stem, ranges);
+  if (highlighted[id] === true) {
+    ranges = [[0, stem.textContent.length]];
+    stem = stemContent(item.stem, ranges);
+  }
+  legend.append(`${index + 1}. `, stem);
+  const tools = node('div', null, 'question-tools');
+  tools.append(flagButton(id));
+  if (!review) {
+    const marker = node('button', null, 'quiet icon-button marker-tool');
+    marker.type = 'button';
+    setIcon(marker, 'marker', 'Highlight selected text');
+    marker.setAttribute('aria-pressed', 'false');
+    let marking = false;
+    function markSelection() {
+      const selection = selectedOffsets(stem);
+      if (!selection || selection[0] === selection[1]) return false;
+      ranges = highlighted[id] = toggleHighlight(ranges, selection);
+      const next = stemContent(item.stem, ranges);
+      stem.replaceWith(next);
+      stem = next;
+      window.getSelection()?.removeAllRanges();
+      save();
+      return true;
+    }
+    marker.addEventListener('pointerdown', event => {
+      if (selectedOffsets(stem)) event.preventDefault();
+    });
+    marker.addEventListener('click', () => {
+      if (markSelection()) return;
+      marking = !marking;
+      marker.setAttribute('aria-pressed', String(marking));
+      legend.classList.toggle('marker-active', marking);
+    });
+    legend.addEventListener('pointerup', () => {
+      if (marking) markSelection();
+    });
+    legend.addEventListener('keyup', () => {
+      if (marking) markSelection();
+    });
+    tools.append(marker);
+  }
+  card.append(tools);
   fieldset.append(legend);
   if (review) fieldset.append(node('p', item.lecture, 'week-tag'));
   item.choices.forEach((choice, choiceIndex) => {
@@ -233,21 +355,6 @@ function renderQuestion(id, index, session) {
     fieldset.append(row);
   });
   card.append(fieldset);
-  const tools = node('div', null, 'actions question-tools');
-  tools.append(flagButton(id));
-  if (!review) {
-    const highlight = node('button', 'Highlight stem', 'quiet question-tool');
-    highlight.type = 'button';
-    highlight.setAttribute('aria-pressed', String(Boolean(highlighted[id])));
-    highlight.addEventListener('click', () => {
-      highlighted[id] = !highlighted[id];
-      legend.classList.toggle('stem-highlight', highlighted[id]);
-      highlight.setAttribute('aria-pressed', String(highlighted[id]));
-      save();
-    });
-    tools.append(highlight);
-  }
-  card.append(tools);
   if (review) {
     const feedback = node('div', null, 'feedback');
     const status = selected === undefined ? 'Unanswered' : correct ? 'Correct' : 'Incorrect';
@@ -499,11 +606,13 @@ function applyTheme() {
   if (state.theme) document.documentElement.dataset.theme = state.theme;
   const dark = state.theme === 'dark' ||
     (!state.theme && matchMedia('(prefers-color-scheme: dark)').matches);
-  byId('theme').textContent = dark ? 'Light mode' : 'Dark mode';
+  setIcon(byId('theme'), dark ? 'sun' : 'moon', dark ? 'Switch to light mode' : 'Switch to dark mode');
 }
 
 byId('theme').addEventListener('click', () => {
-  state.theme = byId('theme').textContent === 'Light mode' ? 'light' : 'dark';
+  const dark = state.theme === 'dark' ||
+    (!state.theme && matchMedia('(prefers-color-scheme: dark)').matches);
+  state.theme = dark ? 'light' : 'dark';
   applyTheme();
   save();
 });
