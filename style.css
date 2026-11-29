@@ -64,18 +64,20 @@ select, input[type="number"] { background: var(--card); color: var(--ink); borde
 #weeks { margin: .85rem 0; }
 .week-block { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: .8rem; align-items: start; padding: .55rem 0; border-top: 1px solid var(--line); }
 .week-block:last-child { border-bottom: 1px solid var(--line); }
-.week-controls select { display: block; width: 100%; margin-top: .3rem; font-size: .86rem; }
+.week-controls select { display: block; width: 100%; max-width: 11rem; margin-top: .3rem; font-size: .86rem; text-overflow: ellipsis; }
 .week-count { display: flex; align-items: center; gap: .38rem; }
 .week-count input { width: 4rem; }
 .availability { color: var(--muted); white-space: nowrap; }
 .week-overview label { font-weight: 600; }
-.week-chart { display: flex; height: .48rem; border-radius: .3rem; overflow: clip; margin-top: .3rem; background: var(--line); }
+.week-progress { display: flex; align-items: center; gap: .4rem; margin-top: .3rem; }
+.week-chart { display: flex; flex: 1; min-width: 1.2rem; height: .48rem; border-radius: .3rem; overflow: clip; background: var(--line); }
 .week-chart span { flex-basis: 0; }
 .chart-correct { background: var(--good); }
 .chart-incorrect { background: var(--bad); }
 .chart-unused { background: var(--muted); }
-.week-breakdown { margin-top: .25rem; font-size: .75rem; line-height: 1.25; color: var(--muted); }
-.week-breakdown span { white-space: nowrap; }
+.week-breakdown, .week-accuracy { font-size: .75rem; line-height: 1.25; color: var(--muted); }
+.week-breakdown { white-space: nowrap; }
+.week-accuracy:not(:empty) { display: block; margin-top: .25rem; }
 .count-correct { color: var(--good); }
 .count-incorrect { color: var(--bad); }
 .count-unused { color: var(--muted); }

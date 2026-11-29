@@ -187,8 +187,10 @@ function renderSetup() {
     const accuracy = node('span', null, 'week-accuracy');
     chart.append(...segments);
     const breakdown = node('div', null, 'week-breakdown');
-    breakdown.append(counts[0], ' / ', counts[1], ' / ', counts[2], ' ', accuracy);
-    overview.append(label, chart, breakdown);
+    breakdown.append(counts[0], ' / ', counts[1], ' / ', counts[2]);
+    const progress = node('div', null, 'week-progress');
+    progress.append(chart, breakdown);
+    overview.append(label, progress, accuracy);
     const controls = node('div', null, 'week-controls');
     const row = node('div', null, 'week-count');
     const availability = node('small', null, 'availability');
@@ -213,10 +215,10 @@ function renderSetup() {
       [right, wrong, unused].forEach((count, index) => {
         segments[index].style.flexGrow = count;
         const status = statuses[index];
-        counts[index].textContent = `${status[0].toUpperCase()} ${count}`;
+        counts[index].textContent = String(count);
         counts[index].title = `${count} ${status}`;
       });
-      accuracy.textContent = results.length ? `(${Math.round(100 * right / results.length)}% correct)` : '';
+      accuracy.textContent = results.length ? `${Math.round(100 * right / results.length)}% correct` : '';
       input.max = available;
       input.value = Math.min(state.counts[week] ?? 10, available);
       input.disabled = available === 0;
