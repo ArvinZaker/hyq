@@ -62,7 +62,7 @@ select, input[type="number"] { background: var(--card); color: var(--ink); borde
 #builder > label { display: block; margin-top: var(--space); font-weight: 600; }
 #pool { max-width: 100%; margin-top: .3rem; }
 #weeks { margin: .85rem 0; }
-.week-block { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: .8rem; align-items: start; padding: .55rem 0; border-top: 1px solid var(--line); }
+.week-block { display: grid; grid-template-columns: minmax(0, 1fr) min(42%, 11rem); gap: .8rem; align-items: start; padding: .55rem 0; border-top: 1px solid var(--line); }
 .week-block:last-child { border-bottom: 1px solid var(--line); }
 .week-controls select { display: block; width: 100%; max-width: 11rem; margin-top: .3rem; font-size: .86rem; text-overflow: ellipsis; }
 .week-count { display: flex; align-items: center; gap: .38rem; }
